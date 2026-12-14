@@ -77,9 +77,11 @@ def report_renders() -> None:
     from v2 import render as R
     from v2.facts import build
     d = json.loads((ROOT / "state" / "portfolio.json").read_text())["as_of"]
-    facts = build(d, with_macro=False)
+    facts = full_macro(build(d, with_macro=False))
     commentary = N.narrate(facts)  # fallback text without a key; raises if it fails the number check
     check(commentary["source"]["nl"] in ("fallback",) or commentary["source"]["nl"].startswith("ai:"), "commentary produced (NL)")
+    over = [p for lang in ("nl", "en") for p in N.length_problems(commentary[lang])]
+    check(not over, f"commentary within the length budget the page test assumes{' — ' + '; '.join(over) if over else ''}")
     with tempfile.TemporaryDirectory() as tmp:
         res = R.render(facts, commentary, Path(tmp))
     for lang, r in res.items():
@@ -97,8 +99,8 @@ def worst_week(facts: dict, commentary: dict) -> tuple[dict, dict]:
     Prevents: the 26-11 failure, where the first week with mirror trades pushed the report to 6 pages and
     blocked every run after it; the plain render above only sees the current (often quiet) week.
     Sizes: 12 trades (2 fund changes = 4 trades, plus a resize of every other holding), 5 deferred
-    changes, every mirror line traded and replanned, 3 mirror lines still to sell, and commentary at
-    the longest length the prompt allows (3 sentences per part, 3 watch items).
+    changes, every mirror line traded and replanned, 3 mirror lines still to sell, a full radar, and commentary at
+    the longest length narrate accepts (narrate.LIMITS).
     """
     import copy
     f, c = copy.deepcopy(facts), copy.deepcopy(commentary)
@@ -114,16 +116,51 @@ def worst_week(facts: dict, commentary: dict) -> tuple[dict, dict]:
     m["executed"] = [{"date": f["report_date"], "side": "sell" if k % 2 else "buy", "line": ln, "ticker": tk, "name": nm, "amount_eur": 12345}
                      for k, (ln, tk, nm) in enumerate((lines * 2)[:14])]
     m["planned"] = [{"line": ln, "ticker": tk, "name": nm, "target_pct": 8.0} for ln, tk, nm in (lines * 2)[:12]]
+    busiest_radar(f)
+    from v2.narrate import LIMITS
+    filler = ("De portefeuille daalde deze week licht terwijl de benchmark steeg, vooral door de zwakke satellieten in "
+              "halfgeleiders en grondstoffen; de kern van aandelen en obligaties hield goed stand.").split()
+    words = lambda n: " ".join((filler * 5)[:n])  # natural Dutch text at exactly the longest length narrate accepts
     for lang in ("en", "nl"):
         s = c[lang]
-        sentence = "The portfolio moved with its benchmark this week while the largest satellites explained most of the difference in return since the start. "
-        for k in ("what_happened", "why", "what_we_do"):
-            s[k] = sentence * 3
-        s["markets"] = sentence * 4
-        s["watch"] = [sentence.strip()] * 3
-        s["trades"] = [{"id": tr["id"], "text": long_why} for tr in f["trades"]]
+        s["headline"] = words(LIMITS["headline"])
+        for k in ("what_happened", "why", "what_we_do", "markets"):
+            s[k] = words(LIMITS[k])
+        s["watch"] = [words(LIMITS["watch_item"])] * LIMITS["watch_items"]
+        s["trades"] = [{"id": tr["id"], "text": words(LIMITS["trade"])} for tr in f["trades"]]
     return f, c
 
+
+def full_macro(facts: dict) -> dict:
+    """The offline check has no macro data; the live report has a row per series. Fill them so the page count is honest."""
+    from v2 import macro as M
+    facts["macro"] = {sid: {"label_en": en, "label_nl": nl, "unit": unit, "source": src, "series": key, "available": True, "stale": False,
+                            "date": facts["report_date"], "value": 3.1234, "value_1m_ago": 3.0123, "value_1y_ago": 2.9012, "value_3m_ago": 3.0}
+                      for sid, (src, key, en, nl, unit, _age) in M.SERIES.items()}
+    return facts
+
+
+def themes_fit() -> None:
+    """Prevents: a theme thesis (owner text) too long for the page budget the busiest-week test assumes."""
+    from v2 import radar as RD
+    cfg = RD.config()
+    n, lim = len(cfg["themes"]), cfg["parameters"]
+    long = [t["name_en"] for t in cfg["themes"] if max(len(t["thesis_en"].split()), len(t["thesis_nl"].split())) > lim["thesis_max_words"]]
+    check(n <= lim["max_themes"] and not long, f"≤ {lim['max_themes']} themes, thesis ≤ {lim['thesis_max_words']} words ({n} themes{'; too long: ' + ', '.join(long) if long else ''})")
+
+
+def busiest_radar(f: dict) -> None:
+    """Radar at its fullest: 5 rows each missing several conditions, every theme with a long thesis."""
+    from v2 import radar as RD
+    cfg = RD.config()
+    rd = f["radar"]
+    base = (rd["items"] or [{"id": "SPY", "name": "SPDR S&P 500 ETF Trust", "rank": 6, "rank_before": 9, "score": 80, "score_before": 70,
+                             "return_12m_pct": 12.3, "trend": "up", "stage": "watch", "missing": []}])
+    rd["items"] = [dict(base[k % len(base)], stage="watch", missing=["top_two_weeks", "beats_reference", "improving"]) for k in range(cfg["parameters"]["show"])]
+    long = " ".join(("Datacenters, elektrificatie en terughalen van productie vragen grote investeringen in het stroomnet voor jaren".split() * 2)[: cfg["parameters"]["thesis_max_words"]])
+    rd["themes"] = [dict(name_en="Power grid and electrification", name_nl="Stroomnet en elektrificatie", thesis_en=long, thesis_nl=long, approved=False,
+                         review_due=True, best=base[0]["id"], held=True, rank=12, trend="up", return_12m_pct=12.3, status="partly", funds=[base[0]["id"]], as_of="2026-01-01")
+                    for _ in range(cfg["parameters"]["max_themes"])]
 
 def rules_hold() -> None:
     """Prevents: a rule change that silently breaks the agreed limits."""
@@ -170,7 +207,7 @@ def size_budget() -> None:
 
 
 def main() -> None:
-    for step in (history_reconciles, mirror_reconciles, mirror_maps, fresh_state, rules_hold, report_renders, size_budget):
+    for step in (themes_fit, history_reconciles, mirror_reconciles, mirror_maps, fresh_state, rules_hold, report_renders, size_budget):
         try:
             step()
         except Exception as exc:  # a crashing check is a failing check

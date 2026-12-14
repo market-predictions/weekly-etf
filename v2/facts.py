@@ -14,6 +14,7 @@ from pathlib import Path
 import yaml
 
 from v2 import macro as M
+from v2 import radar as RD
 from v2 import mirror as MR
 from v2.engine import Prices, apply, benchmark_index, benchmark_return, decide, scan
 
@@ -184,10 +185,11 @@ def build(d: str, with_macro: bool = True, applied: dict | None = None) -> dict:
         return {"rank": r["rank"], "id": r["id"], "name": names.get(r["id"], r["id"]), "score": round(r["score"]),
                 "return_3m_pct": pct(r["r63"], 1), "return_6m_pct": pct(r["r126"], 1), "return_12m_pct": pct(r["r252"], 1),
                 "trend": "up" if r["trend_up"] else "down", "held": r["id"] in hold_after}
-    top_prev = {r["id"] for r in sc_prev["ranked"][:10]}
-    top = [scan_row(r) for r in sc["ranked"][:10]]
+    top_prev = {r["id"] for r in sc_prev["ranked"][:5]}
+    top = [scan_row(r) for r in sc["ranked"][:5]]
     for r in top:
-        r["new_in_top10"] = r["id"] not in top_prev
+        r["new_in_top5"] = r["id"] not in top_prev
+    radar = RD.build(prices, uni, pol, d, sc, sc_prev, set(hold_after), names)
 
     market = []
     for iid, en, nl in MARKET_PANEL:
@@ -270,7 +272,8 @@ def build(d: str, with_macro: bool = True, applied: dict | None = None) -> dict:
         "deferred": deferred,
         "decision_notes": dec.notes,
         "positions": positions,
-        "scan_top10": top,
+        "scan_top5": top,
+        "radar": radar,
         "market": market,
         "macro": macro_now,
         "chart": chart,

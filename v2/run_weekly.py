@@ -228,6 +228,7 @@ def main() -> None:
     facts = build(d, applied={"hold_before": hold, "cash_before": cash, "decision": dec, "hold_after": hold_after, "cash_after": cash_after,
                               "mirror": mres})
     facts["price_checks"] = status
+    append_csv("radar_log.csv", [dict(x, date=d) for x in facts["radar"]["log"]])  # radar candidates per week, for the 13-week forward check
     (out / "facts.json").write_text(json.dumps(facts, indent=1, ensure_ascii=False))
     commentary = N.narrate(facts)
     (out / "commentary.json").write_text(json.dumps(commentary, indent=1, ensure_ascii=False))
