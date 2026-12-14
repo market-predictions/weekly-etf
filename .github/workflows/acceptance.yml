@@ -1,10 +1,13 @@
 name: Acceptance
 
-# Does the product meet OUTCOME.md? Runs on every PR and push to main.
+# Does the product meet OUTCOME.md? Runs on every PR and push to main, and every Thursday after the
+# weekly run, so a stalled weekly run shows up as a failing check (state older than 15 days).
 on:
   pull_request:
   push:
     branches: [main]
+  schedule:
+    - cron: "41 10 * * 4"
   workflow_dispatch:
 
 permissions:

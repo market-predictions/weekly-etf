@@ -1,9 +1,15 @@
 {
- "as_of": "2026-11-18",
- "cash_eur": 3690.64,
- "nav_eur": 105376.47,
+ "as_of": "2026-12-09",
+ "cash_eur": 3287.14,
+ "nav_eur": 107922.97,
  "track_record_start": "2026-08-07",
  "positions": [
+  {
+   "id": "AGG",
+   "isin": null,
+   "exchange": "US",
+   "shares": 208
+  },
   {
    "id": "CIBR",
    "isin": null,
@@ -11,40 +17,22 @@
    "shares": 97
   },
   {
-   "id": "GSG",
+   "id": "PHO",
    "isin": null,
    "exchange": "US",
-   "shares": 285
-  },
-  {
-   "id": "PAVE",
-   "isin": null,
-   "exchange": "US",
-   "shares": 107
-  },
-  {
-   "id": "SMH",
-   "isin": null,
-   "exchange": "US",
-   "shares": 25
+   "shares": 118
   },
   {
    "id": "SPY",
    "isin": null,
    "exchange": "US",
-   "shares": 80
+   "shares": 77
   },
   {
    "id": "XBI",
    "isin": null,
    "exchange": "US",
    "shares": 58
-  },
-  {
-   "id": "XLU",
-   "isin": null,
-   "exchange": "US",
-   "shares": 14
   },
   {
    "id": "XLV",

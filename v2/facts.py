@@ -166,6 +166,7 @@ def build(d: str, with_macro: bool = True, applied: dict | None = None) -> dict:
             "week_return_pct": pct(ret(prices, iid, d, 7)), "return_3m_pct": pct(r.get("r63")),
             "trend": "up" if r.get("trend_up") else "down" if r.get("trend_up") is False else None,
             "rank": rk.get("rank"), "score": round(rk["score"]) if rk.get("score") is not None else None,
+            "mirror_line": line_of[iid], "mirror_kind": uni_by[iid]["mirror"]["kind"],
         })
 
     trades = [{
@@ -270,7 +271,6 @@ def build(d: str, with_macro: bool = True, applied: dict | None = None) -> dict:
         "decision_notes": dec.notes,
         "positions": positions,
         "scan_top10": top,
-        "scan_bottom5": [scan_row(r) for r in sc["ranked"][-5:]],
         "market": market,
         "macro": macro_now,
         "chart": chart,

@@ -1,0 +1,70 @@
+{
+ "source": {
+  "en": "fallback",
+  "nl": "fallback"
+ },
+ "problems": {
+  "en": [
+   "no OPENAI_API_KEY"
+  ],
+  "nl": [
+   "no OPENAI_API_KEY"
+  ]
+ },
+ "en": {
+  "headline": "SMH is the main reason the portfolio trails its benchmark",
+  "what_happened": "The model portfolio rose 4.24% this week, against 2.72% for the benchmark (70% SPY / 30% AGG). Since 7 August 2026 it returned -1.44% against 2.11%, a shortfall of 3.54 percentage points.",
+  "why": "The largest effect came from SMH: -5.20 percentage points (weight 27.0%, own return -17.05%). The strongest contribution came from CIBR: +1.12 percentage points.",
+  "what_we_do": "The rules lead to 3 trades this week; 1 new positions follow in the coming weeks because of the limit of 2 fund changes per week. The European mirror has returned -1.74% since 7 August 2026, against -1.44% for the US portfolio; 4 trades were executed this week.",
+  "trades": [
+   {
+    "id": "SPY",
+    "text": "Weight 64.4% against a target of 47.9%; resized because the gap exceeds 2 percentage points."
+   },
+   {
+    "id": "XLU",
+    "text": "Dropped to rank 16 of 49; a holding stays only while it ranks in the top 15."
+   },
+   {
+    "id": "AGG",
+    "text": "Core or defensive position, target weight 17.1%."
+   },
+   {
+    "id": "XLP",
+    "text": "New: rank 3 of 49 in the scan, score 90, in an uptrend. Planned for a later week: at most 2 fund changes per week."
+   }
+  ],
+  "markets": "Strongest asset class this week: Emerging markets (7.33%); weakest: Long US Treasuries (-2.04%).",
+  "watch": [
+   "Planned: buy XLP (Consumer Staples Select Sector SPDR Fund)."
+  ]
+ },
+ "nl": {
+  "headline": "SMH is de belangrijkste reden voor de achterstand op de benchmark",
+  "what_happened": "De modelportefeuille steeg deze week 4,24%, tegen 2,72% voor de benchmark (70% SPY / 30% AGG). Sinds 7 augustus 2026 is het rendement -1,44% tegen 2,11%: een achterstand van 3,54 procentpunt.",
+  "why": "Het grootste effect kwam van SMH: -5,20 procentpunt (gewicht 27,0%, eigen rendement -17,05%). De sterkste bijdrage kwam van CIBR: +1,12 procentpunt.",
+  "what_we_do": "De regels leiden deze week tot 3 transacties; 1 nieuwe posities volgen in de komende weken vanwege het maximum van 2 fondswissels per week. De Europese spiegel staat sinds 7 augustus 2026 op -1,74%, tegen -1,44% voor de Amerikaanse portefeuille; 4 transacties werden deze week uitgevoerd.",
+  "trades": [
+   {
+    "id": "SPY",
+    "text": "Gewicht 64,4% tegen doel 47,9%; bijgesteld omdat het verschil groter is dan 2 procentpunt."
+   },
+   {
+    "id": "XLU",
+    "text": "Gezakt naar plaats 16 van 49; een positie blijft alleen zolang ze in de top 15 staat."
+   },
+   {
+    "id": "AGG",
+    "text": "Kern- of defensieve positie, doelgewicht 17,1%."
+   },
+   {
+    "id": "XLP",
+    "text": "Nieuw: plaats 3 van 49 in de scan, score 90, opwaartse trend. Gepland voor een volgende week: maximaal 2 fondswissels per week."
+   }
+  ],
+  "markets": "Sterkste categorie deze week: Opkomende markten (7,33%); zwakste: Lange Amerikaanse staatsobligaties (-2,04%).",
+  "watch": [
+   "Gepland: koop XLP (Consumer Staples Select Sector SPDR Fund)."
+  ]
+ }
+}

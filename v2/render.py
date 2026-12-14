@@ -1,7 +1,7 @@
 """Render the weekly report (NL + EN) to HTML and PDF with WeasyPrint.
 
-Layout: 1 summary & decisions · 2 performance & positions · 3 scan & markets ·
-4 method & disclaimer. Every number comes from facts; every sentence of
+Layout: 1 summary · 2 decisions and positions (US and European mirror in one table) ·
+3+ scan, markets, method and disclaimer, flowing on. Every number comes from facts; every sentence of
 commentary comes from narrate (AI or fallback).
 """
 from __future__ import annotations
@@ -35,12 +35,9 @@ T = {
     "att_title": {"en": "What explains the gap with the benchmark", "nl": "Wat verklaart het verschil met de benchmark"},
     "bench_label": {"en": "Benchmark (70% SPY / 30% AGG)", "nl": "Benchmark (70% SPY / 30% AGG)"},
     "mirror": {"en": "European mirror", "nl": "Europese spiegel"},
-    "mirror_title": {"en": "The European mirror", "nl": "De Europese spiegel"},
     "mirror_intro": {"en": "European investors cannot buy US-listed ETFs. The mirror follows every decision above in UCITS funds that can be bought in Europe, one European trading day later. Where no UCITS twin exists it holds a related fund (approximation) or the money-market fund.",
                      "nl": "Europese beleggers kunnen Amerikaanse ETF's niet kopen. De spiegel volgt elk besluit hierboven in UCITS-fondsen die in Europa te koop zijn, één Europese handelsdag later. Waar geen UCITS-tweeling bestaat, houdt hij een verwant fonds (benadering) of het geldmarktfonds."},
-    "follows": {"en": "Follows", "nl": "Volgt"}, "kind": {"en": "Match", "nl": "Soort"},
     "twin": {"en": "Twin", "nl": "Tweeling"}, "proxy": {"en": "Approximation", "nl": "Benadering"}, "sold": {"en": "To sell", "nl": "Te verkopen"},
-    "us_weight": {"en": "US weight", "nl": "Gewicht VS"},
     "mirror_traded": {"en": "Mirror trades this week", "nl": "Transacties van de spiegel deze week"},
     "mirror_planned": {"en": "Planned for the next European close", "nl": "Gepland voor de volgende Europese slotkoers"},
     "mirror_no_trades": {"en": "No mirror trades this week: every line is within 2 points of its US weight.", "nl": "Geen transacties in de spiegel deze week: elke positie zit binnen 2 punten van het gewicht in de VS."},
@@ -70,7 +67,7 @@ T = {
     "risk_on": {"en": "Risk-on", "nl": "Risicobereid"}, "risk_off": {"en": "Risk-off (defensive)", "nl": "Defensief"},
     "breadth": {"en": "{b}% of ranked funds in an uptrend (defensive below {t}% with US equities in a downtrend)",
                 "nl": "{b}% van de gerangschikte fondsen in een opwaartse trend (defensief onder {t}% bij een dalende trend in Amerikaanse aandelen)"},
-    "top10": {"en": "Top 10", "nl": "Top 10"}, "bottom5": {"en": "Bottom 5", "nl": "Onderste 5"},
+    "top10": {"en": "Top 10", "nl": "Top 10"},
     "held": {"en": "held", "nl": "in bezit"}, "new": {"en": "new", "nl": "nieuw"},
     "markets": {"en": "Markets and macro", "nl": "Markten en macro"},
     "asset": {"en": "Asset class", "nl": "Categorie"},
@@ -115,6 +112,10 @@ def long_date(d: str, lang: str) -> str:
 def short_name(name: str) -> str:
     n = re.sub(r"\s+UCITS ETF.*$", "", name)
     return n.replace("iShares ", "iShares ").strip()
+
+
+def clip(s: str, n: int = 26) -> str:
+    return s if len(s) <= n else s[: n - 1].rstrip() + "…"
 
 
 def tone(v) -> str:
@@ -232,7 +233,7 @@ def page_summary(f, c, lang):
     if att and att["items"]:
         side = (f'<div class="att"><div class="att-title">{t("att_title", lang)}</div><div class="att-sub">{t("att_sub", lang, d=long_date(att["from"], lang))}</div>'
                 f'{attribution_svg(att, lang)}<div class="att-total">{t("att_total", lang)}: <b>{num(att["gap_pts"], lang, 2, True)}</b></div></div>')
-    return f'''<section class="page first">
+    return f'''<section class="page first flow">
 <header class="mast"><div><div class="brand">{t("title", lang)}</div><div class="subbrand">{t("subtitle", lang)}</div></div><div class="date">{long_date(f["report_date"], lang)}</div></header>
 <h1>{e(c["headline"])}</h1>
 <div class="kpis">{tiles}</div>
@@ -247,55 +248,55 @@ def page_summary(f, c, lang):
 </section>'''
 
 
+def mirror_tag(kind, lang):
+    label = t(kind, lang) if kind != "cash" else ("Money market" if lang == "en" else "Geldmarkt")
+    return f'<span class="sub-inline">{label.lower()}</span>'
+
+
 def page_performance(f, c, lang):
-    rows = []
+    m = f["mirror"]
+    m_by_line = {p["line"]: p for p in m["positions"]}
+    shown, rows = set(), []
     for p in f["positions"]:
-        rows.append(f'<tr><td><b>{e(p["id"])}</b><div class="sub">{e(short_name(p["name"]))}</div></td><td>{t(p["role"], lang) if p["role"] else ""}</td>'
+        ln = p.get("mirror_line")
+        mp = m_by_line.get(ln)
+        if ln in shown:  # one UCITS line follows several US funds: its weight is on the first of them
+            mcell, mw = f'<b>{e(ln.split(".")[0])}</b>', ("idem" if lang == "nl" else "same")
+        else:
+            shown.add(ln)
+            mcell = f'<b>{e(ln.split(".")[0])}</b> {mirror_tag(p["mirror_kind"], lang)}' if ln else "–"
+            mw = f'{num(mp["weight_pct"] if mp else 0.0, lang, 1)}%'
+        rows.append(f'<tr><td><b>{e(p["id"])}</b> <span class="sub-inline">{e(clip(short_name(p["name"]), 22))}</span></td><td>{t(p["role"], lang) if p["role"] else ""}</td>'
                     f'<td class="num">{eur(p["value_eur"], lang)}</td><td class="num">{num(p["weight_pct"], lang, 1)}%</td>'
                     f'<td class="num {tone(p["week_return_pct"])}">{num(p["week_return_pct"], lang, sign=True)}%</td>'
                     f'<td class="num {tone(p["return_3m_pct"])}">{num(p["return_3m_pct"], lang, sign=True)}%</td>'
-                    f'<td>{t(p["trend"], lang) if p["trend"] else "–"}</td><td class="num">{p["rank"] or "–"}</td></tr>')
+                    f'<td>{t(p["trend"], lang) if p["trend"] else "–"}</td><td class="num">{p["rank"] or "–"}</td>'
+                    f'<td class="mir">{mcell}</td><td class="num mir">{mw}</td></tr>')
+    for mp in m["positions"]:  # mirror lines that no longer follow a US holding (sold at the next European close)
+        if mp["line"] not in shown:
+            rows.append(f'<tr class="muted"><td colspan="8">{e(clip(short_name(mp["name"]), 70))}</td>'
+                        f'<td class="mir"><b>{e(mp["ticker"])}</b> {mirror_tag("sold", lang)}</td><td class="num mir">{num(mp["weight_pct"], lang, 1)}%</td></tr>')
     cash = f["portfolio"]
-    rows.append(f'<tr class="muted"><td><b>{t("cash", lang)}</b></td><td></td><td class="num">{eur(cash["cash_eur"], lang)}</td><td class="num">{num(cash["cash_pct"], lang, 1)}%</td><td></td><td></td><td></td><td></td></tr>')
-    return f'''<section class="page">
+    rows.append(f'<tr class="muted"><td><b>{t("cash", lang)}</b></td><td></td><td class="num">{eur(cash["cash_eur"], lang)}</td><td class="num">{num(cash["cash_pct"], lang, 1)}%</td>'
+                f'<td></td><td></td><td></td><td></td><td class="mir"></td><td class="num mir">{num(m["cash_pct"], lang, 1)}%</td></tr>')
+    vs = t("mirror_vs", lang, d=long_date(m["start"], lang), m=num(m["since_start_return_pct"], lang, sign=True), u=num(m["us_since_start_return_pct"], lang, sign=True),
+           g=num(m["gap_vs_us_pts"], lang, sign=True), b=m["benchmark_label"], mb=num(m["benchmark_since_start_return_pct"], lang, sign=True))
+    if m["executed"]:
+        traded = (f'{t("mirror_traded", lang)} ({long_date(m["executed"][0]["date"], lang)}): ' +
+                  ", ".join(f'{t(x["side"], lang).lower()} {x["ticker"]} {eur(x["amount_eur"], lang)}' for x in m["executed"]) + ".")
+    else:
+        traded = t("mirror_no_trades", lang)
+    planned = (f' {t("mirror_planned", lang)}: ' + ", ".join(f'{x["ticker"]} {num(x["target_pct"], lang, 1)}%' for x in m["planned"]) + ".") if m["planned"] else ""
+    return f'''<section class="page flow">
 <h2 class="top">{t("decisions", lang)}</h2>
 {decisions_table(f, c, lang)}
 <h2>{t("positions", lang)}</h2>
-<table><thead><tr><th>{t("fund", lang)}</th><th>{t("role", lang)}</th><th class="num">{"Value" if lang == "en" else "Waarde"}</th><th class="num">{t("weight", lang)}</th>
-<th class="num">{t("w1", lang)}</th><th class="num">{t("m3", lang)}</th><th>{t("trend", lang)}</th><th class="num">{t("rank", lang)}</th></tr></thead><tbody>{"".join(rows)}</tbody></table>
-</section>'''
-
-
-def page_mirror(f, c, lang):
-    m = f["mirror"]
-    rows = []
-    for p in m["positions"]:
-        kind = t(p["kind"], lang) if p["kind"] != "cash" else ("Money market" if lang == "en" else "Geldmarkt")
-        rows.append(f'<tr><td><b>{e(p["ticker"])}</b><div class="sub">{e(short_name(p["name"]))}</div></td><td>{e(", ".join(p["us_ids"]) or "–")}</td>'
-                    f'<td><span class="tag {"planned" if p["kind"] == "proxy" else "buy" if p["kind"] == "twin" else "sell"}">{kind}</span></td>'
-                    f'<td class="num">{eur(p["value_eur"], lang)}</td><td class="num">{num(p["weight_pct"], lang, 1)}%</td><td class="num">{num(p["us_weight_pct"], lang, 1)}%</td></tr>')
-    rows.append(f'<tr class="muted"><td><b>{t("cash", lang)}</b></td><td></td><td></td><td class="num">{eur(m["cash_eur"], lang)}</td><td class="num">{num(m["cash_pct"], lang, 1)}%</td><td></td></tr>')
-    trades = "".join(f'<tr><td><span class="tag {x["side"]}">{t(x["side"], lang)}</span></td><td><b>{e(x["ticker"])}</b><div class="sub">{e(short_name(x["name"]))}</div></td>'
-                     f'<td>{long_date(x["date"], lang)}</td><td class="num">{eur(x["amount_eur"], lang)}</td></tr>' for x in m["executed"])
-    traded = (f'<table class="dec"><thead><tr><th>{t("action", lang)}</th><th>{t("fund", lang)}</th><th>{"Date" if lang == "en" else "Datum"}</th><th class="num">{t("amount", lang)}</th></tr></thead><tbody>{trades}</tbody></table>'
-              if trades else f'<p class="note">{t("mirror_no_trades", lang)}</p>')
-    planned = ""
-    if m["planned"]:
-        planned = (f'<h3>{t("mirror_planned", lang)}</h3><p class="small">' +
-                   e(", ".join(f'{x["ticker"]} {num(x["target_pct"], lang, 1)}%' for x in m["planned"])) + "</p>")
-    vs = t("mirror_vs", lang, d=long_date(m["start"], lang), m=num(m["since_start_return_pct"], lang, sign=True), u=num(m["us_since_start_return_pct"], lang, sign=True),
-           g=num(m["gap_vs_us_pts"], lang, sign=True), b=m["benchmark_label"], mb=num(m["benchmark_since_start_return_pct"], lang, sign=True))
-    return f'''<section class="page">
-<h2 class="top">{t("mirror_title", lang)}</h2>
-<p>{e(t("mirror_intro", lang))}</p>
-<p><b>{e(vs)}</b></p>
-<table><thead><tr><th>{t("fund", lang)} (UCITS)</th><th>{t("follows", lang)}</th><th>{t("kind", lang)}</th><th class="num">{"Value" if lang == "en" else "Waarde"}</th>
-<th class="num">{t("weight", lang)}</th><th class="num">{t("us_weight", lang)}</th></tr></thead><tbody>{"".join(rows)}</tbody></table>
-<h2>{t("mirror_traded", lang)}</h2>
-{traded}
-{planned}
-{page_method(f, lang, part="how")}
-</section>'''
+<table class="pos"><thead><tr><th>{t("fund", lang)}</th><th>{t("role", lang)}</th><th class="num">{"Value" if lang == "en" else "Waarde"}</th><th class="num">{t("weight", lang)}</th>
+<th class="num">{t("w1", lang)}</th><th class="num">{t("m3", lang)}</th><th>{t("trend", lang)}</th><th class="num">{t("rank", lang)}</th>
+<th class="mir">{t("mirror", lang)} (UCITS)</th><th class="num mir">{t("weight", lang)}</th></tr></thead><tbody>{"".join(rows)}</tbody></table>
+<div class="mirror-note"><p><b>{e(vs)}</b></p><p class="small">{e(t("mirror_intro", lang))}</p><p class="small">{e(traded + planned)}</p></div>
+</section>
+'''
 
 
 def page_scan(f, c, lang, method=""):
@@ -328,24 +329,21 @@ def page_scan(f, c, lang, method=""):
         mac.append(f'<tr><td>{e(m["label_" + lang])}{stale}</td><td class="num"><b>{num(m["value"], lang, nd)}{u}</b></td><td class="num">{num(m["value_1m_ago"], lang, nd)}{u if m["value_1m_ago"] is not None else ""}</td>'
                    f'<td class="num">{num(m["value_1y_ago"], lang, nd)}{u if m["value_1y_ago"] is not None else ""}</td><td class="num sub-inline">{(MONTHS[lang][int(m["date"][5:7]) - 1] + " " + m["date"][:4]) if monthly else long_date(m["date"], lang)}</td></tr>')
     watch = "".join(f"<li>{e(w)}</li>" for w in c.get("watch", []))
-    return f'''<section class="page">
-<h2 class="top">{t("scan", lang)}</h2>
+    return f'''<section class="flow">
+<h2>{t("scan", lang)}</h2>
 <div class="state"><span class="tag {"pos" if rg["state"] == "risk_on" else "neg"}-bg">{t("state", lang)}: {t(rg["state"], lang)}</span>
 <span>{t("breadth", lang, b=num(rg["breadth_pct"], lang, 1), t=rg["breadth_threshold_pct"])}</span></div>
 <p class="note">{t("scan_intro", lang, n=rg["n_ranked"])}</p>
 <h3>{t("top10", lang)}</h3><table class="scan">{head}<tbody>{"".join(srow(r) for r in f["scan_top10"])}</tbody></table>
-<h3>{t("bottom5", lang)}</h3><table class="scan">{head}<tbody>{"".join(srow(r) for r in f["scan_bottom5"])}</tbody></table>
 <h2>{t("watch", lang)}</h2><ul class="watch">{watch}</ul>
-</section>
-<section class="page">
-<h2 class="top">{t("markets", lang)}</h2>
+<h2>{t("markets", lang)}</h2>
 <p>{e(c["markets"])}</p>
 <table><thead><tr><th>{t("asset", lang)}</th><th class="num">{t("w1", lang)}</th><th class="num">{t("m3", lang)}</th><th class="num">{t("m12", lang)}</th></tr></thead><tbody>{mk}</tbody></table>
 <table class="gap"><thead><tr><th>{t("indicator", lang)}</th><th class="num">{t("latest", lang)}</th><th class="num">{t("m1ago", lang)}</th><th class="num">{t("y1ago", lang)}</th><th class="num">{t("asof", lang)}</th></tr></thead><tbody>{"".join(mac)}</tbody></table>
 {method}'''
 
 
-def page_method(f, lang, part="data"):
+def page_method(f, lang, ai=False):
     r = f["rules"]
     if lang == "nl":
         how = [
@@ -360,7 +358,8 @@ def page_method(f, lang, part="data"):
                 "Koersen: slotkoersen van de Amerikaanse fondsen in dollar (Yahoo Finance), posities gecontroleerd tegen Alpha Vantage, omgerekend naar euro met de EUR/USD-slotkoers van dezelfde dag; "
                 "de spiegel tegen slotkoersen in euro op Europese beurzen. Rendementen zijn koersrendementen zonder dividend. Transacties worden gemodelleerd met hele stukken en "
                 f"{num(r['cost_bps'] / 100, 'nl')}% geschatte kosten. Het rendement sinds de start (28 maart 2026) koppelt de waarde van het vorige rapportsysteem tot 7 augustus aan de herberekende waarde daarna. "
-                "Het commentaar is opgesteld met behulp van AI op basis van uitsluitend de cijfers in dit rapport; elk getal in de tekst wordt automatisch gecontroleerd.")
+                + ("Het commentaar is opgesteld met behulp van AI op basis van uitsluitend de cijfers in dit rapport; elk getal in de tekst wordt automatisch gecontroleerd." if ai
+                   else "Het commentaar is vaste tekst, automatisch gevuld met de cijfers in dit rapport."))
         disc = ("Dit rapport beschrijft fictieve modelportefeuilles die volgens vaste regels worden beheerd. Er wordt niet daadwerkelijk belegd. Het is algemene informatie en geen persoonlijk "
                 "beleggingsadvies: het houdt geen rekening met uw financiële situatie, doelen of risicobereidheid. Amerikaanse ETF's zijn voor Europese particuliere beleggers doorgaans niet verkrijgbaar; "
                 "de Europese spiegel laat zien hoe de portefeuille met UCITS-fondsen te volgen is. Beleggen brengt risico's met zich mee; u kunt (een deel van) uw inleg verliezen. "
@@ -378,15 +377,15 @@ def page_method(f, lang, part="data"):
                 "Prices: closing prices of the US funds in dollars (Yahoo Finance), holdings checked against Alpha Vantage, converted to euro at the same day's EUR/USD close; "
                 "the mirror at euro closing prices on European exchanges. Returns are price returns without dividends. Trades are modelled in whole shares with an estimated "
                 f"{num(r['cost_bps'] / 100, 'en')}% cost. The return since inception (28 March 2026) links the previous report system's value up to 7 August to the recalculated value after it. "
-                "The commentary is drafted with the help of AI from the figures in this report only; every number in the text is checked automatically.")
+                + ("The commentary is drafted with the help of AI from the figures in this report only; every number in the text is checked automatically." if ai
+                   else "The commentary is fixed text, filled in automatically with the figures in this report."))
         disc = ("This report describes hypothetical model portfolios managed by fixed rules. No money is actually invested. It is general information, not personal investment advice: "
                 "it does not take your financial situation, objectives or risk tolerance into account. US-listed ETFs are generally not available to European retail investors; "
                 "the European mirror shows how the portfolio can be followed with UCITS funds. Investing involves risk; you can lose some or all of your money. "
                 "Past performance is no guarantee of future results. Read the funds' key information documents (KID) before investing.")
     items = "".join(f"<li>{e(x)}</li>" for x in how)
-    if part == "how":
-        return f'<h2>{t("method", lang)}</h2><ol class="how">{items}</ol>'
-    return f'''<h2>{t("data", lang)}</h2><p class="small">{e(data)}</p>
+    return f'''<h2>{t("method", lang)}</h2><ol class="how">{items}</ol>
+<h2>{t("data", lang)}</h2><p class="small">{e(data)}</p>
 <h2>{t("disclaimer", lang)}</h2><p class="small">{e(disc)}</p>
 </section>'''
 
@@ -401,7 +400,7 @@ CSS = f"""
   @bottom-left {{ content: var(--footer); font: 7.5pt Inter; color: #8a8882; }}
   @bottom-right {{ content: counter(page) " / " counter(pages); font: 7.5pt Inter; color: #8a8882; }} }}
 html {{ font-family: Inter, sans-serif; font-size: 9pt; color: #1d1d1b; line-height: 1.45; }}
-.page {{ page-break-after: always; }} .page:last-child {{ page-break-after: auto; }}
+.page {{ page-break-after: always; }} .page:last-child, .page.flow {{ page-break-after: auto; }}
 .mast {{ display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #1d1d1b; padding-bottom: 6pt; margin-bottom: 14pt; }}
 .brand {{ font: 600 17pt InterDisplay, Inter; letter-spacing: -0.2pt; white-space: nowrap; }}
 .subbrand {{ font-size: 8.5pt; color: #6b6a66; }}
@@ -435,6 +434,8 @@ td {{ padding: 4pt 4pt; border-bottom: 1px solid #ecebe7; vertical-align: top; }
 .chart-head {{ display: flex; justify-content: space-between; font-size: 8pt; color: #52514e; margin-bottom: 2pt; }}
 .legend i {{ display: inline-block; width: 10pt; height: 2pt; vertical-align: middle; margin: 0 3pt 0 8pt; border-radius: 1pt; }}
 table.gap {{ margin-top: 10pt; }} h2.top {{ margin-top: 0; }}
+h2, h3 {{ break-after: avoid; }} tr, li, .mirror-note {{ break-inside: avoid; }}
+td.mir, th.mir {{ background: #f6f5f2; white-space: nowrap; }} table.pos td {{ white-space: nowrap; }} table.pos {{ font-size: 7.9pt; }} table.pos td, table.pos th {{ padding: 3pt 3pt; }} .mirror-note {{ margin-top: 6pt; }} .mirror-note p {{ margin: 0 0 3pt; }}
 b {{ font-feature-settings: "zero" 1; }}
 ul.watch, ol.how {{ margin: 0; padding-left: 14pt; }} ul.watch li {{ margin-bottom: 4pt; }}
 ol.how li {{ margin-bottom: 2.5pt; font-size: 8.5pt; }}
@@ -448,9 +449,9 @@ ol.how li {{ margin-bottom: 2.5pt; font-size: 8.5pt; }}
 """
 
 
-def render_html(f: dict, c: dict, lang: str) -> str:
+def render_html(f: dict, c: dict, lang: str, ai: bool = False) -> str:
     css = CSS.replace("var(--footer)", f'"{T["footer"][lang]}"')
-    body = page_summary(f, c, lang) + page_performance(f, c, lang) + page_mirror(f, c, lang) + page_scan(f, c, lang, method=page_method(f, lang))
+    body = page_summary(f, c, lang) + page_performance(f, c, lang) + page_scan(f, c, lang, method=page_method(f, lang, ai=ai))
     return f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><title>{t("title", lang)} {f["report_date"]}</title><style>{css}</style></head><body>{body}</body></html>'
 
 
@@ -474,7 +475,7 @@ def render(f: dict, c: dict, out_dir: Path) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     result = {}
     for lang in ("nl", "en"):
-        h = render_html(f, c[lang], lang)
+        h = render_html(f, c[lang], lang, ai=str(c.get("source", {}).get(lang, "")).startswith("ai:"))
         stem = f"weekly_etf_review_us_{'nl_' if lang == 'nl' else ''}{f['report_date'].replace('-', '')}"
         (out_dir / f"{stem}.html").write_text(h, encoding="utf-8")
         doc = HTML(string=h, base_url=str(ROOT)).render()

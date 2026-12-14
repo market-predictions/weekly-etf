@@ -1,0 +1,62 @@
+{
+ "source": {
+  "en": "fallback",
+  "nl": "fallback"
+ },
+ "problems": {
+  "en": [
+   "no OPENAI_API_KEY"
+  ],
+  "nl": [
+   "no OPENAI_API_KEY"
+  ]
+ },
+ "en": {
+  "headline": "SMH is the main reason the portfolio trails its benchmark",
+  "what_happened": "The model portfolio fell 0.71% this week, against -1.18% for the benchmark (70% SPY / 30% AGG). Since 7 August 2026 it returned -2.17% against 0.90%, a shortfall of 3.07 percentage points.",
+  "why": "The largest effect came from SMH: -5.20 percentage points (weight 27.0%, own return -20.68%). The strongest contribution came from CIBR: +1.82 percentage points.",
+  "what_we_do": "The rules lead to 2 trades this week; 1 new positions follow in the coming weeks because of the limit of 2 fund changes per week. The European mirror has returned -2.11% since 7 August 2026, against -2.17% for the US portfolio; 3 trades were executed this week.",
+  "trades": [
+   {
+    "id": "GSG",
+    "text": "Dropped to rank 16 of 49; a holding stays only while it ranks in the top 15."
+   },
+   {
+    "id": "PHO",
+    "text": "New: rank 4 of 49 in the scan, score 88, in an uptrend."
+   },
+   {
+    "id": "XLP",
+    "text": "New: rank 5 of 49 in the scan, score 85, in an uptrend. Planned for a later week: at most 2 fund changes per week."
+   }
+  ],
+  "markets": "Strongest asset class this week: Gold (5.08%); weakest: US equity (S&P 500) (-1.98%).",
+  "watch": [
+   "Planned: buy XLP (Consumer Staples Select Sector SPDR Fund)."
+  ]
+ },
+ "nl": {
+  "headline": "SMH is de belangrijkste reden voor de achterstand op de benchmark",
+  "what_happened": "De modelportefeuille daalde deze week 0,71%, tegen -1,18% voor de benchmark (70% SPY / 30% AGG). Sinds 7 augustus 2026 is het rendement -2,17% tegen 0,90%: een achterstand van 3,07 procentpunt.",
+  "why": "Het grootste effect kwam van SMH: -5,20 procentpunt (gewicht 27,0%, eigen rendement -20,68%). De sterkste bijdrage kwam van CIBR: +1,82 procentpunt.",
+  "what_we_do": "De regels leiden deze week tot 2 transacties; 1 nieuwe posities volgen in de komende weken vanwege het maximum van 2 fondswissels per week. De Europese spiegel staat sinds 7 augustus 2026 op -2,11%, tegen -2,17% voor de Amerikaanse portefeuille; 3 transacties werden deze week uitgevoerd.",
+  "trades": [
+   {
+    "id": "GSG",
+    "text": "Gezakt naar plaats 16 van 49; een positie blijft alleen zolang ze in de top 15 staat."
+   },
+   {
+    "id": "PHO",
+    "text": "Nieuw: plaats 4 van 49 in de scan, score 88, opwaartse trend."
+   },
+   {
+    "id": "XLP",
+    "text": "Nieuw: plaats 5 van 49 in de scan, score 85, opwaartse trend. Gepland voor een volgende week: maximaal 2 fondswissels per week."
+   }
+  ],
+  "markets": "Sterkste categorie deze week: Goud (5,08%); zwakste: Amerikaanse aandelen (S&P 500) (-1,98%).",
+  "watch": [
+   "Gepland: koop XLP (Consumer Staples Select Sector SPDR Fund)."
+  ]
+ }
+}
