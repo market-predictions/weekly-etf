@@ -1,6 +1,6 @@
 # Opportunity radar (information only: it never changes a decision). Code: v2/radar.py.
 # The owner writes and approves the themes (max 6); the report shows only what the data say about them.
-# A thesis older than theme_review_days is marked "to review". approved_by_owner: true = draft (shown as such).
+# A thesis older than theme_review_days is marked "to review". approved_by_owner: false = draft (shown as such).
 parameters:
   watch_from_rank: 6        # rank 1-5 are the satellite slots themselves
   watch_to_rank: 20
