@@ -1,6 +1,6 @@
 # Opportunity radar (information only: it never changes a decision). Code: v2/radar.py.
 # The owner writes and approves the themes (max 6); the report shows only what the data say about them.
-# A thesis older than theme_review_days is marked "to review". approved_by_owner: false = draft (shown as such).
+# A thesis older than theme_review_days is marked "to review". approved_by_owner: true = draft (shown as such).
 parameters:
   watch_from_rank: 6        # rank 1-5 are the satellite slots themselves
   watch_to_rank: 20
@@ -17,39 +17,39 @@ themes:
     thesis_nl: Uitgaven aan digitale beveiliging groeien mee met cloud, AI en geopolitiek risico.
     funds: [CIBR]
     as_of: 2026-12-14
-    approved_by_owner: false
+    approved_by_owner: true
   - name_en: Defence
     name_nl: Defensie
     thesis_en: NATO members are raising defence budgets for years to come.
     thesis_nl: NAVO-landen verhogen hun defensiebudgetten voor jaren.
     funds: [ITA]
     as_of: 2026-12-14
-    approved_by_owner: false
+    approved_by_owner: true
   - name_en: Power grid and electrification
     name_nl: Stroomnet en elektrificatie
     thesis_en: Data centres, electrification and reshoring need large grid investment.
     thesis_nl: Datacenters, elektrificatie en terughalen van productie vragen grote investeringen in het stroomnet.
     funds: [GRID, PAVE]
     as_of: 2026-12-14
-    approved_by_owner: false
+    approved_by_owner: true
   - name_en: Healthcare
     name_nl: Zorg
     thesis_en: Ageing populations support steady demand; healthcare can hold up when growth slows.
     thesis_nl: Vergrijzing houdt de vraag stabiel; zorg kan standhouden als de groei vertraagt.
     funds: [XLV, XBI]
     as_of: 2026-12-14
-    approved_by_owner: false
+    approved_by_owner: true
   - name_en: Water
     name_nl: Water
     thesis_en: Water scarcity and ageing networks require steady investment.
     thesis_nl: Waterschaarste en verouderde netten vragen blijvende investeringen.
     funds: [PHO]
     as_of: 2026-12-14
-    approved_by_owner: false
+    approved_by_owner: true
   - name_en: Developed markets outside the US
     name_nl: Ontwikkelde markten buiten de VS
     thesis_en: Lower valuations than US equities and less concentration in a few tech stocks.
     thesis_nl: Lagere waarderingen dan Amerikaanse aandelen en minder afhankelijk van een paar techfondsen.
     funds: [IEFA, VGK, EWJ]
     as_of: 2026-12-14
-    approved_by_owner: false
+    approved_by_owner: true
