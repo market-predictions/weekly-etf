@@ -17,3 +17,6 @@ date,type,id,isin,shares,price_eur,amount_eur,reason
 2026-11-18,buy,SPY,,80,664.2484,53139.87,resize: weight 0.0% vs target 65.0% (band 2%)
 2026-11-18,buy,XBI,,18,131.94,2374.92,resize: weight 5.0% vs target 8.0% (band 2%)
 2026-11-18,buy,XLV,,11,164.8067,1812.87,resize: weight 5.8% vs target 8.0% (band 2%)
+2026-11-25,sell,PAVE,,107,46.8699,5015.08,trend_down: close 46.87 below 200-day average 47.64 for 2 consecutive weeks
+2026-11-25,sell,SMH,,25,385.3764,9634.41,trend_down: close 385.38 below 200-day average 457.50 for 2 consecutive weeks
+2026-11-25,buy,SPY,,23,653.7881,15037.13,resize: weight 50.1% vs target 65.0% (band 2%)
