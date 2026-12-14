@@ -13,3 +13,7 @@ date,type,line,shares,price_eur,amount_eur,reason
 2026-11-19,sell,U3O8.DE,190,8.59,1632.1,follows US decision of 2026-11-18
 2026-11-19,sell,VVSM.DE,188,79.48,14942.24,follows US decision of 2026-11-18
 2026-11-19,buy,SXR8.DE,74,719.28,53226.72,follows US decision of 2026-11-18
+2026-11-26,sell,PAVE.MI,115,43.925,5051.38,follows US decision of 2026-11-25
+2026-11-26,sell,VVSM.DE,132,71.36,9419.52,follows US decision of 2026-11-25
+2026-11-26,buy,2B70.DE,214,9.827,2102.98,follows US decision of 2026-11-25
+2026-11-26,buy,SXR8.DE,20,712.14,14242.8,follows US decision of 2026-11-25
