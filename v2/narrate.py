@@ -37,12 +37,12 @@ Never write field names or codes with underscores (such as risk_on or risk_off);
 
 Return a JSON object with exactly these keys, written in the requested language. The first page tells one story in three short parts — keep each part focused on its own question:
 - "headline": one sentence, at most 14 words: the single most important thing about the portfolio this week or since the start.
-- "what_happened": 2-3 sentences. How did the portfolio do this week and since the start, compared with the benchmark? Lead with the result.
-- "why": 2-3 sentences. Explain the gap with the benchmark using "attribution.since_start" (and "attribution.week" if relevant): name the one or two items with the largest contribution in points ("pts"), with their own return ("own_return_pct") and weight at the start ("start_weight_pct"). Cash counts as an item: idle cash costs return when the benchmark rises. Contributions are in percentage points of the gap.
-- "what_we_do": 2-3 sentences. What the rules decided this week and why, in plain words (summarise the trades and deferred changes; details follow in a table).
-- "trades": a list with one object {"id": <ticker>, "text": <one sentence>} per trade, then one per deferred change (say it is planned for a later week and why).
-- "markets": 3-4 sentences on the market panel and the macro indicators.
-- "watch": a list of 2-3 short sentences on what the rules are watching next (e.g. held funds whose rank or trend is close to a threshold, deferred changes).
+- "what_happened": 2-3 sentences, at most 45 words. How did the portfolio do this week and since the start, compared with the benchmark? Lead with the result.
+- "why": 2-3 sentences, at most 45 words. Explain the gap with the benchmark using "attribution.since_start" (and "attribution.week" if relevant): name the one or two items with the largest contribution in points ("pts"), with their own return ("own_return_pct") and weight at the start ("start_weight_pct"). Cash counts as an item: idle cash costs return when the benchmark rises. Contributions are in percentage points of the gap.
+- "what_we_do": 2-3 sentences, at most 50 words. What the rules decided this week and why, in plain words (summarise the trades and deferred changes; details follow in a table).
+- "trades": a list with one object {"id": <ticker>, "text": <one sentence, at most 35 words>} per trade, then one per deferred change (say it is planned for a later week and why).
+- "markets": 2-3 sentences, at most 60 words, on the market panel and the macro indicators.
+- "watch": a list of 2-3 short sentences (at most 20 words each) on what the rules are watching next (e.g. held funds whose rank or trend is close to a threshold, deferred changes, a "candidate" from "radar"). The radar and its themes are information only: never say a radar fund will be bought.
 """
 
 
@@ -103,6 +103,23 @@ def unknown_numbers(text: str, lang: str, allowed: set[float]) -> list[str]:
     return bad
 
 
+# Length budget: the report is tested at exactly these lengths (acceptance.worst_week), so longer text could break the page limit.
+LIMITS = {"headline": 16, "what_happened": 45, "why": 45, "what_we_do": 50, "markets": 60, "watch_items": 3, "watch_item": 20, "trade": 35}
+
+
+def length_problems(sections: dict) -> list[str]:
+    problems = []
+    for k in ("headline", "what_happened", "why", "what_we_do", "markets"):
+        if len(str(sections.get(k, "")).split()) > LIMITS[k]:
+            problems.append(f"{k} longer than {LIMITS[k]} words")
+    watch = sections.get("watch", [])
+    if len(watch) > LIMITS["watch_items"] or any(len(str(w).split()) > LIMITS["watch_item"] for w in watch):
+        problems.append(f"watch: at most {LIMITS['watch_items']} items of {LIMITS['watch_item']} words")
+    if any(isinstance(t, dict) and len(str(t.get("text", "")).split()) > LIMITS["trade"] for t in sections.get("trades", [])):
+        problems.append(f"trade text longer than {LIMITS['trade']} words")
+    return problems
+
+
 def check(sections: dict, lang: str, facts: dict) -> list[str]:
     problems = []
     for k in SECTIONS:
@@ -160,6 +177,8 @@ def _call_claude(facts: dict, lang: str, feedback: str | None) -> dict:
 
 def _facts_for_model(facts: dict) -> dict:
     slim = {k: v for k, v in facts.items() if k not in ("chart",)}
+    if "radar" in slim:
+        slim["radar"] = {k: v for k, v in slim["radar"].items() if k != "log"}
     return slim
 
 
@@ -284,7 +303,7 @@ def narrate(facts: dict) -> dict:
             for attempt in (1, 2):
                 try:
                     cand = _call_claude(model_facts, lang, feedback)
-                    problems = check(cand, lang, facts)
+                    problems = check(cand, lang, facts) + length_problems(cand)
                     if not problems:
                         sections = cand
                         out["source"][lang] = f"ai:claude-{os.environ.get('V2_CLAUDE_MODEL', 'sonnet')}:attempt{attempt}"

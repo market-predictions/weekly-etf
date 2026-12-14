@@ -67,7 +67,7 @@ T = {
     "risk_on": {"en": "Risk-on", "nl": "Risicobereid"}, "risk_off": {"en": "Risk-off (defensive)", "nl": "Defensief"},
     "breadth": {"en": "{b}% of ranked funds in an uptrend (defensive below {t}% with US equities in a downtrend)",
                 "nl": "{b}% van de gerangschikte fondsen in een opwaartse trend (defensief onder {t}% bij een dalende trend in Amerikaanse aandelen)"},
-    "top10": {"en": "Top 10", "nl": "Top 10"},
+    "top5": {"en": "Top 5", "nl": "Top 5"},
     "held": {"en": "held", "nl": "in bezit"}, "new": {"en": "new", "nl": "nieuw"},
     "markets": {"en": "Markets and macro", "nl": "Markten en macro"},
     "asset": {"en": "Asset class", "nl": "Categorie"},
@@ -305,7 +305,7 @@ def page_scan(f, c, lang, method=""):
         flags = []
         if r["held"]:
             flags.append(f'<span class="pill">{t("held", lang)}</span>')
-        if r.get("new_in_top10"):
+        if r.get("new_in_top5"):
             flags.append(f'<span class="pill new">{t("new", lang)}</span>')
         bar = f'<span class="bar"><span style="width:{max(2, r["score"])}%"></span></span>'
         return (f'<tr><td class="num">{r["rank"]}</td><td><b>{e(r["id"])}</b> {"".join(flags)}<div class="sub">{e(short_name(r["name"]))}</div></td>'
@@ -334,7 +334,8 @@ def page_scan(f, c, lang, method=""):
 <div class="state"><span class="tag {"pos" if rg["state"] == "risk_on" else "neg"}-bg">{t("state", lang)}: {t(rg["state"], lang)}</span>
 <span>{t("breadth", lang, b=num(rg["breadth_pct"], lang, 1), t=rg["breadth_threshold_pct"])}</span></div>
 <p class="note">{t("scan_intro", lang, n=rg["n_ranked"])}</p>
-<h3>{t("top10", lang)}</h3><table class="scan">{head}<tbody>{"".join(srow(r) for r in f["scan_top10"])}</tbody></table>
+<h3>{t("top5", lang)}</h3><table class="scan">{head}<tbody>{"".join(srow(r) for r in f["scan_top5"])}</tbody></table>
+{radar_html(f, lang)}
 <h2>{t("watch", lang)}</h2><ul class="watch">{watch}</ul>
 <h2>{t("markets", lang)}</h2>
 <p>{e(c["markets"])}</p>
@@ -347,12 +348,10 @@ def page_method(f, lang, ai=False):
     r = f["rules"]
     if lang == "nl":
         how = [
-            f"Kern: SPY (Amerikaanse aandelen) en AGG (Amerikaanse obligaties). Daaromheen {r['satellites']['risk_on']} satellieten van circa {num(r['satellite_weight_pct'], 'nl', 0)}% en een kleine kaspositie (doel {num(r['cash_target_pct'], 'nl', 0)}%).",
-            "Elke week worden alle fondsen gerangschikt op rendement in euro over 3, 6 en 12 maanden; de sterkste met een opwaartse trend vullen de satellietplaatsen, één per thema, sector of regio.",
+            f"Kern: SPY (Amerikaanse aandelen) en AGG (obligaties), daaromheen {r['satellites']['risk_on']} satellieten van circa {num(r['satellite_weight_pct'], 'nl', 0)}% en circa {num(r['cash_target_pct'], 'nl', 0)}% kas. Satellieten zijn de sterkste fondsen op rendement in euro over 3, 6 en 12 maanden met een opwaartse trend, één per thema, sector of regio.",
             f"Een satelliet blijft zolang hij in de top 15 staat en de trend op is; een nieuw fonds vervangt hem alleen bij minstens {r['replacement_margin_pts']} punten meer. Verkoop op trend volgt na twee weken onder het 200-daags gemiddelde.",
-            f"Defensief bij een dalende trend in Amerikaanse aandelen en zwakke breedte: {r['satellites']['risk_off']} satellieten, de rest in kortlopend Amerikaans staatspapier (BIL).",
-            f"Maximaal {r['max_changes_per_week']} fondswissels per week. Doel: meedoen met de markt en grote verliezen beperken; de regels beloven geen beter rendement dan de benchmark.",
-            "De Europese spiegel volgt elk besluit in UCITS-fondsen op de eerstvolgende Europese slotkoers; een positie wordt alleen aangepast bij meer dan 2 punten afwijking.",
+            f"Defensief bij een dalende trend en zwakke breedte: {r['satellites']['risk_off']} satellieten, de rest in kortlopend staatspapier (BIL). Maximaal {r['max_changes_per_week']} fondswissels per week. Doel: meedoen met de markt en grote verliezen beperken; geen belofte van een beter rendement dan de benchmark.",
+            "De Europese spiegel volgt elk besluit in UCITS-fondsen op de eerstvolgende Europese slotkoers; een positie wordt pas aangepast bij meer dan 2 punten afwijking.",
         ]
         data = ("Benchmark: 70% Amerikaanse aandelen (SPY) en 30% Amerikaanse obligaties (AGG), in euro, wekelijks geherbalanceerd; voor de spiegel 70% SXR8 en 30% EUNA. "
                 "Koersen: slotkoersen van de Amerikaanse fondsen in dollar (Yahoo Finance), posities gecontroleerd tegen Alpha Vantage, omgerekend naar euro met de EUR/USD-slotkoers van dezelfde dag; "
@@ -366,11 +365,9 @@ def page_method(f, lang, ai=False):
                 "In het verleden behaalde resultaten bieden geen garantie voor de toekomst. Lees voor u belegt de essentiële-informatiedocumenten (KID) van de fondsen.")
     else:
         how = [
-            f"Core: SPY (US equities) and AGG (US bonds). Around it {r['satellites']['risk_on']} satellites of about {num(r['satellite_weight_pct'], 'en', 0)}% and a small cash position (target {num(r['cash_target_pct'], 'en', 0)}%).",
-            "Every week all funds are ranked on 3-, 6- and 12-month returns in euro; the strongest in an uptrend fill the satellite slots, one per theme, sector or region.",
-            f"A satellite stays while it ranks in the top 15 and its trend is up; a newcomer replaces it only if it scores at least {r['replacement_margin_pts']} points higher. A trend sale follows two weeks below the 200-day average.",
-            f"Defensive when US equities are in a downtrend and breadth is weak: {r['satellites']['risk_off']} satellites, the rest in short-dated US Treasury bills (BIL).",
-            f"At most {r['max_changes_per_week']} fund changes per week. Aim: keep up with the market and limit large losses; the rules do not promise to beat the benchmark.",
+            f"Core: SPY (US equities) and AGG (bonds), with {r['satellites']['risk_on']} satellites of about {num(r['satellite_weight_pct'], 'en', 0)}% and about {num(r['cash_target_pct'], 'en', 0)}% cash. Satellites are the strongest funds on 3-, 6- and 12-month euro returns in an uptrend, one per theme, sector or region.",
+            f"A satellite stays while it ranks in the top 15 with its trend up; a newcomer replaces it only if it scores at least {r['replacement_margin_pts']} points higher. A trend sale follows two weeks below the 200-day average.",
+            f"Defensive when US equities trend down and breadth is weak: {r['satellites']['risk_off']} satellites, the rest in Treasury bills (BIL). At most {r['max_changes_per_week']} fund changes per week. Aim: keep up with the market and limit large losses; no promise to beat the benchmark.",
             "The European mirror follows every decision in UCITS funds at the next European close; a line is only resized when it is more than 2 points off.",
         ]
         data = ("Benchmark: 70% US equities (SPY) and 30% US bonds (AGG), in euro, rebalanced weekly; for the mirror 70% SXR8 and 30% EUNA. "
@@ -389,6 +386,72 @@ def page_method(f, lang, ai=False):
 <h2>{t("disclaimer", lang)}</h2><p class="small">{e(disc)}</p>
 </section>'''
 
+
+
+# ── Opportunity radar (information only) ─────────────────────────────────────
+RADAR_T = {
+    "radar": {"en": "Opportunity radar", "nl": "Kansenradar"},
+    "radar_intro": {"en": "Information only, no decisions. Watching: not held, rank {a}–{b}, trend up. Candidate: also 2 weeks in the top {k} with trend up, ahead of {ref} over 12 months ({rr}%), score up on {w} weeks ago, no overlap with a holding.",
+                    "nl": "Alleen informatie, geen besluit. Volgen: niet in bezit, rang {a}–{b}, trend op. Kandidaat: daarnaast 2 weken in de top {k} met trend op, over 12 maanden beter dan {ref} ({rr}%), score hoger dan {w} weken geleden, geen overlap met bezit."},
+    "radar_threshold": {"en": " With all satellite slots filled, a newcomer needs a score of at least {s} under the current rules.",
+                        "nl": " Met alle satellietplaatsen bezet heeft een nieuw fonds volgens de huidige regels een score van minstens {s} nodig."},
+    "radar_none": {"en": "No fund meets the watch conditions this week.", "nl": "Geen fonds voldoet deze week aan de voorwaarden om te volgen."},
+    "stage": {"en": "Stage", "nl": "Fase"}, "candidate": {"en": "Candidate", "nl": "Kandidaat"}, "watch_stage": {"en": "Watching", "nl": "Volgen"},
+    "rank_then": {"en": "Rank (then)", "nl": "Rang (toen)"}, "score_then": {"en": "Score (then)", "nl": "Score (toen)"},
+    "missing": {"en": "Still needed", "nl": "Nog nodig"},
+    "m_top_two_weeks": {"en": "top {k} 2 wk", "nl": "top {k} 2 wk"},
+    "m_trend_two_weeks": {"en": "trend 2 wk", "nl": "trend 2 wk"},
+    "m_beats_reference": {"en": "> {ref} 12 mo", "nl": "> {ref} 12 mnd"},
+    "m_improving": {"en": "score up", "nl": "score omhoog"},
+    "m_no_overlap": {"en": "no overlap", "nl": "geen overlap"},
+    "themes": {"en": "Themes we follow", "nl": "Thema's die we volgen"},
+    "themes_intro": {"en": "The owner's themes, checked against the data: confirmed = best fund in the top {k}, trend up and ahead of {ref} over 12 months.",
+                     "nl": "Thema's van de beheerder, getoetst aan de data: bevestigd = beste fonds in de top {k}, trend op en over 12 maanden beter dan {ref}."},
+    "theme": {"en": "Theme", "nl": "Thema"}, "status": {"en": "Status", "nl": "Status"},
+    "confirmed": {"en": "Confirmed", "nl": "Bevestigd"}, "partly": {"en": "Partly", "nl": "Deels"},
+    "not_confirmed": {"en": "Not confirmed", "nl": "Niet bevestigd"}, "no_data": {"en": "No data", "nl": "Geen data"},
+    "draft": {"en": "draft", "nl": "concept"}, "review": {"en": "to review", "nl": "te herzien"},
+}
+
+
+def rt(key: str, lang: str, **kw) -> str:
+    return RADAR_T[key][lang].format(**kw)
+
+
+def radar_html(f: dict, lang: str) -> str:
+    rd = f.get("radar")
+    if not rd:
+        return ""
+    k, ref = rd["keep_limit"], rd["reference"]
+    intro = rt("radar_intro", lang, a=6, b=20, k=k, ref=ref, rr=num(rd["reference_return_12m_pct"], lang, 1, True), w=rd["compare_weeks"])
+    if rd.get("entry_threshold_score") is not None:
+        intro += rt("radar_threshold", lang, s=rd["entry_threshold_score"])
+    rows = []
+    for x in rd["items"]:
+        need = ", ".join(rt("m_" + m, lang, k=k, ref=ref) for m in x["missing"]) or "–"
+        tag = (f'<span class="tag buy">{rt("candidate", lang)}</span>' if x["stage"] == "candidate" else f'<span class="tag planned">{rt("watch_stage", lang)}</span>')
+        rows.append(f'<tr><td class="nw"><b>{e(x["id"])}</b> <span class="sub-inline">{e(short_name(x["name"])[:24])}</span></td><td>{tag}</td>'
+                    f'<td class="num">{x["rank"]} <span class="sub-inline">({x["rank_before"] if x["rank_before"] is not None else "–"})</span></td>'
+                    f'<td class="num">{x["score"]} <span class="sub-inline">({x["score_before"] if x["score_before"] is not None else "–"})</span></td>'
+                    f'<td class="num {tone(x["return_12m_pct"])}">{num(x["return_12m_pct"], lang, 1, True)}%</td><td class="small">{e(need)}</td></tr>')
+    table = (f'<table class="scan"><thead><tr><th>{t("fund", lang)}</th><th>{rt("stage", lang)}</th><th class="num">{rt("rank_then", lang)}</th>'
+             f'<th class="num">{rt("score_then", lang)}</th><th class="num">{t("m12", lang)}</th><th>{rt("missing", lang)}</th></tr></thead><tbody>{"".join(rows)}</tbody></table>'
+             if rows else f'<p class="note">{rt("radar_none", lang)}</p>')
+    th_rows = []
+    for th in rd["themes"]:
+        flags = ("" if th["approved"] else f' <span class="pill">{rt("draft", lang)}</span>') + (f' <span class="pill">{rt("review", lang)}</span>' if th["review_due"] else "")
+        held = f' <span class="pill">{t("held", lang)}</span>' if th["held"] else ""
+        st = th["status"]
+        cls = {"confirmed": "buy", "partly": "planned", "not_confirmed": "sell", "no_data": "planned"}[st]
+        th_rows.append(f'<tr><td><b>{e(th["name_" + lang])}</b>{flags}<div class="sub">{e(th["thesis_" + lang])}</div></td>'
+                       f'<td class="nw"><b>{e(th["best"] or "–")}</b>{held}</td><td class="num">{th["rank"] or "–"}</td><td>{t(th["trend"], lang) if th["trend"] else "–"}</td>'
+                       f'<td class="num {tone(th["return_12m_pct"])}">{num(th["return_12m_pct"], lang, 1, True)}%</td><td><span class="tag {cls}">{rt(st, lang)}</span></td></tr>')
+    themes = ""
+    if th_rows:
+        themes = (f'<h3>{rt("themes", lang)}</h3><p class="note">{rt("themes_intro", lang, k=k, ref=ref)}</p>'
+                  f'<table class="scan"><thead><tr><th>{rt("theme", lang)}</th><th>{t("fund", lang)}</th><th class="num">{t("rank", lang)}</th><th>{t("trend", lang)}</th>'
+                  f'<th class="num">{t("m12", lang)}</th><th>{rt("status", lang)}</th></tr></thead><tbody>{"".join(th_rows)}</tbody></table>')
+    return f'<h3>{rt("radar", lang)}</h3><p class="note">{e(intro)}</p>{table}{themes}'
 
 CSS = f"""
 @font-face {{ font-family: Inter; src: url('{(FONTS / "Inter-Regular.otf").as_uri()}'); font-weight: 400; }}
@@ -439,6 +502,7 @@ td.mir, th.mir {{ background: #f6f5f2; white-space: nowrap; }} table.pos td {{ w
 b {{ font-feature-settings: "zero" 1; }}
 ul.watch, ol.how {{ margin: 0; padding-left: 14pt; }} ul.watch li {{ margin-bottom: 4pt; }}
 ol.how li {{ margin-bottom: 2.5pt; font-size: 8.5pt; }}
+td.nw {{ white-space: nowrap; }} table.scan td {{ padding: 2.5pt 4pt; }} table.scan .sub {{ display: inline; margin-left: 3pt; }}
 .small {{ font-size: 7.8pt; color: #3a3936; margin: 0 0 4pt; }}
 .kpis {{ margin-bottom: 12pt; }}
 .story {{ display: flex; gap: 16pt; margin-top: 8pt; border-top: 1px solid #e6e4df; padding-top: 4pt; }}
