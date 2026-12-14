@@ -1,17 +1,23 @@
 name: Weekly ETF Review US (v2)
 
-# Every Thursday 05:00 UTC on Wednesday's closing prices. GitHub may start
-# scheduled jobs late; the run date is derived from the latest completed
-# Wednesday, so a late start produces the same report.
+# Wednesday 22:23 UTC, after the US close (21:00 UTC), on Wednesday's closing prices; a backup start
+# Thursday 02:23 UTC. GitHub started the old Thursday 04:23 schedule 1–15 hours late (Nov–Dec 2026),
+# missing "before 08:00". The run date is the latest completed Wednesday, and a week already in the
+# state is skipped (ALREADY_DONE), so the backup start or a late start produces the same report.
 on:
   schedule:
-    - cron: "23 4 * * 4"   # off the top of the hour: GitHub delays or drops busy :00 schedules (missed on 2026-11-19)
+    - cron: "23 22 * * 3"
+    - cron: "23 2 * * 4"
   workflow_dispatch:
     inputs:
       rehearsal:
         description: "Rehearsal: replay the latest saved week on a scratch copy (state untouched; trial email to owner only)"
         type: boolean
         default: true
+      report_date:
+        description: "Catch up one missed week (a Wednesday, YYYY-MM-DD, the first one after the saved state): state is saved, nothing is emailed. Leave empty otherwise."
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -35,7 +41,9 @@ jobs:
       MRKT_RPRTS_MAIL_TO: ${{ secrets.MRKT_RPRTS_MAIL_TO }}
       MRKT_RPRTS_MAIL_TO_NL: ${{ secrets.MRKT_RPRTS_MAIL_TO_NL }}
       V2_TRIAL_TO: ${{ secrets.V2_TRIAL_TO }}
-      V2_REHEARSAL: ${{ github.event_name == 'workflow_dispatch' && inputs.rehearsal && '1' || '0' }}
+      V2_REHEARSAL: ${{ github.event_name == 'workflow_dispatch' && inputs.rehearsal && inputs.report_date == '' && '1' || '0' }}
+      V2_REPORT_DATE: ${{ github.event_name == 'workflow_dispatch' && inputs.report_date || '' }}
+      V2_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.report_date != '' && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

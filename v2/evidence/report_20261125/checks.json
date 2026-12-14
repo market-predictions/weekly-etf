@@ -1,0 +1,62 @@
+{
+ "report_date": "2026-11-25",
+ "commentary_source": {
+  "en": "fallback",
+  "nl": "fallback"
+ },
+ "commentary_problems": {
+  "en": [
+   "no OPENAI_API_KEY"
+  ],
+  "nl": [
+   "no OPENAI_API_KEY"
+  ]
+ },
+ "render": {
+  "nl": {
+   "pages": 4,
+   "problems": []
+  },
+  "en": {
+   "pages": 4,
+   "problems": []
+  }
+ },
+ "price_checks": {
+  "CIBR": "verified",
+  "GSG": "verified",
+  "PAVE": "verified",
+  "SMH": "verified",
+  "SPY": "verified",
+  "XBI": "verified",
+  "XLU": "verified",
+  "XLV": "verified"
+ },
+ "macro": {
+  "ecb_deposit_rate": {
+   "available": true,
+   "date": "2026-11-25",
+   "stale": false
+  },
+  "fed_funds_effective": {
+   "available": true,
+   "date": "2026-11-25",
+   "stale": false
+  },
+  "us_10y_yield": {
+   "available": true,
+   "date": "2026-11-25",
+   "stale": false
+  },
+  "eurusd": {
+   "available": true,
+   "date": "2026-11-25",
+   "stale": false
+  },
+  "us_inflation": {
+   "available": false,
+   "date": null,
+   "stale": null
+  }
+ }
+}

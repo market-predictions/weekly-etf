@@ -84,6 +84,45 @@ def report_renders() -> None:
         res = R.render(facts, commentary, Path(tmp))
     for lang, r in res.items():
         check(r["pages"] <= 5 and not r["problems"], f"report {lang.upper()} ≤ 5 pages, no layout problems ({r['pages']} pages{'; ' + '; '.join(r['problems']) if r['problems'] else ''})")
+    wf, wc = worst_week(facts, commentary)
+    with tempfile.TemporaryDirectory() as tmp:
+        res = R.render(wf, wc, Path(tmp))
+    for lang, r in res.items():
+        check(r["pages"] <= 5 and not r["problems"], f"busiest plausible week, report {lang.upper()} ≤ 5 pages ({r['pages']} pages{'; ' + '; '.join(r['problems']) if r['problems'] else ''})")
+
+
+def worst_week(facts: dict, commentary: dict) -> tuple[dict, dict]:
+    """The busiest week the rules allow, on top of the current state.
+
+    Prevents: the 26-11 failure, where the first week with mirror trades pushed the report to 6 pages and
+    blocked every run after it; the plain render above only sees the current (often quiet) week.
+    Sizes: 12 trades (2 fund changes = 4 trades, plus a resize of every other holding), 5 deferred
+    changes, every mirror line traded and replanned, 3 mirror lines still to sell, and commentary at
+    the longest length the prompt allows (3 sentences per part, 3 watch items).
+    """
+    import copy
+    f, c = copy.deepcopy(facts), copy.deepcopy(commentary)
+    pos = f["positions"] or [{"id": "SPY", "name": "SPDR S&P 500 ETF Trust"}]
+    long_why = "Weight 21.0% against target 8.0%, resized because the difference is larger than the band of 2 percentage points."
+    f["trades"] = [{"side": "sell" if k % 2 else "buy", "id": pos[k % len(pos)]["id"], "name": pos[k % len(pos)]["name"], "amount_eur": 12345,
+                    "kind": "resize", "why": "resize", "detail": long_why} for k in range(12)]
+    f["deferred"] = [{"id": pos[k % len(pos)]["id"], "name": pos[k % len(pos)]["name"], "kind": "exit" if k % 2 else "entry"} for k in range(5)]
+    m = f["mirror"]
+    m["positions"] = m["positions"] + [{"line": f"SOLD{k}.DE", "ticker": f"SOLD{k}", "name": "iShares MSCI World ex USA Small Cap Value Factor UCITS",
+                                         "us_ids": [], "kind": "sold", "weight_pct": 5.0, "us_weight_pct": 0.0, "value_eur": 5000.0} for k in range(3)]
+    lines = [(p["line"], p["ticker"], p["name"]) for p in m["positions"]] + [(p["mirror_line"], p["mirror_line"].split(".")[0], p["name"]) for p in pos if p.get("mirror_line")]
+    m["executed"] = [{"date": f["report_date"], "side": "sell" if k % 2 else "buy", "line": ln, "ticker": tk, "name": nm, "amount_eur": 12345}
+                     for k, (ln, tk, nm) in enumerate((lines * 2)[:14])]
+    m["planned"] = [{"line": ln, "ticker": tk, "name": nm, "target_pct": 8.0} for ln, tk, nm in (lines * 2)[:12]]
+    for lang in ("en", "nl"):
+        s = c[lang]
+        sentence = "The portfolio moved with its benchmark this week while the largest satellites explained most of the difference in return since the start. "
+        for k in ("what_happened", "why", "what_we_do"):
+            s[k] = sentence * 3
+        s["markets"] = sentence * 4
+        s["watch"] = [sentence.strip()] * 3
+        s["trades"] = [{"id": tr["id"], "text": long_why} for tr in f["trades"]]
+    return f, c
 
 
 def rules_hold() -> None:

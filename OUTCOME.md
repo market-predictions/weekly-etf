@@ -27,3 +27,4 @@
 - 2026-11-15 — Geen inflatieregel in deze portefeuille: die is alleen op eurozonedata getoetst.
 - 2026-11-15 — Een satelliet die verkocht moet worden maar op de wissellimiet wacht, wordt intussen teruggebracht tot het maximum van 10% (een herweging, geen wissel).
 - 2026-11-15 — Geld dat wacht op een uitgestelde aankoop staat tijdelijk in SPY in plaats van in kas (simulatie: kas tijdens de omzetting ~3% in plaats van 44–63%).
+- 2026-12-14 — Rapport ingekort zodat het niet meer vastloopt (runs 26-11 t/m 10-12 faalden op 6 pagina's): VS-posities en spiegel in één tabel, "Onderste 5" weg, secties lopen door; acceptatie toetst ook de drukst denkbare week. Schema wo 22:23 UTC + reserve do 02:23 UTC. Gemiste weken 25-11, 02-12, 09-12 ingehaald zonder mail.

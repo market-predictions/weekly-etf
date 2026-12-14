@@ -1,0 +1,987 @@
+{
+ "report_date": "2026-11-25",
+ "inception": null,
+ "mirror": {
+  "start": "2026-08-07",
+  "value_eur": 101529.32,
+  "cash_eur": 6189.66,
+  "cash_pct": 6.1,
+  "week_return_pct": -3.44,
+  "since_start_return_pct": -7.98,
+  "us_since_start_return_pct": -5.42,
+  "gap_vs_us_pts": -2.55,
+  "benchmark_label": "70% SXR8 / 30% EUNA",
+  "benchmark_week_return_pct": -2.61,
+  "benchmark_since_start_return_pct": -3.17,
+  "positions": [
+   {
+    "line": "SXR8.DE",
+    "ticker": "SXR8",
+    "name": "iShares Core S&P 500 UCITS",
+    "us_ids": [
+     "SPY"
+    ],
+    "kind": "twin",
+    "shares": 74,
+    "price_eur": 690.04,
+    "value_eur": 51062.96,
+    "weight_pct": 50.3,
+    "us_weight_pct": 64.6
+   },
+   {
+    "line": "SXRS.DE",
+    "ticker": "SXRS",
+    "name": "iShares Diversified Commodity Swap UCITS (Bloomberg Commodity)",
+    "us_ids": [
+     "GSG"
+    ],
+    "kind": "proxy",
+    "shares": 1168,
+    "price_eur": 8.63,
+    "value_eur": 10085.68,
+    "weight_pct": 9.9,
+    "us_weight_pct": 8.1
+   },
+   {
+    "line": "VVSM.DE",
+    "ticker": "VVSM",
+    "name": "VanEck Semiconductor UCITS",
+    "us_ids": [],
+    "kind": "sold",
+    "shares": 132,
+    "price_eur": 66.19,
+    "value_eur": 8737.08,
+    "weight_pct": 8.6,
+    "us_weight_pct": 0.0
+   },
+   {
+    "line": "CBRS.DE",
+    "ticker": "CBRS",
+    "name": "First Trust Nasdaq Cybersecurity UCITS",
+    "us_ids": [
+     "CIBR"
+    ],
+    "kind": "twin",
+    "shares": 151,
+    "price_eur": 51.73,
+    "value_eur": 7811.23,
+    "weight_pct": 7.7,
+    "us_weight_pct": 8.0
+   },
+   {
+    "line": "QDVG.DE",
+    "ticker": "QDVG",
+    "name": "iShares S&P 500 Health Care Sector UCITS",
+    "us_ids": [
+     "XLV"
+    ],
+    "kind": "twin",
+    "shares": 454,
+    "price_eur": 13.45,
+    "value_eur": 6106.3,
+    "weight_pct": 6.0,
+    "us_weight_pct": 7.7
+   },
+   {
+    "line": "2B70.DE",
+    "ticker": "2B70",
+    "name": "iShares Nasdaq US Biotechnology UCITS",
+    "us_ids": [
+     "XBI"
+    ],
+    "kind": "proxy",
+    "shares": 632,
+    "price_eur": 9.63,
+    "value_eur": 6088.69,
+    "weight_pct": 6.0,
+    "us_weight_pct": 7.9
+   },
+   {
+    "line": "PAVE.MI",
+    "ticker": "PAVE",
+    "name": "Global X U.S. Infrastructure Development UCITS",
+    "us_ids": [],
+    "kind": "sold",
+    "shares": 115,
+    "price_eur": 42.47,
+    "value_eur": 4884.05,
+    "weight_pct": 4.8,
+    "us_weight_pct": 0.0
+   },
+   {
+    "line": "2B7A.DE",
+    "ticker": "2B7A",
+    "name": "iShares S&P 500 Utilities Sector UCITS",
+    "us_ids": [
+     "XLU"
+    ],
+    "kind": "twin",
+    "shares": 57,
+    "price_eur": 9.89,
+    "value_eur": 563.67,
+    "weight_pct": 0.6,
+    "us_weight_pct": 0.5
+   }
+  ],
+  "executed": [
+   {
+    "date": "2026-11-19",
+    "side": "sell",
+    "line": "CBRS.DE",
+    "ticker": "CBRS",
+    "name": "First Trust Nasdaq Cybersecurity UCITS",
+    "shares": 247,
+    "price_eur": 56.4,
+    "amount_eur": 13931,
+    "decided": "2026-11-18"
+   },
+   {
+    "date": "2026-11-19",
+    "side": "sell",
+    "line": "EXUS.DE",
+    "ticker": "EXUS",
+    "name": "Xtrackers MSCI World ex USA UCITS",
+    "shares": 671,
+    "price_eur": 39.44,
+    "amount_eur": 26461,
+    "decided": "2026-11-18"
+   },
+   {
+    "date": "2026-11-19",
+    "side": "sell",
+    "line": "U3O8.DE",
+    "ticker": "U3O8",
+    "name": "Sprott Uranium Miners UCITS",
+    "shares": 190,
+    "price_eur": 8.59,
+    "amount_eur": 1632,
+    "decided": "2026-11-18"
+   },
+   {
+    "date": "2026-11-19",
+    "side": "sell",
+    "line": "VVSM.DE",
+    "ticker": "VVSM",
+    "name": "VanEck Semiconductor UCITS",
+    "shares": 188,
+    "price_eur": 79.48,
+    "amount_eur": 14942,
+    "decided": "2026-11-18"
+   },
+   {
+    "date": "2026-11-19",
+    "side": "buy",
+    "line": "SXR8.DE",
+    "ticker": "SXR8",
+    "name": "iShares Core S&P 500 UCITS",
+    "shares": 74,
+    "price_eur": 719.28,
+    "amount_eur": 53227,
+    "decided": "2026-11-18"
+   }
+  ],
+  "planned": [
+   {
+    "line": "SXR8.DE",
+    "ticker": "SXR8",
+    "name": "iShares Core S&P 500 UCITS",
+    "target_pct": 64.6
+   },
+   {
+    "line": "SXRS.DE",
+    "ticker": "SXRS",
+    "name": "iShares Diversified Commodity Swap UCITS (Bloomberg Commodity)",
+    "target_pct": 8.1
+   },
+   {
+    "line": "CBRS.DE",
+    "ticker": "CBRS",
+    "name": "First Trust Nasdaq Cybersecurity UCITS",
+    "target_pct": 8.0
+   },
+   {
+    "line": "2B70.DE",
+    "ticker": "2B70",
+    "name": "iShares Nasdaq US Biotechnology UCITS",
+    "target_pct": 7.9
+   },
+   {
+    "line": "QDVG.DE",
+    "ticker": "QDVG",
+    "name": "iShares S&P 500 Health Care Sector UCITS",
+    "target_pct": 7.7
+   },
+   {
+    "line": "2B7A.DE",
+    "ticker": "2B7A",
+    "name": "iShares S&P 500 Utilities Sector UCITS",
+    "target_pct": 0.5
+   }
+  ],
+  "n_proxy": 2,
+  "n_cash_line": 0
+ },
+ "data_through": "2026-11-25",
+ "track_record_start": "2026-08-07",
+ "benchmark": {
+  "label": "70% SPY / 30% AGG",
+  "weights": {
+   "SPY": 0.7,
+   "AGG": 0.3
+  }
+ },
+ "portfolio": {
+  "value_eur": 104318.37,
+  "value_before_trades_eur": 104348.06,
+  "cash_eur": 3273.31,
+  "cash_pct": 3.1,
+  "week_return_pct": -0.98,
+  "since_start_return_pct": -5.42,
+  "benchmark_week_return_pct": -0.7,
+  "benchmark_since_start_return_pct": -0.6,
+  "difference_vs_benchmark_pts": -4.83,
+  "n_positions": 6,
+  "start_value_eur": 110331.09
+ },
+ "regime": {
+  "state": "risk_on",
+  "breadth_pct": 55.1,
+  "world_equity_trend": "up",
+  "breadth_threshold_pct": 40,
+  "n_ranked": 49
+ },
+ "attribution": {
+  "since_start": {
+   "from": "2026-08-07",
+   "to": "2026-11-25",
+   "gap_pts": -4.85,
+   "benchmark_return_pct": -0.6,
+   "items": [
+    {
+     "id": "SMH",
+     "name": "VanEck Semiconductor ETF",
+     "pts": -5.2,
+     "own_return_pct": -23.78,
+     "start_weight_pct": 27.0
+    },
+    {
+     "id": "IEFA",
+     "name": "iShares Core MSCI EAFE ETF",
+     "pts": -0.83,
+     "own_return_pct": -4.0,
+     "start_weight_pct": 24.8
+    },
+    {
+     "id": "URNM",
+     "name": "Sprott Uranium Miners ETF",
+     "pts": -0.57,
+     "own_return_pct": -31.98,
+     "start_weight_pct": 2.1
+    },
+    {
+     "id": "SPY",
+     "name": "SPDR S&P 500 ETF Trust",
+     "pts": -0.44,
+     "own_return_pct": -2.56,
+     "start_weight_pct": 0.0
+    },
+    {
+     "id": "PAVE",
+     "name": "Global X U.S. Infrastructure Development ETF",
+     "pts": -0.36,
+     "own_return_pct": -7.96,
+     "start_weight_pct": 4.9
+    },
+    {
+     "id": "CASH",
+     "name": "Cash",
+     "pts": 0.02,
+     "own_return_pct": 0.0,
+     "start_weight_pct": 2.3
+    },
+    {
+     "id": "XLU",
+     "name": "Utilities Select Sector SPDR Fund",
+     "pts": 0.03,
+     "own_return_pct": 5.13,
+     "start_weight_pct": 0.5
+    },
+    {
+     "id": "XBI",
+     "name": "SPDR S&P Biotech ETF",
+     "pts": 0.47,
+     "own_return_pct": 4.62,
+     "start_weight_pct": 5.0
+    },
+    {
+     "id": "CIBR",
+     "name": "First Trust NASDAQ Cybersecurity ETF",
+     "pts": 0.63,
+     "own_return_pct": 1.89,
+     "start_weight_pct": 19.5
+    },
+    {
+     "id": "XLV",
+     "name": "Health Care Select Sector SPDR Fund",
+     "pts": 0.85,
+     "own_return_pct": 16.55,
+     "start_weight_pct": 4.8
+    },
+    {
+     "id": "GSG",
+     "name": "iShares S&P GSCI Commodity-Indexed Trust",
+     "pts": 0.93,
+     "own_return_pct": 9.63,
+     "start_weight_pct": 9.1
+    }
+   ],
+   "residual_pts": -0.38
+  },
+  "week": {
+   "from": "2026-11-18",
+   "to": "2026-11-25",
+   "gap_pts": -0.31,
+   "benchmark_return_pct": -0.7,
+   "items": [
+    {
+     "id": "SMH",
+     "name": "VanEck Semiconductor ETF",
+     "pts": -0.71,
+     "own_return_pct": -7.81,
+     "start_weight_pct": 9.9
+    },
+    {
+     "id": "SPY",
+     "name": "SPDR S&P 500 ETF Trust",
+     "pts": -0.44,
+     "own_return_pct": -1.57,
+     "start_weight_pct": 50.4
+    },
+    {
+     "id": "CIBR",
+     "name": "First Trust NASDAQ Cybersecurity ETF",
+     "pts": -0.02,
+     "own_return_pct": -1.0,
+     "start_weight_pct": 8.0
+    },
+    {
+     "id": "PAVE",
+     "name": "Global X U.S. Infrastructure Development ETF",
+     "pts": -0.02,
+     "own_return_pct": -1.03,
+     "start_weight_pct": 4.8
+    },
+    {
+     "id": "XLU",
+     "name": "Utilities Select Sector SPDR Fund",
+     "pts": 0.01,
+     "own_return_pct": 0.42,
+     "start_weight_pct": 0.5
+    },
+    {
+     "id": "CASH",
+     "name": "Cash",
+     "pts": 0.02,
+     "own_return_pct": 0.0,
+     "start_weight_pct": 3.5
+    },
+    {
+     "id": "GSG",
+     "name": "iShares S&P GSCI Commodity-Indexed Trust",
+     "pts": 0.05,
+     "own_return_pct": -0.06,
+     "start_weight_pct": 8.0
+    },
+    {
+     "id": "XLV",
+     "name": "Health Care Select Sector SPDR Fund",
+     "pts": 0.18,
+     "own_return_pct": 1.67,
+     "start_weight_pct": 7.5
+    },
+    {
+     "id": "XBI",
+     "name": "SPDR S&P Biotech ETF",
+     "pts": 0.65,
+     "own_return_pct": 8.27,
+     "start_weight_pct": 7.3
+    }
+   ],
+   "residual_pts": -0.03
+  }
+ },
+ "trades": [
+  {
+   "side": "sell",
+   "id": "PAVE",
+   "name": "Global X U.S. Infrastructure Development ETF",
+   "shares": 107,
+   "price_eur": 46.87,
+   "amount_eur": 5015,
+   "kind": "exit",
+   "why": "trend_down",
+   "detail": "close 46.87 below 200-day average 47.64 for 2 consecutive weeks",
+   "rank": 23,
+   "score": 53,
+   "replaced_by": null,
+   "params": {
+    "close": 46.87,
+    "sma200": 47.64
+   }
+  },
+  {
+   "side": "sell",
+   "id": "SMH",
+   "name": "VanEck Semiconductor ETF",
+   "shares": 25,
+   "price_eur": 385.38,
+   "amount_eur": 9634,
+   "kind": "exit",
+   "why": "trend_down",
+   "detail": "close 385.38 below 200-day average 457.50 for 2 consecutive weeks",
+   "rank": 36,
+   "score": 36,
+   "replaced_by": null,
+   "params": {
+    "close": 385.38,
+    "sma200": 457.5
+   }
+  },
+  {
+   "side": "buy",
+   "id": "SPY",
+   "name": "SPDR S&P 500 ETF Trust",
+   "shares": 23,
+   "price_eur": 653.79,
+   "amount_eur": 15037,
+   "kind": "resize",
+   "why": "resize",
+   "detail": "weight 50.1% vs target 65.0% (band 2%)",
+   "rank": null,
+   "score": null,
+   "replaced_by": null,
+   "params": {
+    "weight_pct": 50.1,
+    "target_pct": 65.0,
+    "band_pts": 2
+   }
+  }
+ ],
+ "deferred": [
+  {
+   "id": "XLU",
+   "name": "Utilities Select Sector SPDR Fund",
+   "kind": "exit",
+   "why": "rank_dropped",
+   "detail": "rank 17 of 49 (keep while ≤ 15)",
+   "params": {
+    "rank": 17,
+    "n": 49,
+    "keep_limit": 15
+   }
+  },
+  {
+   "id": "AGG",
+   "name": "iShares Core U.S. Aggregate Bond ETF",
+   "kind": "entry",
+   "why": "core_or_defensive",
+   "detail": "core/defensive allocation",
+   "params": {
+    "target_pct": 17.1
+   }
+  },
+  {
+   "id": "USO",
+   "name": "United States Oil Fund",
+   "kind": "entry",
+   "why": "selected",
+   "detail": "rank 1 of 49, score 94, uptrend",
+   "params": {
+    "rank": 1,
+    "n": 49,
+    "score": 94
+   }
+  }
+ ],
+ "decision_notes": [
+  "buys scaled to 98% of target by the cash/deployment limit"
+ ],
+ "positions": [
+  {
+   "id": "SPY",
+   "name": "SPDR S&P 500 ETF Trust",
+   "role": "core",
+   "shares": 103,
+   "price_eur": 653.79,
+   "value_eur": 67340.17,
+   "weight_pct": 64.6,
+   "week_return_pct": -1.57,
+   "return_3m_pct": -1.17,
+   "trend": "up",
+   "rank": null,
+   "score": null,
+   "mirror_line": "SXR8.DE",
+   "mirror_kind": "twin"
+  },
+  {
+   "id": "GSG",
+   "name": "iShares S&P GSCI Commodity-Indexed Trust",
+   "role": "satellite",
+   "shares": 285,
+   "price_eur": 29.57,
+   "value_eur": 8428.65,
+   "weight_pct": 8.1,
+   "week_return_pct": -0.06,
+   "return_3m_pct": 3.18,
+   "trend": "up",
+   "rank": 6,
+   "score": 82,
+   "mirror_line": "SXRS.DE",
+   "mirror_kind": "proxy"
+  },
+  {
+   "id": "CIBR",
+   "name": "First Trust NASDAQ Cybersecurity ETF",
+   "role": "satellite",
+   "shares": 97,
+   "price_eur": 86.51,
+   "value_eur": 8391.06,
+   "weight_pct": 8.0,
+   "week_return_pct": -1.0,
+   "return_3m_pct": 0.04,
+   "trend": "up",
+   "rank": 7,
+   "score": 80,
+   "mirror_line": "CBRS.DE",
+   "mirror_kind": "twin"
+  },
+  {
+   "id": "XBI",
+   "name": "SPDR S&P Biotech ETF",
+   "role": "satellite",
+   "shares": 58,
+   "price_eur": 142.85,
+   "value_eur": 8285.51,
+   "weight_pct": 7.9,
+   "week_return_pct": 8.27,
+   "return_3m_pct": -1.02,
+   "trend": "up",
+   "rank": 8,
+   "score": 80,
+   "mirror_line": "2B70.DE",
+   "mirror_kind": "proxy"
+  },
+  {
+   "id": "XLV",
+   "name": "Health Care Select Sector SPDR Fund",
+   "role": "satellite",
+   "shares": 48,
+   "price_eur": 167.56,
+   "value_eur": 8042.72,
+   "weight_pct": 7.7,
+   "week_return_pct": 1.67,
+   "return_3m_pct": 13.83,
+   "trend": "up",
+   "rank": 3,
+   "score": 91,
+   "mirror_line": "QDVG.DE",
+   "mirror_kind": "twin"
+  },
+  {
+   "id": "XLU",
+   "name": "Utilities Select Sector SPDR Fund",
+   "role": "satellite",
+   "shares": 14,
+   "price_eur": 39.78,
+   "value_eur": 556.95,
+   "weight_pct": 0.5,
+   "week_return_pct": 0.42,
+   "return_3m_pct": 7.39,
+   "trend": "up",
+   "rank": 17,
+   "score": 64,
+   "mirror_line": "2B7A.DE",
+   "mirror_kind": "twin"
+  }
+ ],
+ "scan_top10": [
+  {
+   "rank": 1,
+   "id": "USO",
+   "name": "United States Oil Fund",
+   "score": 94,
+   "return_3m_pct": 14.4,
+   "return_6m_pct": 13.7,
+   "return_12m_pct": 108.5,
+   "trend": "up",
+   "held": false,
+   "new_in_top10": false
+  },
+  {
+   "rank": 2,
+   "id": "XLP",
+   "name": "Consumer Staples Select Sector SPDR Fund",
+   "score": 92,
+   "return_3m_pct": 15.4,
+   "return_6m_pct": 16.2,
+   "return_12m_pct": 25.8,
+   "trend": "up",
+   "held": false,
+   "new_in_top10": false
+  },
+  {
+   "rank": 3,
+   "id": "XLV",
+   "name": "Health Care Select Sector SPDR Fund",
+   "score": 91,
+   "return_3m_pct": 13.8,
+   "return_6m_pct": 29.4,
+   "return_12m_pct": 24.2,
+   "trend": "up",
+   "held": true,
+   "new_in_top10": false
+  },
+  {
+   "rank": 4,
+   "id": "PHO",
+   "name": "Invesco Water Resources ETF",
+   "score": 87,
+   "return_3m_pct": 13.9,
+   "return_6m_pct": 25.0,
+   "return_12m_pct": 14.4,
+   "trend": "up",
+   "held": false,
+   "new_in_top10": false
+  },
+  {
+   "rank": 5,
+   "id": "XLE",
+   "name": "Energy Select Sector SPDR Fund",
+   "score": 84,
+   "return_3m_pct": 4.0,
+   "return_6m_pct": 13.7,
+   "return_12m_pct": 43.4,
+   "trend": "up",
+   "held": false,
+   "new_in_top10": false
+  },
+  {
+   "rank": 6,
+   "id": "GSG",
+   "name": "iShares S&P GSCI Commodity-Indexed Trust",
+   "score": 82,
+   "return_3m_pct": 3.2,
+   "return_6m_pct": 7.3,
+   "return_12m_pct": 48.7,
+   "trend": "up",
+   "held": true,
+   "new_in_top10": true
+  },
+  {
+   "rank": 7,
+   "id": "CIBR",
+   "name": "First Trust NASDAQ Cybersecurity ETF",
+   "score": 80,
+   "return_3m_pct": 0.0,
+   "return_6m_pct": 20.5,
+   "return_12m_pct": 37.4,
+   "trend": "up",
+   "held": true,
+   "new_in_top10": false
+  },
+  {
+   "rank": 8,
+   "id": "XBI",
+   "name": "SPDR S&P Biotech ETF",
+   "score": 80,
+   "return_3m_pct": -1.0,
+   "return_6m_pct": 22.4,
+   "return_12m_pct": 37.5,
+   "trend": "up",
+   "held": true,
+   "new_in_top10": true
+  },
+  {
+   "rank": 9,
+   "id": "XLF",
+   "name": "Financial Select Sector SPDR Fund",
+   "score": 76,
+   "return_3m_pct": 3.8,
+   "return_6m_pct": 17.2,
+   "return_12m_pct": 14.3,
+   "trend": "up",
+   "held": false,
+   "new_in_top10": false
+  },
+  {
+   "rank": 10,
+   "id": "USMV",
+   "name": "iShares MSCI USA Min Vol Factor ETF",
+   "score": 76,
+   "return_3m_pct": 5.9,
+   "return_6m_pct": 12.0,
+   "return_12m_pct": 13.9,
+   "trend": "up",
+   "held": false,
+   "new_in_top10": false
+  }
+ ],
+ "market": [
+  {
+   "id": "SPY",
+   "label_en": "US equity (S&P 500)",
+   "label_nl": "Amerikaanse aandelen (S&P 500)",
+   "week_pct": -1.57,
+   "return_3m_pct": -0.5,
+   "return_12m_pct": 11.6
+  },
+  {
+   "id": "QQQ",
+   "label_en": "US tech (Nasdaq 100)",
+   "label_nl": "Amerikaanse tech (Nasdaq 100)",
+   "week_pct": -3.61,
+   "return_3m_pct": -5.3,
+   "return_12m_pct": 9.4
+  },
+  {
+   "id": "IWM",
+   "label_en": "US small caps",
+   "label_nl": "Amerikaanse small caps",
+   "week_pct": -0.18,
+   "return_3m_pct": -4.4,
+   "return_12m_pct": 15.3
+  },
+  {
+   "id": "IEFA",
+   "label_en": "Developed markets ex-US",
+   "label_nl": "Ontwikkelde markten buiten de VS",
+   "week_pct": -0.87,
+   "return_3m_pct": -2.8,
+   "return_12m_pct": 10.8
+  },
+  {
+   "id": "EEM",
+   "label_en": "Emerging markets",
+   "label_nl": "Opkomende markten",
+   "week_pct": -2.28,
+   "return_3m_pct": -10.7,
+   "return_12m_pct": 10.1
+  },
+  {
+   "id": "AGG",
+   "label_en": "US bonds",
+   "label_nl": "Amerikaanse obligaties",
+   "week_pct": 1.35,
+   "return_3m_pct": 4.9,
+   "return_12m_pct": 0.7
+  },
+  {
+   "id": "TLT",
+   "label_en": "Long US Treasuries",
+   "label_nl": "Lange Amerikaanse staatsobligaties",
+   "week_pct": 2.8,
+   "return_3m_pct": 5.0,
+   "return_12m_pct": -4.2
+  },
+  {
+   "id": "GLD",
+   "label_en": "Gold",
+   "label_nl": "Goud",
+   "week_pct": -3.76,
+   "return_3m_pct": -17.4,
+   "return_12m_pct": -9.5
+  }
+ ],
+ "macro": {
+  "ecb_deposit_rate": {
+   "label_en": "ECB deposit rate",
+   "label_nl": "ECB-depositorente",
+   "unit": "%",
+   "source": "ecb",
+   "series": "FM/D.U2.EUR.4F.KR.DFR.LEV",
+   "date": "2026-11-25",
+   "value": 2.5,
+   "value_1m_ago": 2.5,
+   "value_1y_ago": 2.0,
+   "value_3m_ago": 2.25,
+   "stale": false,
+   "available": true
+  },
+  "fed_funds_effective": {
+   "label_en": "US federal funds rate (effective)",
+   "label_nl": "Amerikaanse federal funds-rente (effectief)",
+   "unit": "%",
+   "source": "nyfed",
+   "series": "effr",
+   "date": "2026-11-25",
+   "value": 3.88,
+   "value_1m_ago": 3.88,
+   "value_1y_ago": 3.88,
+   "value_3m_ago": 3.63,
+   "stale": false,
+   "available": true
+  },
+  "us_10y_yield": {
+   "label_en": "US 10-year Treasury yield",
+   "label_nl": "Rente 10-jaars Amerikaanse staatsobligaties",
+   "unit": "%",
+   "source": "treasury",
+   "series": "10 Yr",
+   "date": "2026-11-25",
+   "value": 4.85,
+   "value_1m_ago": 5.0,
+   "value_1y_ago": 4.01,
+   "value_3m_ago": 4.73,
+   "stale": false,
+   "available": true
+  },
+  "eurusd": {
+   "label_en": "EUR/USD",
+   "label_nl": "EUR/USD",
+   "unit": "",
+   "source": "ecb",
+   "series": "EXR/D.USD.EUR.SP00.A",
+   "date": "2026-11-25",
+   "value": 1.0935,
+   "value_1m_ago": 1.1188,
+   "value_1y_ago": 1.1551,
+   "value_3m_ago": 1.1643,
+   "stale": false,
+   "available": true
+  },
+  "us_inflation": {
+   "label_en": "US inflation (CPI, y/y)",
+   "label_nl": "Inflatie VS (CPI, j/j)",
+   "unit": "%",
+   "source": "bls",
+   "series": "CUUR0000SA0",
+   "available": false,
+   "error": "ValueError: could not convert string to float: '-'"
+  }
+ },
+ "chart": [
+  {
+   "date": "2026-08-07",
+   "portfolio_index": 100.0,
+   "benchmark_index": 100.0,
+   "mirror_index": 100.0
+  },
+  {
+   "date": "2026-08-12",
+   "portfolio_index": 101.15,
+   "benchmark_index": 99.83,
+   "mirror_index": 100.89
+  },
+  {
+   "date": "2026-08-19",
+   "portfolio_index": 98.34,
+   "benchmark_index": 98.41,
+   "mirror_index": 97.98
+  },
+  {
+   "date": "2026-08-26",
+   "portfolio_index": 97.98,
+   "benchmark_index": 98.32,
+   "mirror_index": 97.6
+  },
+  {
+   "date": "2026-09-02",
+   "portfolio_index": 98.06,
+   "benchmark_index": 98.52,
+   "mirror_index": 97.41
+  },
+  {
+   "date": "2026-09-09",
+   "portfolio_index": 98.83,
+   "benchmark_index": 97.81,
+   "mirror_index": 98.63
+  },
+  {
+   "date": "2026-09-16",
+   "portfolio_index": 99.36,
+   "benchmark_index": 98.18,
+   "mirror_index": 99.0
+  },
+  {
+   "date": "2026-09-23",
+   "portfolio_index": 103.42,
+   "benchmark_index": 100.08,
+   "mirror_index": 103.19
+  },
+  {
+   "date": "2026-09-30",
+   "portfolio_index": 103.54,
+   "benchmark_index": 99.81,
+   "mirror_index": 103.49
+  },
+  {
+   "date": "2026-10-07",
+   "portfolio_index": 105.88,
+   "benchmark_index": 102.21,
+   "mirror_index": 105.72
+  },
+  {
+   "date": "2026-10-14",
+   "portfolio_index": 102.48,
+   "benchmark_index": 101.73,
+   "mirror_index": 103.02
+  },
+  {
+   "date": "2026-10-21",
+   "portfolio_index": 102.4,
+   "benchmark_index": 101.85,
+   "mirror_index": 101.44
+  },
+  {
+   "date": "2026-10-28",
+   "portfolio_index": 105.15,
+   "benchmark_index": 102.93,
+   "mirror_index": 104.07
+  },
+  {
+   "date": "2026-11-04",
+   "portfolio_index": 99.05,
+   "benchmark_index": 101.86,
+   "mirror_index": 97.77
+  },
+  {
+   "date": "2026-11-11",
+   "portfolio_index": 98.84,
+   "benchmark_index": 101.39,
+   "mirror_index": 99.76
+  },
+  {
+   "date": "2026-11-18",
+   "portfolio_index": 95.51,
+   "benchmark_index": 100.1,
+   "mirror_index": 95.3
+  },
+  {
+   "date": "2026-11-25",
+   "portfolio_index": 94.55,
+   "benchmark_index": 99.4,
+   "mirror_index": 92.02
+  }
+ ],
+ "rules": {
+  "satellites": {
+   "risk_on": 5,
+   "risk_off": 3
+  },
+  "satellite_weight_pct": 8.0,
+  "max_changes_per_week": 2,
+  "replacement_margin_pts": 25,
+  "cash_target_pct": 3.0,
+  "cost_bps": 10
+ },
+ "price_checks": {
+  "CIBR": "verified",
+  "GSG": "verified",
+  "PAVE": "verified",
+  "SMH": "verified",
+  "SPY": "verified",
+  "XBI": "verified",
+  "XLU": "verified",
+  "XLV": "verified"
+ }
+}

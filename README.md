@@ -5,7 +5,7 @@ Wekelijks, regelgebaseerd rapport (NL + EN) over een modelportefeuille van in de
 - **Doel en definitie van klaar:** [`OUTCOME.md`](OUTCOME.md)
 - **Werkwijze voor AI-assistenten:** [`AGENTS.md`](AGENTS.md)
 - **Hoe het werkt:** [`v2/README.md`](v2/README.md)
-- **Wekelijkse run:** `.github/workflows/weekly.yml` (donderdag 05:00 UTC)
+- **Wekelijkse run:** `.github/workflows/weekly.yml` (woensdag 22:23 UTC, reserve donderdag 02:23 UTC)
 - **Acceptatie:** `.github/workflows/acceptance.yml` (elke PR en push naar `main`)
 
 De vorige opzet (maart–november 2026) staat ongewijzigd in branch `archive/v1-pre-outcome-model-2026-11-15`.

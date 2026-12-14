@@ -1,0 +1,90 @@
+{
+ "source": {
+  "en": "fallback",
+  "nl": "fallback"
+ },
+ "problems": {
+  "en": [
+   "no OPENAI_API_KEY"
+  ],
+  "nl": [
+   "no OPENAI_API_KEY"
+  ]
+ },
+ "en": {
+  "headline": "SMH is the main reason the portfolio trails its benchmark",
+  "what_happened": "The model portfolio fell 0.98% this week, against -0.70% for the benchmark (70% SPY / 30% AGG). Since 7 August 2026 it returned -5.42% against -0.60%, a shortfall of 4.83 percentage points.",
+  "why": "The largest effect came from SMH: -5.20 percentage points (weight 27.0%, own return -23.78%). The strongest contribution came from GSG: +0.93 percentage points.",
+  "what_we_do": "The rules lead to 3 trades this week; 3 new positions follow in the coming weeks because of the limit of 2 fund changes per week. The European mirror has returned -7.98% since 7 August 2026, against -5.42% for the US portfolio; 5 trades were executed this week.",
+  "trades": [
+   {
+    "id": "PAVE",
+    "text": "Price 46.87 has been below its 200-day average (47.64) for two weeks running: the trend has turned, so the position is closed."
+   },
+   {
+    "id": "SMH",
+    "text": "Price 385.38 has been below its 200-day average (457.50) for two weeks running: the trend has turned, so the position is closed."
+   },
+   {
+    "id": "SPY",
+    "text": "Weight 50.1% against a target of 65.0%; resized because the gap exceeds 2 percentage points."
+   },
+   {
+    "id": "XLU",
+    "text": "Dropped to rank 17 of 49; a holding stays only while it ranks in the top 15. Planned for a later week: at most 2 fund changes per week."
+   },
+   {
+    "id": "AGG",
+    "text": "Core or defensive position, target weight 17.1%. Planned for a later week: at most 2 fund changes per week."
+   },
+   {
+    "id": "USO",
+    "text": "New: rank 1 of 49 in the scan, score 94, in an uptrend. Planned for a later week: at most 2 fund changes per week."
+   }
+  ],
+  "markets": "Strongest asset class this week: Long US Treasuries (2.80%); weakest: Gold (-3.76%).",
+  "watch": [
+   "Planned: sell XLU (Utilities Select Sector SPDR Fund).",
+   "Planned: buy AGG (iShares Core U.S. Aggregate Bond ETF).",
+   "Planned: buy USO (United States Oil Fund)."
+  ]
+ },
+ "nl": {
+  "headline": "SMH is de belangrijkste reden voor de achterstand op de benchmark",
+  "what_happened": "De modelportefeuille daalde deze week 0,98%, tegen -0,70% voor de benchmark (70% SPY / 30% AGG). Sinds 7 augustus 2026 is het rendement -5,42% tegen -0,60%: een achterstand van 4,83 procentpunt.",
+  "why": "Het grootste effect kwam van SMH: -5,20 procentpunt (gewicht 27,0%, eigen rendement -23,78%). De sterkste bijdrage kwam van GSG: +0,93 procentpunt.",
+  "what_we_do": "De regels leiden deze week tot 3 transacties; 3 nieuwe posities volgen in de komende weken vanwege het maximum van 2 fondswissels per week. De Europese spiegel staat sinds 7 augustus 2026 op -7,98%, tegen -5,42% voor de Amerikaanse portefeuille; 5 transacties werden deze week uitgevoerd.",
+  "trades": [
+   {
+    "id": "PAVE",
+    "text": "Koers 46,87 staat twee weken op rij onder het 200-daags gemiddelde (47,64): de trend is gekeerd, de positie wordt gesloten."
+   },
+   {
+    "id": "SMH",
+    "text": "Koers 385,38 staat twee weken op rij onder het 200-daags gemiddelde (457,50): de trend is gekeerd, de positie wordt gesloten."
+   },
+   {
+    "id": "SPY",
+    "text": "Gewicht 50,1% tegen doel 65,0%; bijgesteld omdat het verschil groter is dan 2 procentpunt."
+   },
+   {
+    "id": "XLU",
+    "text": "Gezakt naar plaats 17 van 49; een positie blijft alleen zolang ze in de top 15 staat. Gepland voor een volgende week: maximaal 2 fondswissels per week."
+   },
+   {
+    "id": "AGG",
+    "text": "Kern- of defensieve positie, doelgewicht 17,1%. Gepland voor een volgende week: maximaal 2 fondswissels per week."
+   },
+   {
+    "id": "USO",
+    "text": "Nieuw: plaats 1 van 49 in de scan, score 94, opwaartse trend. Gepland voor een volgende week: maximaal 2 fondswissels per week."
+   }
+  ],
+  "markets": "Sterkste categorie deze week: Lange Amerikaanse staatsobligaties (2,80%); zwakste: Goud (-3,76%).",
+  "watch": [
+   "Gepland: verkoop XLU (Utilities Select Sector SPDR Fund).",
+   "Gepland: koop AGG (iShares Core U.S. Aggregate Bond ETF).",
+   "Gepland: koop USO (United States Oil Fund)."
+  ]
+ }
+}
