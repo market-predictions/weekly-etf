@@ -12,7 +12,7 @@ import os
 import re
 from typing import Any
 
-import requests
+import subprocess
 
 LANGS = ("en", "nl")
 SECTIONS = ("headline", "what_happened", "why", "what_we_do", "trades", "markets", "watch")
@@ -121,19 +121,35 @@ def check(sections: dict, lang: str, facts: dict) -> list[str]:
 
 
 # ── Model call ───────────────────────────────────────────────────────────────
-def _call_openai(facts: dict, lang: str, feedback: str | None) -> dict:
-    key = os.environ["OPENAI_API_KEY"]
-    model = os.environ.get("V2_OPENAI_MODEL", "gpt-4o")
+def _parse_json(text: str) -> dict:
+    """The model is asked for bare JSON; tolerate a ```json fence or text around it."""
+    m = re.search(r"\{.*\}", text, re.S)
+    if not m:
+        raise ValueError("no JSON object in model answer")
+    return json.loads(m.group(0))
+
+
+def _call_claude(facts: dict, lang: str, feedback: str | None) -> dict:
+    """One call to Claude through the Claude Code CLI, authenticated with the owner's
+    Claude subscription (CLAUDE_CODE_OAUTH_TOKEN from `claude setup-token`): no API key
+    or separate credits. No tools, no session saved; the prompt goes in on stdin."""
+    model = os.environ.get("V2_CLAUDE_MODEL", "sonnet")
     lang_name = {"en": "English", "nl": "Dutch (Netherlands; use comma as decimal separator, e.g. 0,49%)"}[lang]
     user = f"Language: {lang_name}.\n\nFacts JSON:\n{json.dumps(facts, ensure_ascii=False)}"
     if feedback:
         user += f"\n\nYour previous answer was rejected: {feedback}. Fix it; use only numbers that appear in the facts."
-    r = requests.post("https://api.openai.com/v1/chat/completions", timeout=120,
-                      headers={"Authorization": f"Bearer {key}"},
-                      json={"model": model, "response_format": {"type": "json_object"},
-                            "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}]})
-    r.raise_for_status()
-    return json.loads(r.json()["choices"][0]["message"]["content"])
+    user += "\n\nAnswer with the JSON object only, no other text."
+    r = subprocess.run(
+        ["claude", "-p", "--model", model, "--system-prompt", SYSTEM, "--tools", "",
+         "--output-format", "json", "--no-session-persistence"],
+        input=user, capture_output=True, text=True, timeout=300)
+    try:
+        out = json.loads(r.stdout)
+    except ValueError:
+        raise RuntimeError(f"claude exit {r.returncode}: {(r.stderr or r.stdout)[-200:]}")
+    if r.returncode != 0 or out.get("is_error"):
+        raise RuntimeError(f"claude exit {r.returncode}: {str(out.get('result'))[:200]}")
+    return _parse_json(out["result"])
 
 
 def _facts_for_model(facts: dict) -> dict:
@@ -257,22 +273,22 @@ def narrate(facts: dict) -> dict:
     model_facts = _facts_for_model(facts)
     for lang in LANGS:
         sections, problems = None, []
-        if os.environ.get("OPENAI_API_KEY"):
+        if os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"):
             feedback = None
             for attempt in (1, 2):
                 try:
-                    cand = _call_openai(model_facts, lang, feedback)
+                    cand = _call_claude(model_facts, lang, feedback)
                     problems = check(cand, lang, facts)
                     if not problems:
                         sections = cand
-                        out["source"][lang] = f"ai:{os.environ.get('V2_OPENAI_MODEL', 'gpt-4o')}:attempt{attempt}"
+                        out["source"][lang] = f"ai:claude-{os.environ.get('V2_CLAUDE_MODEL', 'sonnet')}:attempt{attempt}"
                         break
                     feedback = "; ".join(problems[:10])
                 except Exception as exc:
                     problems = [f"api_error: {type(exc).__name__}: {str(exc)[:120]}"]
                     break
         else:
-            problems = ["no OPENAI_API_KEY"]
+            problems = ["no CLAUDE_CODE_OAUTH_TOKEN"]
         if sections is None:
             sections = fallback(facts, lang)
             out["source"][lang] = "fallback"
