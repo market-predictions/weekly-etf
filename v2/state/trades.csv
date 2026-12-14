@@ -23,3 +23,5 @@ date,type,id,isin,shares,price_eur,amount_eur,reason
 2026-12-02,sell,SPY,,26,680.4457,17691.59,resize: weight 64.4% vs target 47.9% (band 2%)
 2026-12-02,sell,XLU,,14,40.9818,573.75,rank_dropped: rank 16 of 49 (keep while ≤ 15)
 2026-12-02,buy,AGG,,208,87.6827,18238.0,core_or_defensive: core/defensive allocation
+2026-12-09,sell,GSG,,285,29.7809,8487.56,rank_dropped: rank 16 of 49 (keep while ≤ 15)
+2026-12-09,buy,PHO,,118,71.5901,8447.63,"selected: rank 4 of 49, score 88, uptrend"

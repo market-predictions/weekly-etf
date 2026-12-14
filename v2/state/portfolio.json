@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-02",
- "cash_eur": 3264.15,
- "nav_eur": 108709.58,
+ "as_of": "2026-12-09",
+ "cash_eur": 3287.14,
+ "nav_eur": 107922.97,
  "track_record_start": "2026-08-07",
  "positions": [
   {
@@ -17,10 +17,10 @@
    "shares": 97
   },
   {
-   "id": "GSG",
+   "id": "PHO",
    "isin": null,
    "exchange": "US",
-   "shares": 285
+   "shares": 118
   },
   {
    "id": "SPY",
