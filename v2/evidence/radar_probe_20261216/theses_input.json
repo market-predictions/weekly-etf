@@ -1,0 +1,1545 @@
+{
+ "date": "2026-12-16",
+ "regime": {
+  "key": "growth_down_inflation_down",
+  "label_en": "US slowdown",
+  "label_nl": "Afkoeling in de VS",
+  "favoured": [
+   "ust_long",
+   "ust_mid",
+   "us_ig",
+   "healthcare",
+   "us_cons_staples",
+   "us_utilities",
+   "quality",
+   "min_vol"
+  ],
+  "inputs": {
+   "spy_trend": "up",
+   "breadth_pct": 46.9,
+   "us_cpi": null,
+   "us_cpi_3m_ago": null,
+   "inflation_known": false
+  }
+ },
+ "news": [
+  {
+   "title": "Federal Reserve issues FOMC statement",
+   "summary": "",
+   "source": "Federal Reserve",
+   "date": "2026-12-09",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "feed": "Federal Reserve",
+   "nid": "N01"
+  },
+  {
+   "title": "Inflation is so persistent that it’s “borderline disturbing,” says Chicago Fed President Austan Goolsbee - Marketplace.org",
+   "summary": "",
+   "source": "Marketplace.org",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMEtOVEdyaEFzbmFrb0piek5iS09lRVBocG5VZy1WZ0hadEVnR2pqN0owQ19SZDNYZF9wU2lNYk1RZmJaMTdjUFFWZmVJWGc5UVQ1TjA5bENqT05wblAzUjNaVE9UTnY2UmIxaVcwVGtmaUZmeFpHd0o1dWhuMHlvVHF5TmNoempmZUh2YW1kWVlYVlRGZHdnOE11MV8xeVBSYWE4VFVhVDBjeEl2YUx5VDVR?oc=5",
+   "feed": "News - Fed and rates",
+   "nid": "N02"
+  },
+  {
+   "title": "Inflation Eases Slightly - The New York Times",
+   "summary": "Inflation Eases Slightly    The New York Times",
+   "source": "The New York Times",
+   "date": "2026-12-13",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLU5ubDR3ZUpVYWduQTlwMHJ0UHhMWXBxcUhVUVpKM1lLSkt6Ykxpa2hWN3dzMDVRMldVcVQzZHduMGhXdF9nWk5FSjRXN0txVmhBYTFoOGlDVlVRTDV2LW03T0V6SEUxUFp1ZkF3YkhzMWItRHVZWExMZUZGY190NHBiNVI?oc=5",
+   "feed": "News - jobs and inflation",
+   "nid": "N03"
+  },
+  {
+   "title": "What does 2027 hold for the economy? Experts predict 6 key issues. - CBS News",
+   "summary": "",
+   "source": "CBS News",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS18wTzhEeWY3M1RqQzl0MWlJTkFtZHdwUjdHcEI3Y0JxU0s3MFdOVUZ0U3B6V2lBTmo3dFdqMzRESVg3YlZ0ZFd5RWl6WDBQd2UwVDRrZzZWX2hRWWtlbnh3c2M3c0JMU2Y5MXhDZTYxbDNRX3RhUWY4bEdoQnBXVVRn?oc=5",
+   "feed": "News - consumer and housing",
+   "nid": "N04"
+  },
+  {
+   "title": "Stocks Under the Trump Administration: What Drove Markets in 2026? - U.S. Bank",
+   "summary": "",
+   "source": "U.S. Bank",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUowVHR1VXAzd0Zfamw1MkVSejFsRGo1bkdGdHhjNVBZVFdwU3VpcE5neGJOeWl6RmdQVkFsYlcxNEVTRGg3WHNYSGR1d1BpTjV4T2NqdWdER3ZtQ0RVbU40WTcyRXRaTEM5bFZteVlYNE5EYkM1M1BaR0lYTGlUeFlTeDhVMzRaWFFqZEZhcGc3RFJoZy1qZy1mTGViQQ?oc=5",
+   "feed": "News - earnings",
+   "nid": "N05"
+  },
+  {
+   "title": "US Budget Deficit Rises 28% to $587 Billion in First Two Months of FY27 After Government Spending Climbs and Tariff Revenue Falls - Kotak Neo",
+   "summary": "",
+   "source": "Kotak Neo",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZFdhREFYRDh4OG5hd2Z3UTlrVkg2SnRMVTNLT2YtbktMV3BFTExDT3RESmxIeUJWeHBXaGVMampxMV9BVEd0V21TN2FndXRfamEwVnBNWEZudVdWVnMtcXEtQXFkVk9QcC1WMDFBV19FWm5WMHQ0aUxvQXY0RlUxUGJ5dG9ydVRHVFNuVkVrVW9NMDlxMFNCRUUyd0pkRlVScVh1SnNaRE0zYVdWZXc3ZjV5LVhVc3MxTzZWOUZyRHd",
+   "feed": "News - fiscal and tariffs",
+   "nid": "N06"
+  },
+  {
+   "title": "The new US tariff landscape (2026 back-to-school edition) - CaixaBank Research",
+   "summary": "The new US tariff landscape (2026 back-to-school edition)    CaixaBank Research",
+   "source": "CaixaBank Research",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU0RqVXNiYVlmTlZWRzc4cXUxaE1NRGxlUUdZcjYwcExEYkczMVJOLW11QmdINGhhM19jZjI4Z1pOTjVDZ0N1TnJLS0tBUDF2endRd29vQXdvRjhkVUZYalNTZEF4ZlJhMnVSTG5ydXhkT00xMG54NTVMVklBc3J1TTVqSnBQXzhBYTFxamJRU0JwZFd5aWpYYWNFaUFoUE96WlpEeGFKb2cyLVVFb3p4NXZWZUYtWC1HQWFF?oc=5",
+   "feed": "News - US politics",
+   "nid": "N07"
+  },
+  {
+   "title": "Treasury yields slide as investors seek shelter from stock sell-off - CNBC",
+   "summary": "",
+   "source": "CNBC",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KSzZhZElzZkxrMW00UXNRN2hneko2eU1HeXNRR1JsR1F4OThnYjFrUzdsQlFwOGtqZjBibl9yS3ljQjVDZWROWHV2VWtIeWFGcUZGbXFGeUxLZk1oRUdadEFhTWE1em9hN1VBLWdvWdIBdEFVX3lxTFBNMGZubG1rWFNNMS04T0xHVWdMcG1MVExHSVNubVBoNDFXS253MlhPR3JrZU9HOVJoSkxuYVBzd19lN01aeF9ZbXRZV21TQnh",
+   "feed": "News - Treasury yields and credit",
+   "nid": "N08"
+  },
+  {
+   "title": "Daily: Taking stock of the AI trade - UBS",
+   "summary": "Daily: Taking stock of the AI trade    UBS",
+   "source": "UBS",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOejdqVTZXXzhQRUtodFkyU0drQnVFa1ZCZkxaTUQwcDRNczdtd2w5MXlYZEloaVdwU043VVBWRFdRVmRIeTVPUl9GaUlFckl4SVFFcVJ4djg0NS0wLVJxWXNnd04zdGx2NFlBQmxDVTJRQ3l5OERxby1McHVoUmFORjhWZ0U1THh4VGxqcEl2UGRwMEY5MzFjS0pvTzhDbHpSeTg5OXNURk8tTV9ZZmZRSlJFNXMzQjhoVDJ3ZlJCTQ?",
+   "feed": "News - AI investment and power",
+   "nid": "N09"
+  },
+  {
+   "title": "Attacks in the strait are spiking. So why are US gas prices dropping? - Responsible Statecraft",
+   "summary": "",
+   "source": "Responsible Statecraft",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yMDZGXzN0b3J2UzM1Qm5iTzFVLWdPQ2VTbGwtQTZtM082M0UtUi1iSW9xLW03UEZHVnFidXA3ZHJISHFEU2ViUmZwNktXdFVrcVhVSVhleXBlbmVLQVJvS2FfYlk?oc=5",
+   "feed": "News - energy",
+   "nid": "N10"
+  },
+  {
+   "title": "Gold, copper, uranium: the commodities set for gains ahead - Moomoo",
+   "summary": "Gold, copper, uranium: the commodities set for gains ahead    Moomoo",
+   "source": "Moomoo",
+   "date": "2026-12-13",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS2QwejdJRUEtaTk5ekZfOEpNNklQMkkwUU9WbFhaZVdiSm5Eb3lya2p4b19KV2IzaXcya01QWVpmNlU1cWxrNjVWeHZwMmNmZm1wbzVlREVweEF1R3BzektONFU0Q0lwdzdMeGtrd3pUWVV5eFpnV19faWVBYmdCa2JpNmU1MHhVUWFaUXliM0F5WHNQUVZPbi1ZcmZzbVJTUnl3d2R5akl5TS15RXc?oc=5",
+   "feed": "News - metals and mining",
+   "nid": "N11"
+  },
+  {
+   "title": "Europe’s banks measure up to America’s better than you might think - The Economist",
+   "summary": "",
+   "source": "The Economist",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNFQ0MFVWYy0wVGROYkk5N2R1cEdKLTBiSkY4dlByazhTcGp5WjVqRGJzVFJheGIyc1I0d0xweU1udTgyWWwwZmVqMTZubWhaNExKbGxsU2dFU3B2S1ZGZHhnQVhkYnVCbGpSSFROM2hMQWZlMmgyd3YwcWdwVDRsam5ZOW9BdEhjYVFzYnppZmJJSFk5MXExRlIzN0pkR2RmY2FISTFBb3lvb291X1VCeDk5d1ZLZUQ3OVJJQ2VYMks",
+   "feed": "News - banks",
+   "nid": "N12"
+  },
+  {
+   "title": "Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms - STAT",
+   "summary": "",
+   "source": "STAT",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3dyQ1J0Slc1MU90bGZUTHU0WV9XaWlOMkhta0w0MGZTNHF3d1Bla0NUTGM5bm1uSlBBSmlnUGxacF9kYUYzZTVUdDB6amxhUmlXRTRsMmRJVm8weFp5R3I4aTRmMWEzeUlvUVZDdHEtNUozclR3YnZTSUI3UU9Rd2xDcjdEZy04NUszY3EwbWthZDNOc05B?oc=5",
+   "feed": "News - healthcare and biotech",
+   "nid": "N13"
+  },
+  {
+   "title": "Europe's record defense spending must buy readiness - The Parliament Magazine",
+   "summary": "Europe's record defense spending must buy readiness    The Parliament Magazine",
+   "source": "The Parliament Magazine",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFVEZVFteE1wcURhYnJBNk1LM3d5UTJnOVYtd2VuRUZMSU9NYzV1MmFOaVlDMDFrQ0hubkNLS3d5TnRKUzhFWnFZeU9NUUtaa0tFQ2xCTzI4LUhoNGJzcnQ0ejAtZjdORGc0UmhZWVU5YXhnaDVweVNXOG9yQUNNOG1FWE5KN1NaT0dxQWQzWmRMbmw1MTYzUWxpSEY5WG96bmFBZF9xX0hYQQ?oc=5",
+   "feed": "News - defence and industry",
+   "nid": "N14"
+  },
+  {
+   "title": "Sector Rotation Alert: 10 Reliable Dividend Stocks Hedge Funds Are Piling Into - Yahoo Finance",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSy1LMmhja1BFUV8wSTdKRFExYnB2c3AyU2N1a3M0XzlpandTaUNZYS02R0ZKN08zSXlRRzhJTlVwLWtpNGg1akxBenRuU3FiQ1dhQUV2OEdBT1NTcnI3Tk1MTFdGaC1nVDJ0cmhzcW5rZ1ZqV0RmWFpJUVpiMW5XS0xoRHd5VzlfUGd1clZZVzlnOVc2eHJ4M05ERjdMQk0?oc=5",
+   "feed": "News - sector rotation",
+   "nid": "N15"
+  },
+  {
+   "title": "The World Is Re-Risking: America, China, and the New Interdependence | Brad Setser - Foreign Affairs",
+   "summary": "",
+   "source": "Foreign Affairs",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1VWxUNUp0cTlGOVo4YnE4REtPX0g0T1pEcmZBS1pmeEd0THVkOHpNTmlGOWhNY1p5MkZHMWdaVk1UdjYzWHlxMElEQ1N6eXlUVXRPZ2tzZkt3QVhJVXNlcE9YVjBmZWw4OEk3OGF3WkNoRTQwaXc3aVN2ZFpzZw?oc=5",
+   "feed": "News - global spillovers",
+   "nid": "N16"
+  },
+  {
+   "title": "Fitch: Easing US-Iran Tensions Support Global Credit Outlook In 2027 - BusinessToday Malaysia",
+   "summary": "",
+   "source": "BusinessToday Malaysia",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2ZCX25VbWptejZUN2JiaU0wbFRlRDBhWWRJVGRXNlhpSWRvbzgyaHpNZklTaXNJYWpGTVV1VDJFWndsbF8zNTg1YWU1eVBOZHpBc0EtS0g2YTN5TEpjSUt6V0tTMktfYk8yRjFSdGEwU00tR0s5WXRkdFRLQW0yekZlazFqRXM1X09GMC1PUWRadlYtUzZ3VVh3TVdOT1Z2WDd1a0RsTGNBcnRtaEhSTnFR?oc=5",
+   "feed": "News - geopolitics",
+   "nid": "N17"
+  },
+  {
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "summary": "",
+   "source": "Federal Reserve",
+   "date": "2026-12-09",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "feed": "Federal Reserve",
+   "nid": "N18"
+  },
+  {
+   "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 - Yahoo Finance",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbm9Fbmw3aWZ3SUNnMjM3TmJJazdPMlk0ZzUta0IxZnJZSDZvNjIwZnZXNkd5SG5ONnE3RGFwSVhiVVpaRzZ5S2hBa2RvYktlSUdKZ0dCS2dCUnVFMlJENDhiX2RzNDZoLXY1LWRSZlFQXzItYk5ReEFzeFVVQmVNcmF4RHFSZ1EwY21xMlV1T2FWUm0yeDVOeW4wQXZtRUU?oc=5",
+   "feed": "News - Fed and rates",
+   "nid": "N19"
+  },
+  {
+   "title": "Are wages keeping up with inflation? - USAFacts",
+   "summary": "Are wages keeping up with inflation?    USAFacts",
+   "source": "USAFacts",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVNUZVlsckVsS2hNbnZOMWh1cEpUU3BGQVFuRXpWNVd0TFpidVhlQmxMcHVTdFBramtNM1VoZHVWVzdHaERMQjczMnhucFlmUk9wc0IyQTJxNGl1amdwTEl5Z3lHRVdaVnBXN0hTMzhiMjFubVpQbUVFQjNIbGd0SV8ydk1Pd1U0Vm8wM2tGSFc?oc=5",
+   "feed": "News - jobs and inflation",
+   "nid": "N20"
+  },
+  {
+   "title": "US Housing unit data illuminate supply-demand gaps across metros - Oxford Economics",
+   "summary": "",
+   "source": "Oxford Economics",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHA3Tk5fT3JnM003WnlRcUljOTRkWXFMQzYtZzctaWNEc2FaY0JFLW13Q2FqNF9RRDhlZmxtNS1HbERvMG9aS0wtZTk4OHR2dFN4UVZkWUh3cXR2MTRxTUpGd2ZwamZsMHRWdDV6X2JScE5jV3ZnZU1UU1gyV09tMzZCX2puaGtSSEpIc0JZMWFpTDQ4SGp4bTZsOXpRLWtjWkJTd09tZmc1QQ?oc=5",
+   "feed": "News - consumer and housing",
+   "nid": "N21"
+  },
+  {
+   "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance - The Motley Fool",
+   "summary": "",
+   "source": "The Motley Fool",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMURfcHVOYzVaUDVVeE01RTg4Ykxsd3A4MnNVRHFINHhjaEVObDVrekdIT2FJN2FQX3NRekpFbm1FY1AzdXhRcmpYVjBFakhLbi1LX3VxWEVhc0NGTGZyQk9ra3d5SWZOX2RPMjRsUjRPbGNzRU5jM2swOGNLN3JDVkNwRUFqekptM2NOY09KX2RoN2ZtZVVGeG1YdnVJMjRyLXpkd2RNZ2R5MUN2eHEtdUg0ZkZ5NDNqekMwSWxvUnR",
+   "feed": "News - earnings",
+   "nid": "N22"
+  },
+  {
+   "title": "US deficit reaches $586.6bn in two months as tariff receipts fall 37% - CEO Magazyn",
+   "summary": "",
+   "source": "CEO Magazyn",
+   "date": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xZ3Rac2QtcUlQSzRENFk3SC16b0sxcFQzVU83VVdVOWh5SWVJWGNpSXVabVdyRGNXVnhJN045MDlzMmJoUVVISTZaSG5aTms0YWQwU00xbXNOTW9hRk5meUVtZjI?oc=5",
+   "feed": "News - fiscal and tariffs",
+   "nid": "N23"
+  },
+  {
+   "title": "Trump’s Case Against Lisa Cook Moves From the Courts to the White House - WSJ",
+   "summary": "",
+   "source": "WSJ",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSU9PUFpIYlFmamV6V21sdWtzOThndFF2RG4zSjZwTVhJcE5uQmdRY1dFdFF1bmZsMjB2c3FPVno2NXV6akN2RW5PcnhraFh0bFlLT2dxc1ZTLWtXalk4NWc5QVplTXFtSHVQTnpLaXdIZ1hfX01uS2FjcUtET3JJZ01fSll4QTlGc29LVw?oc=5",
+   "feed": "News - US politics",
+   "nid": "N24"
+  },
+  {
+   "title": "Treasury Yields Snapshot: December 11, 2026 - Advisor Perspectives",
+   "summary": "Treasury Yields Snapshot: December 11, 2026    Advisor Perspectives",
+   "source": "Advisor Perspectives",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVjV2X1JtZ0FrM3I5Njl2MklWR0F0MXRFVjBrbmRxTDlOYmc4OUhmQ2Y1TG5lTlBSOVlBa21jMkVrc2NiZTlueWlETXh4bENmSy1qWGdEQjY5bUpfRUVxMm1waXZhcGktZmJQUURZZDU0aGp4VVhqSXJXMnRhV0hFeDQwZE43ckVmUkJ3T1dpRTNfcDQtbXFvRzJMdGhoSTZSZFlqX2Vn?oc=5",
+   "feed": "News - Treasury yields and credit",
+   "nid": "N25"
+  },
+  {
+   "title": "Trump Eyes Data Center Tax Abroad: 0 Rates, 0 Rules - shattered.io",
+   "summary": "Trump Eyes Data Center Tax Abroad: 0 Rates, 0 Rules    shattered.io",
+   "source": "shattered.io",
+   "date": "2026-12-12",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUTZuRDJ0Qm5KZ1Q0R2ZWb1pmZFZLRjR2N2ZRU19veTIwd0d0SkVoa3JXN3hDTk1XRXZuaUpHU1FvY1JuV3hic0lzU3N5UHFYWFJjb2lLV285T203OFNOMmhmdGJPRDNyS21KS1l1ZE1rWWFEcmpldXVBU0Fwb2F1cHJEaFpiWjByQUtfeUtNY3k?oc=5",
+   "feed": "News - AI investment and power",
+   "nid": "N26"
+  },
+  {
+   "title": "Looking ahead: Energy predictions for 2027 - Rystad Energy",
+   "summary": "Looking ahead: Energy predictions for 2027    Rystad Energy",
+   "source": "Rystad Energy",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SSm4zclFtOEgwWFl4ZFJyZzBoZ0pxUXJOUHhCdU1YS3JMekZSY1lwLUJ5LXVBVk5HbWJxWFV3ZGJOak1zSkotTkNDblNLUVJ5VERoU3hFLU90bTZCV0ZZMGFDVnZ6TURsN29SQUVR?oc=5",
+   "feed": "News - energy",
+   "nid": "N27"
+  },
+  {
+   "title": "Ivanhoe Electric hits more high-grade copper-gold-silver at Arizona project - Mining.com",
+   "summary": "",
+   "source": "Mining.com",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQVhVRjV5U0dVVlJ3Q0VidmU0U2FiVl80ZFNScWE1RmtuNzQ1NjYycEJiaXJ5T2NIWDZjZldVWElDd2g3Qk8yc05ES1Q4LXN6T1JXLXp2RmEzbmZVcnNjQUtCYWlFc2ZhR3RXYlRiWkxOLUlJNk15MXZ6cU5RRDN0VFgwMHlOakl3MmE0V05jWkJUUzFlbjZyc1FGQXZNWWZH?oc=5",
+   "feed": "News - metals and mining",
+   "nid": "N28"
+  },
+  {
+   "title": "Best Banks And Credit Unions Of 2026 - Bankrate",
+   "summary": "Best Banks And Credit Unions Of 2026    Bankrate",
+   "source": "Bankrate",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QR2k3WWpfU29tZXpoRF9ldUNGOU1jUUVSS3BmUTdNNlFnYW9Odk1JMjBLUzh4Y3BGcXBFV2swdFNDSmM4Q0VSbnhfa1NJMkp3dzdRQmlEampubG42eDk0TDNnS1dySThXWmc?oc=5",
+   "feed": "News - banks",
+   "nid": "N29"
+  },
+  {
+   "title": "Trump’s drug pricing push ripples across Europe as UK weighs rebate overhaul, Switzerland mulls reform - Fierce Pharma",
+   "summary": "",
+   "source": "Fierce Pharma",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY1RnR3lkUE9pdlN4cklnaEtyM2NRVzZsTDJmb3loQ1ZhSE5peDVnTEVYdWo4TnFQMDRCWGVPOFdlWFdUeVpkMElYVzFoXzVodF9nbkQ0ckFETms0dzZSWEt6OXp6c2RsVE5wMHFlODZUTGNzY21fMVhfWUh1NXl4MU5DTHpxOFlvNlRtWEl0bWxSLVlwYTRNWDNhdFNuTzdqU2dXZ1RGY2FncF83Nno5Mg?oc=5",
+   "feed": "News - healthcare and biotech",
+   "nid": "N30"
+  },
+  {
+   "title": "After a Breakout Year, What Lies Ahead for Space in 2027? - Tema ETFs",
+   "summary": "After a Breakout Year, What Lies Ahead for Space in 2027?    Tema ETFs",
+   "source": "Tema ETFs",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSlZDbzBvbUl3bTdxRWFiMy1ZdHhyWDByY045NFYxMmptU2dkSl85dU1JSjU5UW5GV1k1NVVHUFFxV0pWT0doRTJkdE5kSllYT0NmSXl0WEtGbUpRZzZSX3phLVphOG5WZTJGbC02NnVVeExONUIzV2piOXBOSVNSMUVEMHVrQ3k1QU9QQ0tn0gGeAUFVX3lxTE1Pc21SNnhublhLaGUxWUtCbzNFYzcwaVl4d0RVc3I0bUd4N3BlZjl",
+   "feed": "News - defence and industry",
+   "nid": "N31"
+  },
+  {
+   "title": "Are US Large-Cap Growth Stocks Going Out of Style? - Morningstar",
+   "summary": "Are US Large-Cap Growth Stocks Going Out of Style?    Morningstar",
+   "source": "Morningstar",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVUdrVXVKRXM1Ri1QejhVLXlxVWZUQXczLXUtdFE0X2pjLV9GaE9EQ1dXS2dENUtJTHBUdkFmUHJ0REQxbnJsZklSNjgzV1RmTG5nSHNFMUg4NGRRTDdBVzBKTkFZMlNyalZqWnB4NktiVXN6Mm9mRF9rNjVBeDYyZFlRNlJ2c3R6WkJsZEJxTHA?oc=5",
+   "feed": "News - sector rotation",
+   "nid": "N32"
+  },
+  {
+   "title": "Li Shuo | Made in China - Phenomenal World",
+   "summary": "Li Shuo | Made in China    Phenomenal World",
+   "source": "Phenomenal World",
+   "date": "2026-12-12",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aRGdfeGFXWWIzYlk5alpnbS1vUDYydDFxUU95dmFMWUJBci10bmdZSmwzNHQ3V3drODBnUXRpb21ETDUzb09LUVlMeWR3RjZkLXM1TWx0azh2bTdQVWpRcw?oc=5",
+   "feed": "News - global spillovers",
+   "nid": "N33"
+  },
+  {
+   "title": "UK reaffirms Ukraine policy amid sanctions dispute with Russia - Traders Union",
+   "summary": "",
+   "source": "Traders Union",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3pUcHViZ1lQajh1N3ZFajN4VTlTT0dQNkd2clFNX21LSElsODNrSzNwNnY5SjVfekZucWNxNlREOWR2M1hyaURHcFh4aVM5Um9jcDRJaktQT2kyV3ZPeFJLODh6NklOOFNIa2NxdjN2ZTU3WkI3NWpCQXpMa3lvbFN3LTIzckxYdEpTMVREZXlLWGw2TVFUZ3VB?oc=5",
+   "feed": "News - geopolitics",
+   "nid": "N34"
+  },
+  {
+   "title": "What’s happening this week in economics? - Deloitte",
+   "summary": "What’s happening this week in economics?    Deloitte",
+   "source": "Deloitte",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
+   "feed": "News - Fed and rates",
+   "nid": "N35"
+  },
+  {
+   "title": "Inflation in the Midwest – November 2026 - Common Sense Institute",
+   "summary": "Inflation in the Midwest – November 2026    Common Sense Institute",
+   "source": "Common Sense Institute",
+   "date": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY3VFajBFNnVsV3FnY216N2RNRWc0ZVBOZUNvdTlTbUZDbEtQTmN0YWpFWVFQV2pwU1RuM1NnRTNYSGIyVkcwTHJLQkNmejRUcmVBZU5obGZhLUtDTWl2dU5SQlRWN2sxV0JtcmhmR09oZlNuX1FSVDg5RnBocXU3ZmxPeU5RdEhlc2xJ?oc=5",
+   "feed": "News - jobs and inflation",
+   "nid": "N36"
+  },
+  {
+   "title": "Recession in 2027: An alternative Christmas story - https://bondvigilantes.com/",
+   "summary": "Recession in 2027: An alternative Christmas story    https://bondvigilantes.com/",
+   "source": "https://bondvigilantes.com/",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXVad015SnhUOXhsQWtZN29KeHZDYlFVNl8zZkhzWVFHLXpYMk1zT3R2MjZZRWx1bTYxMGhBd0plekxWejdTRm9XMFRmOXJUeVc3WTFKUS1zdkFhYmNwNG5EUVBaWkRHamsyUjFEUC1ONXR3UzdMNUFPcjRoZTcxN1FhVFcxT0Y0Y2NJaDR2aEtNVDA?oc=5",
+   "feed": "News - consumer and housing",
+   "nid": "N37"
+  },
+  {
+   "title": "Solid Results and Raised Guidance Lifted Avantor (AVTR) in Q3 - Yahoo Finance",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMG5sYXBaSUhJMEdDUElVR2puR3BPcGVDT1g0Znk3Y0M2SFNKdzZibUVpa0sxdXc4U3ppbVJHaEVhaTh2aVVhMzZDZzJ3QlhZenpfcnN6cHl6cVZhM05BT0p6bEVFQjU4ZEpjVnQ4RzhPNF9YUjJtYnJDV01veXRHeWVmTmlkLXYxSU1ScG5WMVlwNnpJeXBFWW9rMUl2YjZYcDRF?oc=5",
+   "feed": "News - earnings",
+   "nid": "N38"
+  },
+  {
+   "title": "US Budget Deficit Hits $587B in Fiscal 2027's First Two Months - Hoodline",
+   "summary": "",
+   "source": "Hoodline",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0xjS3lFcm1ibXluam1XR2VraGpZdm1OS1F0b0U0YmtHdzAwQ2t2eklRamp3c2lVZ3hBWUVfeFh5VGtOQ0lncWltUFNGVFdDX3Z2ZzFKcTBfZmQ5dVQwbkFMZWotZnVVZHRRTjdkZFkwS0otZ1pQcnRyUnpUN0MzaW85ang4STdlRXp2WFdpSTBRM2d4cUwwU1J0VkhIbEpCQzlDUmprUWc?oc=5",
+   "feed": "News - fiscal and tariffs",
+   "nid": "N39"
+  },
+  {
+   "title": "Trump admin launches AI workforce hub to track impacts on the labor market - Nextgov/FCW",
+   "summary": "",
+   "source": "Nextgov/FCW",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRFdqaE9lQWFhazNOeGNXN3BoNUo3bmhYUDQtYlQ2X29yVVNQMXdPR2tleUQ0bkV0bnV1TFdTanpXZTRjdmpKZVJnSkZybjNTZldQcDdIUV9wZ2o0RW9Ic2NuU3QwT0ZyQWp0T1BEWjQzRTh6Wjl5X3JPY3FrTXRKTGtsUDFjcnI0UGY1NklKX1JxdHZIb25rWENIbTRybmFwY1ZNbWUyYXgxZjh4cWdibFRyUE9kNk5hMFhqNkRUc1N",
+   "feed": "News - US politics",
+   "nid": "N40"
+  },
+  {
+   "title": "Bond-market warnings about an economic slowdown are growing louder by the day - MarketWatch",
+   "summary": "",
+   "source": "MarketWatch",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd05EX1I2dnk0QjhJOGxsZENBUkZjNzU2Y3dUdTNUek9oSmNLbTVzQk92MGc2c3diV280YXVxcE4wV2t3blhIa3FSNlQ2ZUxxREhQX3JGeV9Hd19hWUJqakpLc0RGZkJIVFQ2SDFuRFgzOEVWTzV5ZG1rcmptRXFINlIzaWxPYlR3RHRKU1pFSmxjUFlfa0p3aWdUa2ZzTlV2eUpkYUdsRU5sc3hqYWZVaWNHME5vRFJMTkxQQw?oc=5",
+   "feed": "News - Treasury yields and credit",
+   "nid": "N41"
+  },
+  {
+   "title": "Japanese AI Chip Stocks Near A 35 Year Sentiment High - Yahoo Finance",
+   "summary": "Japanese AI Chip Stocks Near A 35 Year Sentiment High    Yahoo Finance",
+   "source": "Yahoo Finance",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbU5iWlV4bGJlWUdSQkhGYWE1ejQ0dHZTOFd4aWVyWHo3dGxfWU5KUmtMSlFrWU1uU3FIUDFiTFhnZGs1NkcwWGNZU1ZsYjZjNGVKZGF1TDVqU01lRXM5NGh2Vm1wRlFXT2pWRExOZ1l5S3VjNTR2U2hFVW1FbTA4eDZHaFlMQTNWUXZYa0RBOWJfVHdUWnIw?oc=5",
+   "feed": "News - AI investment and power",
+   "nid": "N42"
+  },
+  {
+   "title": "Global Oil Output to Return to Pre-Iran War Level by Year’s End, US EIA Says - EnergyNow.com",
+   "summary": "",
+   "source": "EnergyNow.com",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFA1a0JOZkNidjVKMUdMeFhSZ2dCTFpYbzlER0pmZGRWZUtjMkEtLVVTOUZHSkFwbFQ3cUV5WDNsSldBVVdBdlVqYXpzWllJSTJqNmNVTlpsRVZsU3lOdlNFaE9ZcDVDUHdvdkpjSTl1OFZhTEpmT2hZUGg5cVZ3blpSUFRsODROR3p0TmlnM0habkI3dHZsRm82VVoxY2NOQ20xYjNLTDY?oc=5",
+   "feed": "News - energy",
+   "nid": "N43"
+  },
+  {
+   "title": "Harmony Gold Mining Company Limited (HMY) Stock Price and Data - Business Insider",
+   "summary": "",
+   "source": "Business Insider",
+   "date": "2026-12-13",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZM0YzYndnT0poUVpyUVJwNGxEZnFnMDd0VG8zYmxlVUlGRW40aklCTVk5YnluY2VMd0F0VG1PUkpvazRUOVFla2lUNG9ReW9oSDVmdTZJc05BdDA4U1ZfVG1DS2phQnM?oc=5",
+   "feed": "News - metals and mining",
+   "nid": "N44"
+  },
+  {
+   "title": "Fed Eases Capital Rules: 3 Regional Bank Stocks to Watch for 2027 - Nasdaq",
+   "summary": "",
+   "source": "Nasdaq",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb0UtNFY0WVVkakFDNkc5NVZaa1JDb1FmVzFuR2preWFCQlVGMnNoWkF0N0ZZZi04Q0hiUGR0ZWo0NzJQQW9iVzlxT2NHNzJVM2VsTkpnbnlSTTRoYnZRM2pYMmVtMERjR0ZDMVZBcnNYU2dNZ19waHNWRG1SX3V1QXlEMkNFcEpwQVRfTW5mOFljUUk?oc=5",
+   "feed": "News - banks",
+   "nid": "N45"
+  },
+  {
+   "title": "Administration Releases Long-Awaited Drug Pricing Reform Plan - Legal 500",
+   "summary": "",
+   "source": "Legal 500",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVDl2VWlqa21STWxVZVJfYXNLb2ZRdFBXNWxGajNEdUtySHB3OVJtaU80ZkYxQUZ4bk1SYUlHWG84NktVZ3A0VWpNQnlWVnJELUpUWEtwY1NNaTc1UFBMc2NWTFNrWmxib1MtTGUzUUhzODNiOWQ3cFZHRERmUU5pcERqclZzLVdab1NjR0V0UDFucHFfU2h1MUQzdW9jc3hDZGtESWN0Wmg3VUlKbHEtajM0WHBBX1pyV0wwQlR4TGl",
+   "feed": "News - healthcare and biotech",
+   "nid": "N46"
+  },
+  {
+   "title": "The price of rebuilding Israel's military could be a lost decade for the economy - CTech",
+   "summary": "",
+   "source": "CTech",
+   "date": "2026-12-13",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zOU15ZDk5Z0dnQTVBd3J3SFQwNm5ObXBqSUc0TWd3YzN2NkFsazlzUTBidzBrU3JuanAtcFhxYV9NRnV4LVNmQlFtY2ROV1BhcFJzbXRiZ0lBMXdyR1lEYzBRVUJ4eVU?oc=5",
+   "feed": "News - defence and industry",
+   "nid": "N47"
+  },
+  {
+   "title": "Weekly market wrap - Edward Jones",
+   "summary": "Weekly market wrap    Edward Jones",
+   "source": "Edward Jones",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeVcxcmtaeVJRVm9kQ2VyWmVQNG9GNDZzWkJpT01xTUFJbVhYdGF6dG1qZndCb2hFaHhCM0I5NFk2RGxhY1drcWRHVnhyNzc0RWJvTU50S0dnWENrRk1UYVQ4S25xVHBtYzJsU1dabkhWeVBCckxzTHRpS3M2dklsOF84LTJRV1RJLVFRVUdGbHh2SE5CbFVPQVpROGtRa2M?oc=5",
+   "feed": "News - sector rotation",
+   "nid": "N48"
+  },
+  {
+   "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe - The New York Times",
+   "summary": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe    The New York Times",
+   "source": "The New York Times",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWUZVNi13dmtMYW1nRWhEYk9iQm9zSzhxOGE3UlhadkNuay1zblVBWmdaRV9pckUzYnpxQTdtb095a3BYLWNCWlMzOVY5OHFBd0Z5Tm1Ud25OQVBheUE2QVlCZGJuQnU4M1BwRFFGQUFrY3JqMTA0TnhUSWtDdFhPb2hDdFM5d0QwM2Zlc09idElxUkpt?oc=5",
+   "feed": "News - global spillovers",
+   "nid": "N49"
+  },
+  {
+   "title": "US Treasury Secretary Bessent Terms Iran War Short-Term Action For Long-Term Gain - Sahi",
+   "summary": "",
+   "source": "Sahi",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdzhwci0zN24zS1c1WTNsd3UzdnJGcDJuNWRiTmpRRVV1V0hqU1lPUTFXQUU1aGNfdE5GSlRDSDJvd1gzUVhCdDQ0V2hIRU5NTEp5VXVnSWZFUlpOX2prSWt4Q2FuTXhwNUx2X2YybHJrVnRxYVlUeElaajJ0bFpQVmhmaUVtV0gwYnlnU0RWM3dINS03WFNaTTNlbnpnbGoyX2FvOG1RamVRa2s?oc=5",
+   "feed": "News - geopolitics",
+   "nid": "N50"
+  },
+  {
+   "title": "A United Fed - Stay-At-Home Macro",
+   "summary": "A United Fed    Stay-At-Home Macro",
+   "source": "Stay-At-Home Macro",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RQnZ2b2J0SVl1UkNxLUF3a2NVal96R1c3azlLMWJ5YjZqUXFxR1ZGb1BHUXBLc1doV1VpV3J3WUNWeW5Ob2ZydVM3d2w1NnZPU09KaktqQm5QcWhXMHBtYw?oc=5",
+   "feed": "News - Fed and rates",
+   "nid": "N51"
+  },
+  {
+   "title": "What to Look Out for in Economic Data This Week (December 14-18) - Kiplinger",
+   "summary": "",
+   "source": "Kiplinger",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MeVNwMVVnVmhvRWo4b0N4WkhCRXQxTVRtb2ZmTWhCSmd4eERsN3Nfdllwejg0eG5ueFFCRUdPTzVUaXh4dEFZaWJqN3FFZnlFWTBlZ2ZvVkFFRzVScTR3TXRhZGl6MHp2RUF1clppVDRvR1lveC1FaXNCeXQ?oc=5",
+   "feed": "News - jobs and inflation",
+   "nid": "N52"
+  },
+  {
+   "title": "Does a housing recession mean a US recession is coming? Housing has warned before, but not always - Nacionale",
+   "summary": "",
+   "source": "Nacionale",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnBqbXpwaGw2OFNRTXVmamY0TFl5V08zWnlSbXE4VmNQVFJhTFRNWnpva19NQWctZFNiWWZGNW5nanF6VTdab2FweWpyM2NQemkyM2F1VGQtOEp0a3VZSlNjZGdOOFE4R0dKRFMwYjVzcUt0aXE2QVJoSzdoLWxFa3cxSUVwcTN3RE0xQ0NZbG1aNk50OW5WbEhzcEwyRjc5X3ZhdHZsWE5WNlpFdm5CV0M5a1ZVZw?oc=5",
+   "feed": "News - consumer and housing",
+   "nid": "N53"
+  },
+  {
+   "title": "For Now, Take The 2027 Expected S&P 500 EPS And Revenue Growth Rates With A Grain Of Salt - Seeking Alpha",
+   "summary": "",
+   "source": "Seeking Alpha",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbHBKY0RSSXBRUmMyWnZreUQyWF9GdDVnTW8xTTlfaElVYWhXMkpTbnp3QUw1MzlBWnFUekJLWmhmalNidERQQ0E0Zi14T0FDRk9Mc01QRFU0Q0pVWmxGTTlKTkRmV2pxdFVxVnVFX1p1Undpb3B3ZVR1cE1YWkNucmp3WHh6TmtES2N1VUpKS3Z6NlZNbXctZ1ZrMnhFMFNzbDZzUnAtZUM3TmJmWmJsUktrZ0JCakprUWpqUUFZTQ?",
+   "feed": "News - earnings",
+   "nid": "N54"
+  },
+  {
+   "title": "US racks up US$587 bil deficit for first two months of fiscal 2027 - The Edge Malaysia",
+   "summary": "",
+   "source": "The Edge Malaysia",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ya3ZsX2FNcURTV1hqVFZtX2UyOFpEOFhkMzkzakZyaGtsNWVPMzVycE94elZaV0k3RjlCYXZqQWdYZk8xRVZoVjNfUnVwQ3Fu?oc=5",
+   "feed": "News - fiscal and tariffs",
+   "nid": "N55"
+  },
+  {
+   "title": "White House weighs new industry-backed AI safety group - Politico",
+   "summary": "White House weighs new industry-backed AI safety group    Politico",
+   "source": "Politico",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbTNSZDdpRmxKOS1rM1pLV1ZuUk5PaW93OThuQW9tcWJyLTV0STVsbnlFSGZZVGt3U01xdzhDM3hqLWNoSDZjTmoxS1pXQ1FiMjc3eFJWMmpud3JScnZoRlZiV1l6THNFUEJESFFxdnNhb0FwQ0ZKNUpUekswV3JiR3BLZXE?oc=5",
+   "feed": "News - US politics",
+   "nid": "N56"
+  },
+  {
+   "title": "Treasury curve flattens, but economic message remains unclear - Reuters",
+   "summary": "",
+   "source": "Reuters",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlV2MzF5eXdnV1ZsSkxWR0liN0loUEFGN1VsUUJBM01nWHZkRlFTcVJ6cXhRMUpRcUJXSHAzdzBuTWlqQ1VRUEdLSnUyakhwSGhKcU5ZZmRjbnB3QjJVNll0VXlYNlYyLTVKNnVQUDU0bmdZUURIRFU5VGRxTVZuMFNOcjVsVmdIajZuRHJMbFhJUUZPZm1KalV6QXFPaGpxamNv?oc=5",
+   "feed": "News - Treasury yields and credit",
+   "nid": "N57"
+  },
+  {
+   "title": "AI Data Centers Have Another Bottleneck. This Stock Could Be a Beneficiary - The Globe and Mail",
+   "summary": "",
+   "source": "The Globe and Mail",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObzMxb0ZZOUp0ZW11dlhvLUMtajBnR1FwWGZuQVdueWZvVlZaUmNJYUsxb0w0bmgyYlgxVDgzNndPTEpBeWVjNnl5dXlTbG5RTHNkV2ZyUXZDdW94ckc5OWFUeXE4b3dsSzZWWmVyc0NWMlhnSXJHcExSZzhPS181MnBlWjB2ZFNHYkxSemJESWYzYjBGWG9yRWszTXQyNWNVbEVDSzlxTWp6Tkx2Qk9TN1Uwd2RNdjBNaFFKejhLTTg",
+   "feed": "News - AI investment and power",
+   "nid": "N58"
+  },
+  {
+   "title": "Oil edges higher from 4-month lows on worries about Middle East supply - CNBC",
+   "summary": "",
+   "source": "CNBC",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SM3FoTlhiMVZtRUZySEUwWmo4MmN5c0t5aDljVC1fYWZsd0VEYjV0cmRhSDNxT01FWEVNSkx5YXJmNWNqUUZ3WUdsZHZxVDZ0dWFtVW5hUFpoUTBFQWpqTWRvMHdYMFJ3RktjcWVDWXVhWTJRelZZM9IBfkFVX3lxTE9tQzJDbGZNbEswLVI3UjBNQVVWbXlNWlJ1Rk9Xc2JHaEVpYWZPSEFqMnlGeWZ4UkpTdjRSR2k1QTZMQ2FySWI",
+   "feed": "News - energy",
+   "nid": "N59"
+  },
+  {
+   "title": "Copper, Uranium and Lithium Price Forecast: Weak Demand Limits Upside - FXEmpire",
+   "summary": "",
+   "source": "FXEmpire",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkhKQ1FOMzJzTjFYZTJOSWxkemtsVXRUeXR3QnN5OGthSXJaTEptUzBFbkNDdk00WkkzdVlMa01kUWZnei1JTUtJQ051OGtZUERzTGpNenU5c2N2cVFuZFJjRWo4U3R1V2pick9DVlNhN2VYM01Dcm9la0xTSmlQOXY4S2k5bGZ5V2d0TmFHX3NmQUZjSWJtTGx3d0NnWS16NVpjLUtSQkRvVlVVVlEydU9FZ3pSVHdWTWc?oc=5",
+   "feed": "News - metals and mining",
+   "nid": "N60"
+  },
+  {
+   "title": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy - Bloomberg.com",
+   "summary": "",
+   "source": "Bloomberg.com",
+   "date": "2026-12-12",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmloZUx5QWJsbHN0LXBSOFpNRktDTVcwQ093UVVKSTB5WVRSaGtwaFJOR3QwbFl5bV9pMDhVSkJpdjVRZ0wtcnowdlFZWGJ0VEdqTnJFRFZjS1dVY0JOYm1LVWFleWo0OF9Pc215NkEwOHV4VWMya2g4UWtESmltSjRiOEhqSlhWcVV0SW5RMVowSzdMN1NwdkRMSWZYUGFLeGVXbkFCUWRTQldwbHJwS0hraE8xQQ?oc=5",
+   "feed": "News - banks",
+   "nid": "N61"
+  },
+  {
+   "title": "Boston biotech rejected by FDA on epilepsy drug, vows to fight for approval - The Business Journals",
+   "summary": "",
+   "source": "The Business Journals",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXZ3Wnd4djluSi10c0VLZHN1emZQcXVvTUNweGtYbVdXMk5FSG9QeFhKZkR0N2d1UDh5SVdqa3l1UTZHVExiNE9KRS1oQ1JIcGJEbXVnc0gyOFlQbzMyQ3VDZGtzYlVtQ19ybENDOVFWRFRRYXZDaDBJaFJjcDlLcXAyQ3ZjT2M?oc=5",
+   "feed": "News - healthcare and biotech",
+   "nid": "N62"
+  },
+  {
+   "title": "GE Aerospace to invest nearly $350 million to boost US military engine production - Defense News",
+   "summary": "",
+   "source": "Defense News",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWnQ2MzFsb0NBSTdsUFBmMHBDTHJhbWpja3F6Z0NJdnNXU1Y4ekE3TE9HODc1eWVnRmNzR0pWY19fdE9SWlZabXRYSGdDT25oc3FfMTVkMldRLVZBdEt0dFF4VFJIX2RWOGp3Z1RUOFIyNVdRQlBDTEdOd21QLWxMS2tHNHpuYTNITER4ZFVYeDRJcVBNZkZGUTE2YzFiVzdkeGZlQkM0WXVrTVZGRFdrTGtzX0xxa1A1U2JaODNDNGd",
+   "feed": "News - defence and industry",
+   "nid": "N63"
+  },
+  {
+   "title": "Keeley Small Cap Fund Q3 2026 Commentary (WWSIX) - Seeking Alpha",
+   "summary": "Keeley Small Cap Fund Q3 2026 Commentary (WWSIX)    Seeking Alpha",
+   "source": "Seeking Alpha",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZloxMWYwYjBnNUgyU1FEWkxkeDBrTUVpX2lfNEdmRmU0MVZka1h2R2hPVnBnQmhLdzBXTk95Wi1qVzhWV1ZXdVp6UmVNMFIzUXN6dmIwazZWRVBxemhFbzhmTnZxbmdBcEVGMkRsZVM5cGRUR2dqaHJTQ3dwaW51cDQxWm5oZTk3?oc=5",
+   "feed": "News - sector rotation",
+   "nid": "N64"
+  },
+  {
+   "title": "Weekly market commentary - BlackRock",
+   "summary": "Weekly market commentary    BlackRock",
+   "source": "BlackRock",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
+   "feed": "News - global spillovers",
+   "nid": "N65"
+  }
+ ],
+ "data": [
+  {
+   "what": "US equity (S&P 500) (SPY)",
+   "week_pct": -3.0,
+   "return_3m_pct": -1.6,
+   "return_12m_pct": 12.0,
+   "did": "D01"
+  },
+  {
+   "what": "US tech (Nasdaq 100) (QQQ)",
+   "week_pct": -1.29,
+   "return_3m_pct": -3.3,
+   "return_12m_pct": 14.1,
+   "did": "D02"
+  },
+  {
+   "what": "US small caps (IWM)",
+   "week_pct": -4.16,
+   "return_3m_pct": -2.9,
+   "return_12m_pct": 13.0,
+   "did": "D03"
+  },
+  {
+   "what": "Developed markets ex-US (IEFA)",
+   "week_pct": -5.0,
+   "return_3m_pct": -3.0,
+   "return_12m_pct": 10.3,
+   "did": "D04"
+  },
+  {
+   "what": "Emerging markets (EEM)",
+   "week_pct": -4.4,
+   "return_3m_pct": -9.4,
+   "return_12m_pct": 15.2,
+   "did": "D05"
+  },
+  {
+   "what": "US bonds (AGG)",
+   "week_pct": 1.28,
+   "return_3m_pct": 7.0,
+   "return_12m_pct": 5.0,
+   "did": "D06"
+  },
+  {
+   "what": "Long US Treasuries (TLT)",
+   "week_pct": 1.7,
+   "return_3m_pct": 7.6,
+   "return_12m_pct": 1.5,
+   "did": "D07"
+  },
+  {
+   "what": "Gold (GLD)",
+   "week_pct": -4.06,
+   "return_3m_pct": -8.8,
+   "return_12m_pct": -7.5,
+   "did": "D08"
+  },
+  {
+   "what": "ECB deposit rate",
+   "date": "2026-12-16",
+   "value": 2.5,
+   "value_1m_ago": 2.5,
+   "value_3m_ago": 2.5,
+   "value_1y_ago": 2.0,
+   "did": "D09"
+  },
+  {
+   "what": "US federal funds rate (effective)",
+   "date": "2026-12-16",
+   "value": 4.14,
+   "value_1m_ago": 3.88,
+   "value_3m_ago": 3.88,
+   "value_1y_ago": 3.64,
+   "did": "D10"
+  },
+  {
+   "what": "US 10-year Treasury yield",
+   "date": "2026-12-16",
+   "value": 4.9,
+   "value_1m_ago": 5.12,
+   "value_3m_ago": 5.01,
+   "value_1y_ago": 4.15,
+   "did": "D11"
+  },
+  {
+   "what": "EUR/USD",
+   "date": "2026-12-16",
+   "value": 1.0704,
+   "value_1m_ago": 1.1014,
+   "value_3m_ago": 1.146,
+   "value_1y_ago": 1.1776,
+   "did": "D12"
+  },
+  {
+   "what": "Share of satellite funds in an uptrend (breadth, %)",
+   "value": 46.9,
+   "did": "D13"
+  },
+  {
+   "what": "VIX (expected US equity volatility)",
+   "latest": 23.77,
+   "1m_ago": 22.91,
+   "3m_ago": 17.71,
+   "12m_ago": 16.48,
+   "median_12m": 17.48,
+   "did": "D14"
+  },
+  {
+   "what": "US 13-week Treasury bill yield (%)",
+   "latest": 4.275,
+   "1m_ago": 4.12,
+   "3m_ago": 3.97,
+   "12m_ago": 3.55,
+   "median_12m": 3.66,
+   "did": "D15"
+  },
+  {
+   "what": "US 10-year Treasury yield (%)",
+   "latest": 4.895,
+   "1m_ago": 5.12,
+   "3m_ago": 5.01,
+   "12m_ago": 4.15,
+   "median_12m": 4.51,
+   "did": "D16"
+  },
+  {
+   "what": "US 30-year Treasury yield (%)",
+   "latest": 5.298,
+   "1m_ago": 5.47,
+   "3m_ago": 5.35,
+   "12m_ago": 4.82,
+   "median_12m": 5.03,
+   "did": "D17"
+  },
+  {
+   "what": "US dollar index (DXY)",
+   "latest": 106.62,
+   "change_1m_pct": 3.0,
+   "change_3m_pct": 6.4,
+   "change_12m_pct": 8.6,
+   "vs_200d_avg_pct": 6.0,
+   "did": "D18"
+  },
+  {
+   "what": "WTI crude oil (USD)",
+   "latest": 78.34,
+   "change_1m_pct": -8.6,
+   "change_3m_pct": -23.1,
+   "change_12m_pct": 41.7,
+   "vs_200d_avg_pct": -12.6,
+   "did": "D19"
+  },
+  {
+   "what": "US natural gas (USD)",
+   "latest": 3.897,
+   "change_1m_pct": 24.8,
+   "change_3m_pct": 34.3,
+   "change_12m_pct": 0.3,
+   "vs_200d_avg_pct": 29.3,
+   "did": "D20"
+  },
+  {
+   "what": "Copper (USD)",
+   "latest": 5.2225,
+   "change_1m_pct": -12.9,
+   "change_3m_pct": -20.7,
+   "change_12m_pct": -1.2,
+   "vs_200d_avg_pct": -15.6,
+   "did": "D21"
+  },
+  {
+   "what": "Gold (USD)",
+   "latest": 3638.8,
+   "change_1m_pct": -5.6,
+   "change_3m_pct": -17.3,
+   "change_12m_pct": -16.0,
+   "vs_200d_avg_pct": -15.9,
+   "did": "D22"
+  },
+  {
+   "what": "Bitcoin (USD), a gauge of speculative appetite",
+   "latest": 43988.54,
+   "change_1m_pct": -32.2,
+   "change_3m_pct": -42.2,
+   "change_12m_pct": -49.9,
+   "vs_200d_avg_pct": -36.5,
+   "did": "D23"
+  }
+ ],
+ "instruments": [
+  {
+   "id": "QQQ",
+   "name": "Invesco QQQ Trust",
+   "class": "equity",
+   "tag": "us_growth",
+   "ref": "SPY",
+   "held": false,
+   "rank": 25,
+   "return_3m_pct": -4.9,
+   "return_12m_pct": 14.2,
+   "vs_200d_pct": -1.2,
+   "ucits": "twin: iShares Nasdaq 100 UCITS",
+   "note": "UCITS: iShares Nasdaq 100 UCITS"
+  },
+  {
+   "id": "IWM",
+   "name": "iShares Russell 2000 ETF",
+   "class": "equity",
+   "tag": "us_small",
+   "ref": "SPY",
+   "held": false,
+   "rank": 30,
+   "return_3m_pct": -3.4,
+   "return_12m_pct": 12.0,
+   "vs_200d_pct": -1.9,
+   "ucits": "twin: Xtrackers Russell 2000 UCITS",
+   "note": "UCITS: Xtrackers Russell 2000 UCITS"
+  },
+  {
+   "id": "MTUM",
+   "name": "iShares MSCI USA Momentum Factor ETF",
+   "class": "equity",
+   "tag": "momentum",
+   "ref": "SPY",
+   "held": false,
+   "rank": 37,
+   "return_3m_pct": -10.4,
+   "return_12m_pct": 13.0,
+   "vs_200d_pct": -6.2,
+   "ucits": "twin: iShares Edge MSCI USA Momentum Factor UCITS",
+   "note": "UCITS: iShares Edge MSCI USA Momentum Factor UCITS"
+  },
+  {
+   "id": "QUAL",
+   "name": "iShares MSCI USA Quality Factor ETF",
+   "class": "equity",
+   "tag": "quality",
+   "ref": "SPY",
+   "held": false,
+   "rank": 15,
+   "return_3m_pct": 0.4,
+   "return_12m_pct": 12.6,
+   "vs_200d_pct": 1.9,
+   "ucits": "twin: iShares Edge MSCI USA Quality Factor UCITS",
+   "note": "UCITS: iShares Edge MSCI USA Quality Factor UCITS"
+  },
+  {
+   "id": "VLUE",
+   "name": "iShares MSCI USA Value Factor ETF",
+   "class": "equity",
+   "tag": "value",
+   "ref": "SPY",
+   "held": false,
+   "rank": 13,
+   "return_3m_pct": -5.2,
+   "return_12m_pct": 41.8,
+   "vs_200d_pct": 2.5,
+   "ucits": "twin: iShares Edge MSCI USA Value Factor UCITS",
+   "note": "UCITS: iShares Edge MSCI USA Value Factor UCITS"
+  },
+  {
+   "id": "USMV",
+   "name": "iShares MSCI USA Min Vol Factor ETF",
+   "class": "equity",
+   "tag": "min_vol",
+   "ref": "SPY",
+   "held": false,
+   "rank": 8,
+   "return_3m_pct": 6.2,
+   "return_12m_pct": 13.3,
+   "vs_200d_pct": 6.6,
+   "ucits": "proxy: iShares Edge MSCI World Minimum Volatility UCITS",
+   "note": "UCITS: iShares Edge MSCI World Minimum Volatility UCITS (approximation)"
+  },
+  {
+   "id": "XLK",
+   "name": "Technology Select Sector SPDR Fund",
+   "class": "equity",
+   "tag": "us_tech",
+   "ref": "SPY",
+   "held": false,
+   "rank": 34,
+   "return_3m_pct": -11.2,
+   "return_12m_pct": 20.0,
+   "vs_200d_pct": -3.8,
+   "ucits": "twin: iShares S&P 500 Information Technology Sector UCITS",
+   "note": "UCITS: iShares S&P 500 Information Technology Sector UCITS"
+  },
+  {
+   "id": "XLF",
+   "name": "Financial Select Sector SPDR Fund",
+   "class": "equity",
+   "tag": "us_financials",
+   "ref": "SPY",
+   "held": false,
+   "rank": 19,
+   "return_3m_pct": 1.5,
+   "return_12m_pct": 5.5,
+   "vs_200d_pct": 3.9,
+   "ucits": "twin: iShares S&P 500 Financials Sector UCITS",
+   "note": "UCITS: iShares S&P 500 Financials Sector UCITS"
+  },
+  {
+   "id": "XLE",
+   "name": "Energy Select Sector SPDR Fund",
+   "class": "equity",
+   "tag": "us_energy",
+   "ref": "SPY",
+   "held": false,
+   "rank": 10,
+   "return_3m_pct": -5.4,
+   "return_12m_pct": 38.1,
+   "vs_200d_pct": 0.7,
+   "ucits": "twin: iShares S&P 500 Energy Sector UCITS",
+   "note": "UCITS: iShares S&P 500 Energy Sector UCITS"
+  },
+  {
+   "id": "XLV",
+   "name": "Health Care Select Sector SPDR Fund",
+   "class": "equity",
+   "tag": "healthcare",
+   "ref": "SPY",
+   "held": true,
+   "rank": 2,
+   "return_3m_pct": 11.4,
+   "return_12m_pct": 23.2,
+   "vs_200d_pct": 14.8,
+   "ucits": "twin: iShares S&P 500 Health Care Sector UCITS",
+   "note": "UCITS: iShares S&P 500 Health Care Sector UCITS"
+  },
+  {
+   "id": "XLI",
+   "name": "Industrial Select Sector SPDR Fund",
+   "class": "equity",
+   "tag": "us_industrials",
+   "ref": "SPY",
+   "held": false,
+   "rank": 26,
+   "return_3m_pct": 1.0,
+   "return_12m_pct": 11.3,
+   "vs_200d_pct": -1.4,
+   "ucits": "twin: iShares S&P 500 Industrials Sector UCITS",
+   "note": "UCITS: iShares S&P 500 Industrials Sector UCITS"
+  },
+  {
+   "id": "XLY",
+   "name": "Consumer Discretionary Select Sector SPDR Fund",
+   "class": "equity",
+   "tag": "us_cons_disc",
+   "ref": "SPY",
+   "held": false,
+   "rank": 16,
+   "return_3m_pct": 8.5,
+   "return_12m_pct": 1.6,
+   "vs_200d_pct": 4.3,
+   "ucits": "twin: iShares S&P 500 Consumer Discretionary Sector UCITS",
+   "note": "UCITS: iShares S&P 500 Consumer Discretionary Sector UCITS"
+  },
+  {
+   "id": "XLP",
+   "name": "Consumer Staples Select Sector SPDR Fund",
+   "class": "equity",
+   "tag": "us_cons_staples",
+   "ref": "SPY",
+   "held": true,
+   "rank": 3,
+   "return_3m_pct": 12.1,
+   "return_12m_pct": 20.2,
+   "vs_200d_pct": 9.2,
+   "ucits": "twin: iShares S&P 500 Consumer Staples Sector UCITS",
+   "note": "UCITS: iShares S&P 500 Consumer Staples Sector UCITS"
+  },
+  {
+   "id": "XLU",
+   "name": "Utilities Select Sector SPDR Fund",
+   "class": "equity",
+   "tag": "us_utilities",
+   "ref": "SPY",
+   "held": false,
+   "rank": 14,
+   "return_3m_pct": 7.3,
+   "return_12m_pct": 5.9,
+   "vs_200d_pct": 1.1,
+   "ucits": "twin: iShares S&P 500 Utilities Sector UCITS",
+   "note": "UCITS: iShares S&P 500 Utilities Sector UCITS"
+  },
+  {
+   "id": "XLB",
+   "name": "Materials Select Sector SPDR Fund",
+   "class": "equity",
+   "tag": "us_materials",
+   "ref": "SPY",
+   "held": false,
+   "rank": 17,
+   "return_3m_pct": 0.8,
+   "return_12m_pct": 15.9,
+   "vs_200d_pct": -0.3,
+   "ucits": "twin: iShares S&P 500 Materials Sector UCITS",
+   "note": "UCITS: iShares S&P 500 Materials Sector UCITS"
+  },
+  {
+   "id": "XLC",
+   "name": "Communication Services Select Sector SPDR Fund",
+   "class": "equity",
+   "tag": "us_communication",
+   "ref": "SPY",
+   "held": false,
+   "rank": 20,
+   "return_3m_pct": 3.3,
+   "return_12m_pct": 1.8,
+   "vs_200d_pct": 3.8,
+   "ucits": "twin: iShares S&P 500 Communication Sector UCITS",
+   "note": "UCITS: iShares S&P 500 Communication Sector UCITS"
+  },
+  {
+   "id": "XLRE",
+   "name": "Real Estate Select Sector SPDR Fund",
+   "class": "equity",
+   "tag": "real_estate",
+   "ref": "SPY",
+   "held": false,
+   "rank": 6,
+   "return_3m_pct": 8.7,
+   "return_12m_pct": 16.7,
+   "vs_200d_pct": 6.6,
+   "ucits": "proxy: iShares US Property Yield UCITS",
+   "note": "UCITS: iShares US Property Yield UCITS (approximation)"
+  },
+  {
+   "id": "SMH",
+   "name": "VanEck Semiconductor ETF",
+   "class": "equity",
+   "tag": "semiconductors",
+   "ref": "SPY",
+   "held": false,
+   "rank": 35,
+   "return_3m_pct": -17.8,
+   "return_12m_pct": 33.6,
+   "vs_200d_pct": -12.9,
+   "ucits": "twin: VanEck Semiconductor UCITS",
+   "note": "UCITS: VanEck Semiconductor UCITS"
+  },
+  {
+   "id": "AIQ",
+   "name": "Global X Artificial Intelligence & Technology ETF",
+   "class": "equity",
+   "tag": "ai_software",
+   "ref": "SPY",
+   "held": false,
+   "rank": 28,
+   "return_3m_pct": -7.6,
+   "return_12m_pct": 21.9,
+   "vs_200d_pct": -0.5,
+   "ucits": "proxy: Xtrackers Artificial Intelligence & Big Data UCITS",
+   "note": "UCITS: Xtrackers Artificial Intelligence & Big Data UCITS (approximation)"
+  },
+  {
+   "id": "CIBR",
+   "name": "First Trust NASDAQ Cybersecurity ETF",
+   "class": "equity",
+   "tag": "cybersecurity",
+   "ref": "SPY",
+   "held": true,
+   "rank": 1,
+   "return_3m_pct": 13.8,
+   "return_12m_pct": 63.2,
+   "vs_200d_pct": 30.1,
+   "ucits": "twin: First Trust Nasdaq Cybersecurity UCITS",
+   "note": "UCITS: First Trust Nasdaq Cybersecurity UCITS"
+  },
+  {
+   "id": "ITA",
+   "name": "iShares U.S. Aerospace & Defense ETF",
+   "class": "equity",
+   "tag": "defense",
+   "ref": "SPY",
+   "held": false,
+   "rank": 27,
+   "return_3m_pct": 4.9,
+   "return_12m_pct": 9.5,
+   "vs_200d_pct": -0.7,
+   "ucits": "proxy: VanEck Defense UCITS",
+   "note": "UCITS: VanEck Defense UCITS (approximation)"
+  },
+  {
+   "id": "BOTZ",
+   "name": "Global X Robotics & Artificial Intelligence ETF",
+   "class": "equity",
+   "tag": "robotics",
+   "ref": "SPY",
+   "held": false,
+   "rank": 43,
+   "return_3m_pct": -9.5,
+   "return_12m_pct": -10.0,
+   "vs_200d_pct": -10.4,
+   "ucits": "twin: Global X Robotics & Artificial Intelligence UCITS",
+   "note": "UCITS: Global X Robotics & Artificial Intelligence UCITS"
+  },
+  {
+   "id": "URNM",
+   "name": "Sprott Uranium Miners ETF",
+   "class": "equity",
+   "tag": "uranium",
+   "ref": "SPY",
+   "held": false,
+   "rank": 47,
+   "return_3m_pct": -23.6,
+   "return_12m_pct": -27.3,
+   "vs_200d_pct": -26.7,
+   "ucits": "twin: Sprott Uranium Miners UCITS",
+   "note": "UCITS: Sprott Uranium Miners UCITS"
+  },
+  {
+   "id": "ICLN",
+   "name": "iShares Global Clean Energy ETF",
+   "class": "equity",
+   "tag": "clean_energy",
+   "ref": "SPY",
+   "held": false,
+   "rank": 45,
+   "return_3m_pct": -12.7,
+   "return_12m_pct": -4.5,
+   "vs_200d_pct": -15.4,
+   "ucits": "twin: iShares Global Clean Energy UCITS",
+   "note": "UCITS: iShares Global Clean Energy UCITS"
+  },
+  {
+   "id": "GRID",
+   "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
+   "class": "equity",
+   "tag": "grid",
+   "ref": "SPY",
+   "held": false,
+   "rank": 38,
+   "return_3m_pct": -8.0,
+   "return_12m_pct": 8.2,
+   "vs_200d_pct": -8.3,
+   "ucits": "twin: First Trust Nasdaq Clean Edge Smart Grid Infrastructure UCITS",
+   "note": "UCITS: First Trust Nasdaq Clean Edge Smart Grid Infrastructure UCITS"
+  },
+  {
+   "id": "PAVE",
+   "name": "Global X U.S. Infrastructure Development ETF",
+   "class": "equity",
+   "tag": "infrastructure",
+   "ref": "SPY",
+   "held": false,
+   "rank": 24,
+   "return_3m_pct": 1.8,
+   "return_12m_pct": 12.3,
+   "vs_200d_pct": -1.7,
+   "ucits": "twin: Global X U.S. Infrastructure Development UCITS",
+   "note": "UCITS: Global X U.S. Infrastructure Development UCITS"
+  },
+  {
+   "id": "PHO",
+   "name": "Invesco Water Resources ETF",
+   "class": "equity",
+   "tag": "water",
+   "ref": "SPY",
+   "held": true,
+   "rank": 5,
+   "return_3m_pct": 15.6,
+   "return_12m_pct": 13.0,
+   "vs_200d_pct": 12.4,
+   "ucits": "proxy: iShares Global Water UCITS",
+   "note": "UCITS: iShares Global Water UCITS (approximation)"
+  },
+  {
+   "id": "XBI",
+   "name": "SPDR S&P Biotech ETF",
+   "class": "equity",
+   "tag": "biotech",
+   "ref": "SPY",
+   "held": true,
+   "rank": 4,
+   "return_3m_pct": 5.5,
+   "return_12m_pct": 39.0,
+   "vs_200d_pct": 13.6,
+   "ucits": "proxy: iShares Nasdaq US Biotechnology UCITS",
+   "note": "UCITS: iShares Nasdaq US Biotechnology UCITS (approximation)"
+  },
+  {
+   "id": "KRE",
+   "name": "SPDR S&P Regional Banking ETF",
+   "class": "equity",
+   "tag": "us_regional_banks",
+   "ref": "SPY",
+   "held": false,
+   "rank": 41,
+   "return_3m_pct": -11.2,
+   "return_12m_pct": -1.8,
+   "vs_200d_pct": -9.2,
+   "ucits": "none",
+   "note": "no UCITS version"
+  },
+  {
+   "id": "REMX",
+   "name": "VanEck Rare Earth and Strategic Metals ETF",
+   "class": "equity",
+   "tag": "critical_minerals",
+   "ref": "SPY",
+   "held": false,
+   "rank": 49,
+   "return_3m_pct": -30.8,
+   "return_12m_pct": -30.8,
+   "vs_200d_pct": -37.5,
+   "ucits": "twin: VanEck Rare Earth and Strategic Metals UCITS",
+   "note": "UCITS: VanEck Rare Earth and Strategic Metals UCITS"
+  },
+  {
+   "id": "COPX",
+   "name": "Global X Copper Miners ETF",
+   "class": "equity",
+   "tag": "copper",
+   "ref": "SPY",
+   "held": false,
+   "rank": 46,
+   "return_3m_pct": -27.6,
+   "return_12m_pct": -6.7,
+   "vs_200d_pct": -21.5,
+   "ucits": "twin: Global X Copper Miners UCITS",
+   "note": "UCITS: Global X Copper Miners UCITS"
+  },
+  {
+   "id": "GDX",
+   "name": "VanEck Gold Miners ETF",
+   "class": "equity",
+   "tag": "gold_miners",
+   "ref": "SPY",
+   "held": false,
+   "rank": 39,
+   "return_3m_pct": -15.7,
+   "return_12m_pct": -2.6,
+   "vs_200d_pct": -7.0,
+   "ucits": "twin: VanEck Gold Miners UCITS",
+   "note": "UCITS: VanEck Gold Miners UCITS"
+  },
+  {
+   "id": "IEFA",
+   "name": "iShares Core MSCI EAFE ETF",
+   "class": "equity",
+   "tag": "developed_ex_us",
+   "ref": "SPY",
+   "held": false,
+   "rank": 32,
+   "return_3m_pct": -3.9,
+   "return_12m_pct": 7.6,
+   "vs_200d_pct": -1.4,
+   "ucits": "proxy: Xtrackers MSCI World ex USA UCITS",
+   "note": "UCITS: Xtrackers MSCI World ex USA UCITS (approximation)"
+  },
+  {
+   "id": "VGK",
+   "name": "Vanguard FTSE Europe ETF",
+   "class": "equity",
+   "tag": "europe",
+   "ref": "SPY",
+   "held": false,
+   "rank": 29,
+   "return_3m_pct": -1.8,
+   "return_12m_pct": 7.8,
+   "vs_200d_pct": -0.2,
+   "ucits": "proxy: iShares Core MSCI Europe UCITS",
+   "note": "UCITS: iShares Core MSCI Europe UCITS (approximation)"
+  },
+  {
+   "id": "EWJ",
+   "name": "iShares MSCI Japan ETF",
+   "class": "equity",
+   "tag": "japan",
+   "ref": "SPY",
+   "held": false,
+   "rank": 33,
+   "return_3m_pct": -6.9,
+   "return_12m_pct": 9.8,
+   "vs_200d_pct": -1.2,
+   "ucits": "twin: iShares Core MSCI Japan IMI UCITS",
+   "note": "UCITS: iShares Core MSCI Japan IMI UCITS"
+  },
+  {
+   "id": "EEM",
+   "name": "iShares MSCI Emerging Markets ETF",
+   "class": "equity",
+   "tag": "emerging",
+   "ref": "SPY",
+   "held": false,
+   "rank": 36,
+   "return_3m_pct": -11.0,
+   "return_12m_pct": 12.7,
+   "vs_200d_pct": -6.7,
+   "ucits": "twin: iShares Core MSCI EM IMI UCITS",
+   "note": "UCITS: iShares Core MSCI EM IMI UCITS"
+  },
+  {
+   "id": "INDA",
+   "name": "iShares MSCI India ETF",
+   "class": "equity",
+   "tag": "india",
+   "ref": "SPY",
+   "held": false,
+   "rank": 7,
+   "return_3m_pct": 17.3,
+   "return_12m_pct": 8.5,
+   "vs_200d_pct": 14.2,
+   "ucits": "twin: iShares MSCI India UCITS",
+   "note": "UCITS: iShares MSCI India UCITS"
+  },
+  {
+   "id": "MCHI",
+   "name": "iShares MSCI China ETF",
+   "class": "equity",
+   "tag": "china",
+   "ref": "SPY",
+   "held": false,
+   "rank": 40,
+   "return_3m_pct": -7.1,
+   "return_12m_pct": -17.8,
+   "vs_200d_pct": -9.0,
+   "ucits": "twin: iShares MSCI China UCITS",
+   "note": "UCITS: iShares MSCI China UCITS"
+  },
+  {
+   "id": "EWZ",
+   "name": "iShares MSCI Brazil ETF",
+   "class": "equity",
+   "tag": "brazil",
+   "ref": "SPY",
+   "held": false,
+   "rank": 44,
+   "return_3m_pct": -18.7,
+   "return_12m_pct": -6.5,
+   "vs_200d_pct": -15.4,
+   "ucits": "twin: iShares MSCI Brazil UCITS",
+   "note": "UCITS: iShares MSCI Brazil UCITS"
+  },
+  {
+   "id": "TLT",
+   "name": "iShares 20+ Year Treasury Bond ETF",
+   "class": "bond",
+   "tag": "ust_long",
+   "ref": "AGG",
+   "held": false,
+   "rank": 21,
+   "return_3m_pct": 6.5,
+   "return_12m_pct": 1.9,
+   "vs_200d_pct": 4.0,
+   "ucits": "twin: iShares $ Treasury Bond 20+yr UCITS",
+   "note": "UCITS: iShares $ Treasury Bond 20+yr UCITS"
+  },
+  {
+   "id": "IEF",
+   "name": "iShares 7-10 Year Treasury Bond ETF",
+   "class": "bond",
+   "tag": "ust_mid",
+   "ref": "AGG",
+   "held": false,
+   "rank": 12,
+   "return_3m_pct": 7.3,
+   "return_12m_pct": 4.0,
+   "vs_200d_pct": 4.8,
+   "ucits": "twin: Deka US Treasury 7-10 UCITS",
+   "note": "UCITS: Deka US Treasury 7-10 UCITS"
+  },
+  {
+   "id": "TIP",
+   "name": "iShares TIPS Bond ETF",
+   "class": "bond",
+   "tag": "tips",
+   "ref": "AGG",
+   "held": false,
+   "rank": 18,
+   "return_3m_pct": 5.9,
+   "return_12m_pct": 3.9,
+   "vs_200d_pct": 3.2,
+   "ucits": "twin: iShares $ TIPS UCITS",
+   "note": "UCITS: iShares $ TIPS UCITS"
+  },
+  {
+   "id": "LQD",
+   "name": "iShares iBoxx $ Investment Grade Corporate Bond ETF",
+   "class": "bond",
+   "tag": "us_ig",
+   "ref": "AGG",
+   "held": false,
+   "rank": 22,
+   "return_3m_pct": 5.1,
+   "return_12m_pct": 2.5,
+   "vs_200d_pct": 3.4,
+   "ucits": "proxy: Amundi Core USD Corporate Bond UCITS",
+   "note": "UCITS: Amundi Core USD Corporate Bond UCITS (approximation)"
+  },
+  {
+   "id": "HYG",
+   "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
+   "class": "bond",
+   "tag": "us_hy",
+   "ref": "AGG",
+   "held": false,
+   "rank": 23,
+   "return_3m_pct": 3.1,
+   "return_12m_pct": 3.0,
+   "vs_200d_pct": 2.5,
+   "ucits": "twin: iShares $ High Yield Corp Bond UCITS",
+   "note": "UCITS: iShares $ High Yield Corp Bond UCITS"
+  },
+  {
+   "id": "EMB",
+   "name": "iShares J.P. Morgan USD Emerging Markets Bond ETF",
+   "class": "bond",
+   "tag": "em_debt",
+   "ref": "AGG",
+   "held": false,
+   "rank": 31,
+   "return_3m_pct": 2.6,
+   "return_12m_pct": 1.9,
+   "vs_200d_pct": 1.8,
+   "ucits": "twin: Xtrackers J.P. Morgan USD EM Bond UCITS",
+   "note": "UCITS: Xtrackers J.P. Morgan USD EM Bond UCITS"
+  },
+  {
+   "id": "GLD",
+   "name": "SPDR Gold Shares",
+   "class": "commodity",
+   "tag": "gold",
+   "ref": "SPY",
+   "held": false,
+   "rank": 42,
+   "return_3m_pct": -10.3,
+   "return_12m_pct": -7.6,
+   "vs_200d_pct": -9.7,
+   "ucits": "twin: Xetra-Gold ETC",
+   "note": "UCITS: Xetra-Gold ETC"
+  },
+  {
+   "id": "SLV",
+   "name": "iShares Silver Trust",
+   "class": "commodity",
+   "tag": "silver",
+   "ref": "SPY",
+   "held": false,
+   "rank": 48,
+   "return_3m_pct": -30.8,
+   "return_12m_pct": -28.2,
+   "vs_200d_pct": -29.8,
+   "ucits": "twin: Xtrackers Physical Silver ETC",
+   "note": "UCITS: Xtrackers Physical Silver ETC"
+  },
+  {
+   "id": "GSG",
+   "name": "iShares S&P GSCI Commodity-Indexed Trust",
+   "class": "commodity",
+   "tag": "broad_commodities",
+   "ref": "SPY",
+   "held": false,
+   "rank": 11,
+   "return_3m_pct": -8.4,
+   "return_12m_pct": 50.0,
+   "vs_200d_pct": 1.2,
+   "ucits": "proxy: iShares Diversified Commodity Swap UCITS (Bloomberg Commodity)",
+   "note": "UCITS: iShares Diversified Commodity Swap UCITS (Bloomberg Commodity) (approximation)"
+  },
+  {
+   "id": "USO",
+   "name": "United States Oil Fund",
+   "class": "commodity",
+   "tag": "oil",
+   "ref": "SPY",
+   "held": false,
+   "rank": 9,
+   "return_3m_pct": -9.1,
+   "return_12m_pct": 112.7,
+   "vs_200d_pct": 4.8,
+   "ucits": "twin: WisdomTree Bloomberg WTI Crude Oil ETC",
+   "note": "UCITS: WisdomTree Bloomberg WTI Crude Oil ETC"
+  }
+ ],
+ "held": [
+  "XLV",
+  "XLP",
+  "CIBR",
+  "PHO",
+  "XBI"
+ ],
+ "open_theses": [],
+ "owner_themes": [
+  {
+   "theme": "Cybersecurity",
+   "thesis": "Spending on digital security keeps growing with cloud, AI and geopolitical risk.",
+   "funds": [
+    "CIBR"
+   ]
+  },
+  {
+   "theme": "Defence",
+   "thesis": "NATO members are raising defence budgets for years to come.",
+   "funds": [
+    "ITA"
+   ]
+  },
+  {
+   "theme": "Power grid and electrification",
+   "thesis": "Data centres, electrification and reshoring need large grid investment.",
+   "funds": [
+    "GRID",
+    "PAVE"
+   ]
+  },
+  {
+   "theme": "Healthcare",
+   "thesis": "Ageing populations support steady demand; healthcare can hold up when growth slows.",
+   "funds": [
+    "XLV",
+    "XBI"
+   ]
+  },
+  {
+   "theme": "Water",
+   "thesis": "Water scarcity and ageing networks require steady investment.",
+   "funds": [
+    "PHO"
+   ]
+  },
+  {
+   "theme": "Developed markets outside the US",
+   "thesis": "Lower valuations than US equities and less concentration in a few tech stocks.",
+   "funds": [
+    "IEFA",
+    "VGK",
+    "EWJ"
+   ]
+  }
+ ]
+}

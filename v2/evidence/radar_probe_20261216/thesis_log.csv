@@ -1,0 +1,3 @@
+date,event,id,instrument,direction,horizon,probability,detail
+2026-12-16,new,T001,IEF,up,1m,0.54,Intermediate Treasuries beat the broad US bond index as growth slows
+2026-12-16,active,T001,IEF,up,1m,0.54,

@@ -1,0 +1,337 @@
+{
+ "next_id": 2,
+ "theses": [
+  {
+   "id": "T001",
+   "created": "2026-12-16",
+   "status": "active",
+   "instrument": "IEF",
+   "name": "iShares 7-10 Year Treasury Bond ETF",
+   "ref": "AGG",
+   "direction": "up",
+   "horizon": "1m",
+   "probability": 0.54,
+   "probability_analyst": 0.57,
+   "probability_redteam": 0.51,
+   "title_en": "Intermediate Treasuries beat the broad US bond index as growth slows",
+   "title_nl": "Middellange Amerikaanse staatsobligaties verslaan de brede obligatie-index bij afkoelende groei",
+   "driver_type": "monetary",
+   "trigger": "The Fed hiked into a slowdown: the effective fed funds rate rose from 3.88 to 4.14 (D10, N01). Bond markets now warn of a slowdown (N41), and Treasuries act as shelter in the stock sell-off (N08).",
+   "evidence": [
+    "D10",
+    "N01",
+    "N41",
+    "N08",
+    "N57",
+    "D16",
+    "D06",
+    "N61",
+    "D14"
+   ],
+   "chain": [
+    {
+     "step": "A hike into weak growth raises recession odds",
+     "mechanism": "Tighter policy with already slowing housing and credit lowers expected growth and future policy rates beyond the front end.",
+     "precedent": "Late-cycle tightening has often preceded a rally in intermediate Treasuries."
+    },
+    {
+     "step": "The belly of the curve rallies",
+     "mechanism": "Yields in the seven- to ten-year segment price future cuts. The 10-year has already fallen from 5.12 to 4.895 (D16).",
+     "precedent": "The 2019 shift from hikes to cuts led to strong returns in intermediate Treasuries."
+    },
+    {
+     "step": "Pure Treasuries beat the aggregate index",
+     "mechanism": "AGG contains corporate bonds and mortgages, whose spreads widen in risk-off phases (plunging banks N61, VIX 23.77 D14). IEF has no credit risk and slightly more duration than the core of AGG.",
+     "precedent": "In risk-off episodes such as 2020 and 2022-2023 bank stress, Treasuries outperformed credit-heavy bond indices."
+    }
+   ],
+   "priced_in": "Part of the move has happened: IEF is up 7.3% over three months versus 7.0% for AGG (D06), so its lead is still small. Markets price a firm front end, not yet a full turn to cuts.",
+   "falsified_if": [
+    "The 10-year yield rises back above its level of a month ago",
+    "Credit spreads tighten and the VIX falls back toward its 12-month median",
+    "Inflation data surprise upward and the Fed signals more hikes"
+   ],
+   "counter_analyst": "Goolsbee's concern about persistent inflation (N02) and the widening deficit (N06) can push Treasury yields up again, while spread products carry more income.",
+   "counter": "The edge over AGG is thin and partly used up. Over three months IEF returned 7.3% against 7.0% for AGG (D06), and the 10-year yield has already dropped from 5.12 to 4.895 (D16). Treasuries are already the shelter trade (N08), so the next month needs a further rally, not just the same story. The Fed is still hiking: effective fed funds rose from 3.88 to 4.14 (D10). The 13-week bill is at 4.275 against a 12-month median of 3.66 (D15). The thesis assumes markets will soon price cuts, but the Fed path in the data points to a firm or rising front end, and the curve is flattening (N57). That flattening hurts the seven- to ten-year segment less than the long end, but it weakens the cut narrative. Goolsbee calls inflation 'borderline disturbing' (N02), and the deficit is up 28% to $587 billion as tariff revenue falls (N06, N23). Both can push term premia and intermediate yields back up. Fitch sees easing US-Iran tensions supporting credit in 2027 (N17), so spreads could tighten rather than widen, and AGG's corporate and mortgage carry would then beat pure Treasuries. Over one month the duration gap between IEF and AGG is small, so the result is close to a coin flip driven by noise. In euro the dollar move hits both funds equally. The Deka UCITS twin tracks the same 7-10 year segment, so tracking is not a concern, but its costs and spreads eat part of a slim edge. Points in favour: VIX at 23.77 is well above its median of 17.48 (D14), bank stocks are plunging (N61), and bond markets warn of a slowdown (N41). These keep a slight edge for Treasuries over credit.",
+   "verdict": "keep",
+   "model": "opus",
+   "note": "UCITS: Deka US Treasury 7-10 UCITS",
+   "trend_agreed_at_entry": true,
+   "history": [
+    [
+     "2026-12-16",
+     0.54
+    ]
+   ],
+   "sources": [
+    {
+     "title": "Federal Reserve issues FOMC statement",
+     "summary": "",
+     "source": "Federal Reserve",
+     "date": "2026-12-09",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "feed": "Federal Reserve",
+     "nid": "N01"
+    },
+    {
+     "title": "Treasury yields slide as investors seek shelter from stock sell-off - CNBC",
+     "summary": "",
+     "source": "CNBC",
+     "date": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KSzZhZElzZkxrMW00UXNRN2hneko2eU1HeXNRR1JsR1F4OThnYjFrUzdsQlFwOGtqZjBibl9yS3ljQjVDZWROWHV2VWtIeWFGcUZGbXFGeUxLZk1oRUdadEFhTWE1em9hN1VBLWdvWdIBdEFVX3lxTFBNMGZubG1rWFNNMS04T0xHVWdMcG1MVExHSVNubVBoNDFXS253MlhPR3JrZU9HOVJoSkxuYVBzd19lN01aeF9ZbXRZV21TQnh",
+     "feed": "News - Treasury yields and credit",
+     "nid": "N08"
+    },
+    {
+     "title": "Bond-market warnings about an economic slowdown are growing louder by the day - MarketWatch",
+     "summary": "",
+     "source": "MarketWatch",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd05EX1I2dnk0QjhJOGxsZENBUkZjNzU2Y3dUdTNUek9oSmNLbTVzQk92MGc2c3diV280YXVxcE4wV2t3blhIa3FSNlQ2ZUxxREhQX3JGeV9Hd19hWUJqakpLc0RGZkJIVFQ2SDFuRFgzOEVWTzV5ZG1rcmptRXFINlIzaWxPYlR3RHRKU1pFSmxjUFlfa0p3aWdUa2ZzTlV2eUpkYUdsRU5sc3hqYWZVaWNHME5vRFJMTkxQQw?oc=5",
+     "feed": "News - Treasury yields and credit",
+     "nid": "N41"
+    },
+    {
+     "title": "Treasury curve flattens, but economic message remains unclear - Reuters",
+     "summary": "",
+     "source": "Reuters",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlV2MzF5eXdnV1ZsSkxWR0liN0loUEFGN1VsUUJBM01nWHZkRlFTcVJ6cXhRMUpRcUJXSHAzdzBuTWlqQ1VRUEdLSnUyakhwSGhKcU5ZZmRjbnB3QjJVNll0VXlYNlYyLTVKNnVQUDU0bmdZUURIRFU5VGRxTVZuMFNOcjVsVmdIajZuRHJMbFhJUUZPZm1KalV6QXFPaGpxamNv?oc=5",
+     "feed": "News - Treasury yields and credit",
+     "nid": "N57"
+    },
+    {
+     "title": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy - Bloomberg.com",
+     "summary": "",
+     "source": "Bloomberg.com",
+     "date": "2026-12-12",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmloZUx5QWJsbHN0LXBSOFpNRktDTVcwQ093UVVKSTB5WVRSaGtwaFJOR3QwbFl5bV9pMDhVSkJpdjVRZ0wtcnowdlFZWGJ0VEdqTnJFRFZjS1dVY0JOYm1LVWFleWo0OF9Pc215NkEwOHV4VWMya2g4UWtESmltSjRiOEhqSlhWcVV0SW5RMVowSzdMN1NwdkRMSWZYUGFLeGVXbkFCUWRTQldwbHJwS0hraE8xQQ?oc=5",
+     "feed": "News - banks",
+     "nid": "N61"
+    },
+    {
+     "what": "US bonds (AGG)",
+     "week_pct": 1.28,
+     "return_3m_pct": 7.0,
+     "return_12m_pct": 5.0,
+     "did": "D06"
+    },
+    {
+     "what": "US federal funds rate (effective)",
+     "date": "2026-12-16",
+     "value": 4.14,
+     "value_1m_ago": 3.88,
+     "value_3m_ago": 3.88,
+     "value_1y_ago": 3.64,
+     "did": "D10"
+    },
+    {
+     "what": "VIX (expected US equity volatility)",
+     "latest": 23.77,
+     "1m_ago": 22.91,
+     "3m_ago": 17.71,
+     "12m_ago": 16.48,
+     "median_12m": 17.48,
+     "did": "D14"
+    },
+    {
+     "what": "US 10-year Treasury yield (%)",
+     "latest": 4.895,
+     "1m_ago": 5.12,
+     "3m_ago": 5.01,
+     "12m_ago": 4.15,
+     "median_12m": 4.51,
+     "did": "D16"
+    }
+   ]
+  }
+ ],
+ "view": {
+  "date": "2026-12-16",
+  "worldview": [
+   {
+    "type": "monetary",
+    "now": "The effective fed funds rate rose from 3.88 to 4.14 after the December FOMC meeting (N01, N18, D10). The 13-week bill yield climbed from 4.12 to 4.275 (D15), while the 10-year fell from 5.12 to 4.895 and the 30-year from 5.47 to 5.298 (D16, D17). Goolsbee calls inflation 'borderline disturbing' (N02). Commentators say the Fed 'crushed' stocks (N19) and the curve flattens (N57). The legal fight over Lisa Cook adds questions about Fed independence (N24).",
+    "priced": "Markets treat the hike as a policy mistake risk: the front end prices a higher-for-longer Fed, and the long end has already rallied on growth worries. Long Treasuries are up over three months (D07).",
+    "breaks_if": "Inflation data surprise upward and the Fed signals more hikes, pushing long yields back up. Or the deficit, up 28% with tariff receipts down (N06, N23), revives term-premium selling at the long end.",
+    "evidence": [
+     "N01",
+     "N18",
+     "N02",
+     "N19",
+     "N57",
+     "N24",
+     "D10",
+     "D15",
+     "D16",
+     "D17",
+     "D07",
+     "N06",
+     "N23"
+    ],
+    "title_en": "The Fed tightened into a slowdown and the curve is flattening",
+    "title_nl": "De Fed verkrapt terwijl de economie afkoelt, de rentecurve vlakt af"
+   },
+   {
+    "type": "economy",
+    "now": "Bond markets increasingly warn of a slowdown (N41), housing signals recession risk (N53), and recession scenarios for 2027 circulate (N37). The S&P 500 fell 3.0% in the week (D01), the VIX is at 23.77 against a 12-month median of 17.48 (D14), and breadth is 46.9% (D13). Treasuries rallied as shelter from the sell-off (N08). Bank stocks are plunging (N61), and bitcoin fell 32.2% in a month (D23).",
+    "priced": "Defensive sectors have already led: staples are up 12.1% and health care 11.4% over three months, and min vol 6.2%. Cyclicals and speculative assets have de-rated. Part of the defensive trade is in the price, but the hike has not yet worked through to earnings guidance.",
+    "breaks_if": "Strong payrolls or retail data reverse the slowdown narrative, the VIX drops back toward its median, and cyclicals and small caps snap back.",
+    "evidence": [
+     "N41",
+     "N53",
+     "N37",
+     "D01",
+     "D14",
+     "D13",
+     "N08",
+     "N61",
+     "D23"
+    ],
+    "title_en": "Growth is cooling and markets have turned risk-averse",
+    "title_nl": "De groei koelt af en beleggers worden voorzichtiger"
+   }
+  ],
+  "regime": {
+   "key": "growth_down_inflation_down",
+   "label_en": "US slowdown",
+   "label_nl": "Afkoeling in de VS",
+   "favoured": [
+    "ust_long",
+    "ust_mid",
+    "us_ig",
+    "healthcare",
+    "us_cons_staples",
+    "us_utilities",
+    "quality",
+    "min_vol"
+   ],
+   "inputs": {
+    "spy_trend": "up",
+    "breadth_pct": 46.9,
+    "us_cpi": null,
+    "us_cpi_3m_ago": null,
+    "inflation_known": false
+   }
+  },
+  "sources": {
+   "N01": {
+    "title": "Federal Reserve issues FOMC statement",
+    "summary": "",
+    "source": "Federal Reserve",
+    "date": "2026-12-09",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "feed": "Federal Reserve",
+    "nid": "N01"
+   },
+   "N02": {
+    "title": "Inflation is so persistent that it’s “borderline disturbing,” says Chicago Fed President Austan Goolsbee - Marketplace.org",
+    "summary": "",
+    "source": "Marketplace.org",
+    "date": "2026-12-11",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMEtOVEdyaEFzbmFrb0piek5iS09lRVBocG5VZy1WZ0hadEVnR2pqN0owQ19SZDNYZF9wU2lNYk1RZmJaMTdjUFFWZmVJWGc5UVQ1TjA5bENqT05wblAzUjNaVE9UTnY2UmIxaVcwVGtmaUZmeFpHd0o1dWhuMHlvVHF5TmNoempmZUh2YW1kWVlYVlRGZHdnOE11MV8xeVBSYWE4VFVhVDBjeEl2YUx5VDVR?oc=5",
+    "feed": "News - Fed and rates",
+    "nid": "N02"
+   },
+   "N06": {
+    "title": "US Budget Deficit Rises 28% to $587 Billion in First Two Months of FY27 After Government Spending Climbs and Tariff Revenue Falls - Kotak Neo",
+    "summary": "",
+    "source": "Kotak Neo",
+    "date": "2026-12-11",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZFdhREFYRDh4OG5hd2Z3UTlrVkg2SnRMVTNLT2YtbktMV3BFTExDT3RESmxIeUJWeHBXaGVMampxMV9BVEd0V21TN2FndXRfamEwVnBNWEZudVdWVnMtcXEtQXFkVk9QcC1WMDFBV19FWm5WMHQ0aUxvQXY0RlUxUGJ5dG9ydVRHVFNuVkVrVW9NMDlxMFNCRUUyd0pkRlVScVh1SnNaRE0zYVdWZXc3ZjV5LVhVc3MxTzZWOUZyRHd",
+    "feed": "News - fiscal and tariffs",
+    "nid": "N06"
+   },
+   "N08": {
+    "title": "Treasury yields slide as investors seek shelter from stock sell-off - CNBC",
+    "summary": "",
+    "source": "CNBC",
+    "date": "2026-12-11",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KSzZhZElzZkxrMW00UXNRN2hneko2eU1HeXNRR1JsR1F4OThnYjFrUzdsQlFwOGtqZjBibl9yS3ljQjVDZWROWHV2VWtIeWFGcUZGbXFGeUxLZk1oRUdadEFhTWE1em9hN1VBLWdvWdIBdEFVX3lxTFBNMGZubG1rWFNNMS04T0xHVWdMcG1MVExHSVNubVBoNDFXS253MlhPR3JrZU9HOVJoSkxuYVBzd19lN01aeF9ZbXRZV21TQnh",
+    "feed": "News - Treasury yields and credit",
+    "nid": "N08"
+   },
+   "N18": {
+    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "summary": "",
+    "source": "Federal Reserve",
+    "date": "2026-12-09",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "feed": "Federal Reserve",
+    "nid": "N18"
+   },
+   "N19": {
+    "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 - Yahoo Finance",
+    "summary": "",
+    "source": "Yahoo Finance",
+    "date": "2026-12-11",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbm9Fbmw3aWZ3SUNnMjM3TmJJazdPMlk0ZzUta0IxZnJZSDZvNjIwZnZXNkd5SG5ONnE3RGFwSVhiVVpaRzZ5S2hBa2RvYktlSUdKZ0dCS2dCUnVFMlJENDhiX2RzNDZoLXY1LWRSZlFQXzItYk5ReEFzeFVVQmVNcmF4RHFSZ1EwY21xMlV1T2FWUm0yeDVOeW4wQXZtRUU?oc=5",
+    "feed": "News - Fed and rates",
+    "nid": "N19"
+   },
+   "N23": {
+    "title": "US deficit reaches $586.6bn in two months as tariff receipts fall 37% - CEO Magazyn",
+    "summary": "",
+    "source": "CEO Magazyn",
+    "date": "2026-12-10",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xZ3Rac2QtcUlQSzRENFk3SC16b0sxcFQzVU83VVdVOWh5SWVJWGNpSXVabVdyRGNXVnhJN045MDlzMmJoUVVISTZaSG5aTms0YWQwU00xbXNOTW9hRk5meUVtZjI?oc=5",
+    "feed": "News - fiscal and tariffs",
+    "nid": "N23"
+   },
+   "N24": {
+    "title": "Trump’s Case Against Lisa Cook Moves From the Courts to the White House - WSJ",
+    "summary": "",
+    "source": "WSJ",
+    "date": "2026-12-14",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSU9PUFpIYlFmamV6V21sdWtzOThndFF2RG4zSjZwTVhJcE5uQmdRY1dFdFF1bmZsMjB2c3FPVno2NXV6akN2RW5PcnhraFh0bFlLT2dxc1ZTLWtXalk4NWc5QVplTXFtSHVQTnpLaXdIZ1hfX01uS2FjcUtET3JJZ01fSll4QTlGc29LVw?oc=5",
+    "feed": "News - US politics",
+    "nid": "N24"
+   },
+   "N37": {
+    "title": "Recession in 2027: An alternative Christmas story - https://bondvigilantes.com/",
+    "summary": "Recession in 2027: An alternative Christmas story    https://bondvigilantes.com/",
+    "source": "https://bondvigilantes.com/",
+    "date": "2026-12-16",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXVad015SnhUOXhsQWtZN29KeHZDYlFVNl8zZkhzWVFHLXpYMk1zT3R2MjZZRWx1bTYxMGhBd0plekxWejdTRm9XMFRmOXJUeVc3WTFKUS1zdkFhYmNwNG5EUVBaWkRHamsyUjFEUC1ONXR3UzdMNUFPcjRoZTcxN1FhVFcxT0Y0Y2NJaDR2aEtNVDA?oc=5",
+    "feed": "News - consumer and housing",
+    "nid": "N37"
+   },
+   "N41": {
+    "title": "Bond-market warnings about an economic slowdown are growing louder by the day - MarketWatch",
+    "summary": "",
+    "source": "MarketWatch",
+    "date": "2026-12-16",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd05EX1I2dnk0QjhJOGxsZENBUkZjNzU2Y3dUdTNUek9oSmNLbTVzQk92MGc2c3diV280YXVxcE4wV2t3blhIa3FSNlQ2ZUxxREhQX3JGeV9Hd19hWUJqakpLc0RGZkJIVFQ2SDFuRFgzOEVWTzV5ZG1rcmptRXFINlIzaWxPYlR3RHRKU1pFSmxjUFlfa0p3aWdUa2ZzTlV2eUpkYUdsRU5sc3hqYWZVaWNHME5vRFJMTkxQQw?oc=5",
+    "feed": "News - Treasury yields and credit",
+    "nid": "N41"
+   },
+   "N53": {
+    "title": "Does a housing recession mean a US recession is coming? Housing has warned before, but not always - Nacionale",
+    "summary": "",
+    "source": "Nacionale",
+    "date": "2026-12-15",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnBqbXpwaGw2OFNRTXVmamY0TFl5V08zWnlSbXE4VmNQVFJhTFRNWnpva19NQWctZFNiWWZGNW5nanF6VTdab2FweWpyM2NQemkyM2F1VGQtOEp0a3VZSlNjZGdOOFE4R0dKRFMwYjVzcUt0aXE2QVJoSzdoLWxFa3cxSUVwcTN3RE0xQ0NZbG1aNk50OW5WbEhzcEwyRjc5X3ZhdHZsWE5WNlpFdm5CV0M5a1ZVZw?oc=5",
+    "feed": "News - consumer and housing",
+    "nid": "N53"
+   },
+   "N57": {
+    "title": "Treasury curve flattens, but economic message remains unclear - Reuters",
+    "summary": "",
+    "source": "Reuters",
+    "date": "2026-12-16",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlV2MzF5eXdnV1ZsSkxWR0liN0loUEFGN1VsUUJBM01nWHZkRlFTcVJ6cXhRMUpRcUJXSHAzdzBuTWlqQ1VRUEdLSnUyakhwSGhKcU5ZZmRjbnB3QjJVNll0VXlYNlYyLTVKNnVQUDU0bmdZUURIRFU5VGRxTVZuMFNOcjVsVmdIajZuRHJMbFhJUUZPZm1KalV6QXFPaGpxamNv?oc=5",
+    "feed": "News - Treasury yields and credit",
+    "nid": "N57"
+   },
+   "N61": {
+    "title": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy - Bloomberg.com",
+    "summary": "",
+    "source": "Bloomberg.com",
+    "date": "2026-12-12",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmloZUx5QWJsbHN0LXBSOFpNRktDTVcwQ093UVVKSTB5WVRSaGtwaFJOR3QwbFl5bV9pMDhVSkJpdjVRZ0wtcnowdlFZWGJ0VEdqTnJFRFZjS1dVY0JOYm1LVWFleWo0OF9Pc215NkEwOHV4VWMya2g4UWtESmltSjRiOEhqSlhWcVV0SW5RMVowSzdMN1NwdkRMSWZYUGFLeGVXbkFCUWRTQldwbHJwS0hraE8xQQ?oc=5",
+    "feed": "News - banks",
+    "nid": "N61"
+   }
+  }
+ }
+}
