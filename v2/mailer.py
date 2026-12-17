@@ -52,11 +52,13 @@ def _send(msg: EmailMessage, to: list[str]) -> None:
             s.send_message(msg)
 
 
-def _body(c: dict, f: dict, lang: str) -> str:
+def _body(c: dict, f: dict, lang: str, warnings: list[str] | None = None) -> str:
     p = f["portfolio"]
     intro = {"en": "This week's review is attached as a PDF.", "nl": "De review van deze week zit als pdf in de bijlage."}[lang]
     parts = "".join(f"<p>{html.escape(c[k])}</p>" for k in ("what_happened", "why", "what_we_do") if c.get(k))
-    return (f"<html><body style=\"font-family:Arial,sans-serif;font-size:14px;color:#1d1d1b;max-width:620px\">"
+    warn = (f"<p style=\"background:#fff4e5;padding:8px;font-size:13px\"><b>{'Let op' if lang == 'nl' else 'Note'}:</b> "
+            f"{html.escape('; '.join(warnings))}. " + ("De cijfers zijn gecontroleerd; alleen de opmaak/lengte wijkt af." if lang == "nl" else "The figures are checked; only the layout/length deviates.") + "</p>") if warnings else ""
+    return (f"<html><body style=\"font-family:Arial,sans-serif;font-size:14px;color:#1d1d1b;max-width:620px\">{warn}"
             f"<h2 style=\"font-size:18px\">{html.escape(c['headline'])}</h2>{parts}<p style=\"color:#6b6a66\">{intro}</p>"
             f"<p style=\"color:#8a8882;font-size:12px\">{'Model portfolio · rules-based · not personal advice' if lang == 'en' else 'Modelportefeuille · regelgebaseerd · geen persoonlijk advies'}</p>"
             f"</body></html>")
@@ -66,16 +68,18 @@ def _attach(msg: EmailMessage, pdf: Path) -> None:
     msg.add_attachment(pdf.read_bytes(), maintype="application", subtype="pdf", filename=pdf.name)
 
 
-def deliver(facts: dict, commentary: dict, pdfs: dict[str, Path], dry_run: bool = False, label: str = "TRIAL") -> dict:
+def deliver(facts: dict, commentary: dict, pdfs: dict[str, Path], dry_run: bool = False, label: str = "TRIAL", warnings: list[str] | None = None) -> dict:
     m = mode()
     date_ = facts["report_date"]
     subj = {"en": f"Weekly ETF Review · US – {date_}", "nl": f"Wekelijkse ETF Review · VS – {date_}"}
     plan = []
+    if warnings:
+        label = f"{label}, LET OP: {warnings[0]}"
     if m == "trial":
         msg = EmailMessage()
         msg["Subject"] = f"[{label}] {subj['nl']} / {subj['en']}"
         msg.set_content("Trial run – HTML required.")
-        msg.add_alternative(_body(commentary["nl"], facts, "nl") + _body(commentary["en"], facts, "en"), subtype="html")
+        msg.add_alternative(_body(commentary["nl"], facts, "nl", warnings) + _body(commentary["en"], facts, "en", warnings), subtype="html")
         _attach(msg, pdfs["nl"])
         _attach(msg, pdfs["en"])
         plan.append(("trial", msg, owner()))
