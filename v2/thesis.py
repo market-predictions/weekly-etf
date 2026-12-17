@@ -294,6 +294,9 @@ def card_text(card: dict) -> str:
 def unknown_numbers(text: str, allowed: set[float]) -> list[str]:
     """Numbers in Claude's text that are not in its inputs; years 1900-2100 are allowed (precedents)."""
     from v2.narrate import unknown_numbers as un
+    # Not quantities: periods ("200-day average", "10-year yield", "3 months") and index names ("S&P 500", "Russell 2000").
+    text = re.sub(r"\b\d{1,3}(?:[- ]|-to-)(?:day|week|month|year|quarter)s?\b", " ", text, flags=re.I)
+    text = re.sub(r"\b(?:S&P|Nasdaq|Russell|STOXX|Stoxx|FTSE|DAX|Nikkei|MSCI World)\s?-?\d{2,4}\b", " ", text)
     return [x for x in un(text, "en", allowed) if not re.fullmatch(r"(19|20)\d\d", x.strip(".,"))]
 
 
@@ -306,7 +309,8 @@ def title_ok(s: str) -> bool:
 
 
 def _name_numbers(instruments: list[dict]) -> set[str]:
-    return {n for i in instruments for k in ("name", "index") for n in re.findall(r"\b\d{2,4}\b", str(i.get(k) or ""))}
+    known = {"500", "100", "2000", "50", "600", "225"}  # S&P 500, Nasdaq 100, Russell 2000, Euro Stoxx 50, Stoxx 600, Nikkei 225
+    return known | {n for i in instruments for k in ("name", "index") for n in re.findall(r"\b\d{2,4}\b", str(i.get(k) or ""))}
 
 
 def validate(card: dict, ids: set[str], inst: dict[str, dict], cfg: dict, allowed: set[float] | None = None) -> list[str]:
