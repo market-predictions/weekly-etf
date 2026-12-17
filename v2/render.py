@@ -520,11 +520,10 @@ def render_html(f: dict, c: dict, lang: str, ai: bool = False) -> str:
 
 
 def layout_problems(html_text: str, pdf_pages: int) -> list[str]:
+    """Hard problems only (they block delivery). Length is not one: see layout_warnings."""
     probs = []
     text = re.sub(r"<style>.*?</style>", "", html_text, flags=re.S)
     text = re.sub(r"<[^>]+>", " ", text)
-    if not 3 <= pdf_pages <= 5:
-        probs.append(f"page count {pdf_pages} outside 3–5")
     for bad in ("/tmp", "/home/", r"\bNone\b", r"\bnan\b", r"\bnull\b"):
         if re.search(bad, text):
             probs.append(f"forbidden text: {bad}")
@@ -532,6 +531,11 @@ def layout_problems(html_text: str, pdf_pages: int) -> list[str]:
     if ids:
         probs.append(f"internal identifiers in text: {sorted(set(ids))[:5]}")
     return probs
+
+
+def layout_warnings(pdf_pages: int) -> list[str]:
+    """Soft problems: the report is still correct, so it is sent, with a warning to the owner."""
+    return [f"page count {pdf_pages} outside 3–5"] if not 3 <= pdf_pages <= 5 else []
 
 
 def render(f: dict, c: dict, out_dir: Path) -> dict:
@@ -544,5 +548,5 @@ def render(f: dict, c: dict, out_dir: Path) -> dict:
         (out_dir / f"{stem}.html").write_text(h, encoding="utf-8")
         doc = HTML(string=h, base_url=str(ROOT)).render()
         doc.write_pdf(out_dir / f"{stem}.pdf")
-        result[lang] = {"pdf": str(out_dir / f"{stem}.pdf"), "pages": len(doc.pages), "problems": layout_problems(h, len(doc.pages))}
+        result[lang] = {"pdf": str(out_dir / f"{stem}.pdf"), "pages": len(doc.pages), "problems": layout_problems(h, len(doc.pages)), "warnings": layout_warnings(len(doc.pages))}
     return result
