@@ -11,6 +11,8 @@ import re
 from datetime import date
 from pathlib import Path
 
+from v2 import thesis as TH
+
 ROOT = Path(__file__).resolve().parent
 FONTS = ROOT / "assets" / "fonts"
 BLUE, ORANGE, AQUA = "#2a78d6", "#eb6834", "#1baf7a"  # categorical slots 1–3, validated adjacent (dataviz validator, light); aqua <3:1 → always labelled + legend
@@ -341,6 +343,7 @@ def page_scan(f, c, lang, method=""):
 <p>{e(c["markets"])}</p>
 <table><thead><tr><th>{t("asset", lang)}</th><th class="num">{t("w1", lang)}</th><th class="num">{t("m3", lang)}</th><th class="num">{t("m12", lang)}</th></tr></thead><tbody>{mk}</tbody></table>
 <table class="gap"><thead><tr><th>{t("indicator", lang)}</th><th class="num">{t("latest", lang)}</th><th class="num">{t("m1ago", lang)}</th><th class="num">{t("y1ago", lang)}</th><th class="num">{t("asof", lang)}</th></tr></thead><tbody>{"".join(mac)}</tbody></table>
+{TH.section_html(f.get("theses"), lang)}
 {method}'''
 
 
@@ -437,21 +440,8 @@ def radar_html(f: dict, lang: str) -> str:
     table = (f'<table class="scan"><thead><tr><th>{t("fund", lang)}</th><th>{rt("stage", lang)}</th><th class="num">{rt("rank_then", lang)}</th>'
              f'<th class="num">{rt("score_then", lang)}</th><th class="num">{t("m12", lang)}</th><th>{rt("missing", lang)}</th></tr></thead><tbody>{"".join(rows)}</tbody></table>'
              if rows else f'<p class="note">{rt("radar_none", lang)}</p>')
-    th_rows = []
-    for th in rd["themes"]:
-        flags = ("" if th["approved"] else f' <span class="pill">{rt("draft", lang)}</span>') + (f' <span class="pill">{rt("review", lang)}</span>' if th["review_due"] else "")
-        held = f' <span class="pill">{t("held", lang)}</span>' if th["held"] else ""
-        st = th["status"]
-        cls = {"confirmed": "buy", "partly": "planned", "not_confirmed": "sell", "no_data": "planned"}[st]
-        th_rows.append(f'<tr><td><b>{e(th["name_" + lang])}</b>{flags}<div class="sub">{e(th["thesis_" + lang])}</div></td>'
-                       f'<td class="nw"><b>{e(th["best"] or "–")}</b>{held}</td><td class="num">{th["rank"] or "–"}</td><td>{t(th["trend"], lang) if th["trend"] else "–"}</td>'
-                       f'<td class="num {tone(th["return_12m_pct"])}">{num(th["return_12m_pct"], lang, 1, True)}%</td><td><span class="tag {cls}">{rt(st, lang)}</span></td></tr>')
-    themes = ""
-    if th_rows:
-        themes = (f'<h3>{rt("themes", lang)}</h3><p class="note">{rt("themes_intro", lang, k=k, ref=ref)}</p>'
-                  f'<table class="scan"><thead><tr><th>{rt("theme", lang)}</th><th>{t("fund", lang)}</th><th class="num">{t("rank", lang)}</th><th>{t("trend", lang)}</th>'
-                  f'<th class="num">{t("m12", lang)}</th><th>{rt("status", lang)}</th></tr></thead><tbody>{"".join(th_rows)}</tbody></table>')
-    return f'<h3>{rt("radar", lang)}</h3><p class="note">{e(intro)}</p>{table}{themes}'
+    # The owner's themes (radar.yml) are no longer a table here: since 2026-12-17 they are input for the Kansenradar (v2/thesis.py), as in weekly-etf-eu.
+    return f'<h3>{rt("radar", lang)}</h3><p class="note">{e(intro)}</p>{table}'
 
 CSS = f"""
 @font-face {{ font-family: Inter; src: url('{(FONTS / "Inter-Regular.otf").as_uri()}'); font-weight: 400; }}
@@ -536,6 +526,12 @@ def layout_problems(html_text: str, pdf_pages: int) -> list[str]:
 def layout_warnings(pdf_pages: int) -> list[str]:
     """Soft problems: the report is still correct, so it is sent, with a warning to the owner."""
     return [f"page count {pdf_pages} outside 3–5"] if not 3 <= pdf_pages <= 5 else []
+
+
+def render_cards(f: dict, out_dir: Path) -> dict:
+    """The Kansenradar reasoning as a separate English PDF (attachment). {} when there is nothing to show."""
+    return TH.render_cards(f.get("theses"), CSS.replace("var(--footer)", '"Weekly ETF Review US · opportunity radar · information only"'), out_dir,
+                           f"kansenradar_en_{f['report_date'].replace('-', '')}", "Weekly ETF Review US")
 
 
 def render(f: dict, c: dict, out_dir: Path) -> dict:

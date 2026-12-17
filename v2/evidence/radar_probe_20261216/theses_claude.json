@@ -1,0 +1,315 @@
+{
+ "analyst": {
+  "worldview": [
+   {
+    "type": "monetary",
+    "title_en": "The Fed tightened into a slowdown and the curve is flattening",
+    "title_nl": "De Fed verkrapt terwijl de economie afkoelt, de rentecurve vlakt af",
+    "now": "The effective fed funds rate rose from 3.88 to 4.14 after the December FOMC meeting (N01, N18, D10). The 13-week bill yield climbed from 4.12 to 4.275 (D15), while the 10-year fell from 5.12 to 4.895 and the 30-year from 5.47 to 5.298 (D16, D17). Goolsbee calls inflation 'borderline disturbing' (N02). Commentators say the Fed 'crushed' stocks (N19) and the curve flattens (N57). The legal fight over Lisa Cook adds questions about Fed independence (N24).",
+    "priced": "Markets treat the hike as a policy mistake risk: the front end prices a higher-for-longer Fed, and the long end has already rallied on growth worries. Long Treasuries are up over three months (D07).",
+    "breaks_if": "Inflation data surprise upward and the Fed signals more hikes, pushing long yields back up. Or the deficit, up 28% with tariff receipts down (N06, N23), revives term-premium selling at the long end.",
+    "evidence": [
+     "N01",
+     "N18",
+     "N02",
+     "N19",
+     "N57",
+     "N24",
+     "D10",
+     "D15",
+     "D16",
+     "D17",
+     "D07",
+     "N06",
+     "N23"
+    ]
+   },
+   {
+    "type": "economy",
+    "title_en": "Growth is cooling and markets have turned risk-averse",
+    "title_nl": "De groei koelt af en beleggers worden voorzichtiger",
+    "now": "Bond markets increasingly warn of a slowdown (N41), housing signals recession risk (N53), and recession scenarios for 2027 circulate (N37). The S&P 500 fell 3.0% in the week (D01), the VIX is at 23.77 against a 12-month median of 17.48 (D14), and breadth is 46.9% (D13). Treasuries rallied as shelter from the sell-off (N08). Bank stocks are plunging (N61), and bitcoin fell 32.2% in a month (D23).",
+    "priced": "Defensive sectors have already led: staples are up 12.1% and health care 11.4% over three months, and min vol 6.2%. Cyclicals and speculative assets have de-rated. Part of the defensive trade is in the price, but the hike has not yet worked through to earnings guidance.",
+    "breaks_if": "Strong payrolls or retail data reverse the slowdown narrative, the VIX drops back toward its median, and cyclicals and small caps snap back.",
+    "evidence": [
+     "N41",
+     "N53",
+     "N37",
+     "D01",
+     "D14",
+     "D13",
+     "N08",
+     "N61",
+     "D23"
+    ]
+   },
+   {
+    "type": "commodities",
+    "title_en": "Easing Iran tensions push oil and metals lower",
+    "title_nl": "Minder spanning rond Iran drukt olie- en metaalprijzen",
+    "now": "Fitch sees easing US-Iran tensions (N17). The EIA says global oil output returns to pre-war levels (N43). WTI is at 78.34, down 8.6% in a month and 12.6% below its 200-day average (D19), after touching four-month lows (N59). Copper fell 12.9% in a month (D21) as weak demand caps upside (N60). Gold fell 5.6% (D22). Natural gas is the exception, up 24.8% (D20).",
+    "priced": "Oil is still well above its level of a year ago (D19), so the war premium has not fully gone. Energy equities have lagged less than crude.",
+    "breaks_if": "Attacks in the strait escalate again into real supply losses (N10, N50), or China stimulus revives metals demand.",
+    "evidence": [
+     "N17",
+     "N43",
+     "N59",
+     "D19",
+     "D21",
+     "N60",
+     "D22",
+     "D20",
+     "N10",
+     "N50"
+    ]
+   },
+   {
+    "type": "currency",
+    "title_en": "A strong dollar hurts non-US assets and gold",
+    "title_nl": "Een sterke dollar drukt buitenlandse aandelen en goud",
+    "now": "The dollar index rose 3.0% in a month and is 6.0% above its 200-day average (D18). EUR/USD fell from 1.1014 to 1.0704 (D12), driven by a Fed that hikes while the ECB holds at 2.5 (D09, D10). Developed ex-US equities fell 5.0% in the week, more than the S&P 500 (D04, D01).",
+    "priced": "Dollar strength is now well established. For a euro investor, US-listed funds gain in euro, but relative to SPY the currency effect cancels except through foreign holdings.",
+    "breaks_if": "The Fed turns quickly toward cuts or US data weaken sharply. The rate gap would then narrow and the dollar would reverse.",
+    "evidence": [
+     "D18",
+     "D12",
+     "D09",
+     "D10",
+     "D04",
+     "D01"
+    ]
+   },
+   {
+    "type": "technology",
+    "title_en": "The AI trade is being repriced despite strong chip guidance",
+    "title_nl": "De AI-handel wordt herbeoordeeld ondanks sterke vooruitzichten van chipmakers",
+    "now": "Broadcom beat expectations and raised its AI guidance (N22). Even so, semiconductors fell 17.8% over three months and sit 12.9% below their 200-day average (SMH). UBS is taking stock of the AI trade (N09). Japanese AI chip sentiment is near a multi-decade high (N42). Power bottlenecks remain a theme (N58), yet grid and uranium funds are falling.",
+    "priced": "Strong AI demand is broadly expected. The repricing comes from higher real rates and de-risking, not from weaker orders. Second-order plays such as grid, uranium and robotics have been sold harder than the leaders.",
+    "breaks_if": "The macro backdrop calms: if yields and the VIX fall, investors will look again at AI demand and semis could rebound quickly.",
+    "evidence": [
+     "N22",
+     "N09",
+     "N42",
+     "N58"
+    ]
+   }
+  ],
+  "scores": {
+   "QQQ": 0.48,
+   "IWM": 0.42,
+   "MTUM": 0.45,
+   "QUAL": 0.55,
+   "VLUE": 0.47,
+   "USMV": 0.6,
+   "XLK": 0.47,
+   "XLF": 0.45,
+   "XLE": 0.43,
+   "XLV": 0.54,
+   "XLI": 0.48,
+   "XLY": 0.45,
+   "XLP": 0.57,
+   "XLU": 0.56,
+   "XLB": 0.45,
+   "XLC": 0.5,
+   "XLRE": 0.53,
+   "SMH": 0.45,
+   "AIQ": 0.47,
+   "CIBR": 0.52,
+   "ITA": 0.5,
+   "BOTZ": 0.43,
+   "URNM": 0.4,
+   "ICLN": 0.42,
+   "GRID": 0.45,
+   "PAVE": 0.47,
+   "PHO": 0.53,
+   "XBI": 0.47,
+   "KRE": 0.41,
+   "REMX": 0.4,
+   "COPX": 0.4,
+   "GDX": 0.41,
+   "IEFA": 0.45,
+   "VGK": 0.46,
+   "EWJ": 0.46,
+   "EEM": 0.42,
+   "INDA": 0.52,
+   "MCHI": 0.43,
+   "EWZ": 0.4,
+   "TLT": 0.53,
+   "IEF": 0.57,
+   "TIP": 0.45,
+   "LQD": 0.48,
+   "HYG": 0.42,
+   "EMB": 0.42,
+   "GLD": 0.42,
+   "SLV": 0.38,
+   "GSG": 0.42,
+   "USO": 0.38
+  },
+  "theses": [
+   {
+    "title": "Intermediate Treasuries beat the aggregate bond index as the Fed squeezes growth",
+    "title_nl": "Middellange staatsobligaties doen het beter dan de brede obligatie-index nu de Fed de groei afremt",
+    "instrument": "IEF",
+    "direction": "up",
+    "horizon": "1m",
+    "probability": 0.57,
+    "driver_type": "monetary",
+    "trigger": "The Fed hiked into a slowdown: the effective fed funds rate rose from 3.88 to 4.14 (D10, N01). Bond markets now warn of a slowdown (N41), and Treasuries act as shelter in the stock sell-off (N08).",
+    "evidence": [
+     "D10",
+     "N01",
+     "N41",
+     "N08",
+     "N57",
+     "D16",
+     "D06",
+     "N61",
+     "D14"
+    ],
+    "chain": [
+     {
+      "step": "A hike into weak growth raises recession odds",
+      "mechanism": "Tighter policy with already slowing housing and credit lowers expected growth and future policy rates beyond the front end.",
+      "precedent": "Late-cycle tightening has often preceded a rally in intermediate Treasuries."
+     },
+     {
+      "step": "The belly of the curve rallies",
+      "mechanism": "Yields in the seven- to ten-year segment price future cuts. The 10-year has already fallen from 5.12 to 4.895 (D16).",
+      "precedent": "The 2019 shift from hikes to cuts led to strong returns in intermediate Treasuries."
+     },
+     {
+      "step": "Pure Treasuries beat the aggregate index",
+      "mechanism": "AGG contains corporate bonds and mortgages, whose spreads widen in risk-off phases (plunging banks N61, VIX 23.77 D14). IEF has no credit risk and slightly more duration than the core of AGG.",
+      "precedent": "In risk-off episodes such as 2020 and 2022-2023 bank stress, Treasuries outperformed credit-heavy bond indices."
+     }
+    ],
+    "priced_in": "Part of the move has happened: IEF is up 7.3% over three months versus 7.0% for AGG (D06), so its lead is still small. Markets price a firm front end, not yet a full turn to cuts.",
+    "falsified_if": [
+     "The 10-year yield rises back above its level of a month ago",
+     "Credit spreads tighten and the VIX falls back toward its 12-month median",
+     "Inflation data surprise upward and the Fed signals more hikes"
+    ],
+    "counter": "Goolsbee's concern about persistent inflation (N02) and the widening deficit (N06) can push Treasury yields up again, while spread products carry more income."
+   },
+   {
+    "title": "Minimum volatility stocks keep beating the S&P 500 as volatility rises",
+    "title_nl": "Aandelen met lage beweeglijkheid blijven de S&P 500 verslaan nu de onrust toeneemt",
+    "instrument": "USMV",
+    "direction": "up",
+    "horizon": "1m",
+    "probability": 0.6,
+    "driver_type": "style",
+    "trigger": "The Fed hike (N01, D10) hit equities: the S&P 500 fell 3.0% in a week (D01), the VIX rose to 23.77 against a median of 17.48 (D14), and breadth is only 46.9% (D13).",
+    "evidence": [
+     "N01",
+     "D10",
+     "D01",
+     "D14",
+     "D13",
+     "N19",
+     "N41",
+     "D23",
+     "N15"
+    ],
+    "chain": [
+     {
+      "step": "Tighter policy and slowing growth raise equity volatility",
+      "mechanism": "Higher funding costs plus recession worries compress multiples of high-beta and long-duration growth stocks.",
+      "precedent": "Similar phases include 2022 and late 2018."
+     },
+     {
+      "step": "Investors rotate to stable earnings",
+      "mechanism": "Hedge funds are already moving into reliable dividend stocks (N15). Min vol is overweight staples, utilities and health care, the regime's favoured sectors.",
+      "precedent": "Min vol outperformed broad indices in the 2018 and 2022 drawdowns."
+     },
+     {
+      "step": "USMV beats SPY",
+      "mechanism": "Its lower beta limits losses while speculative appetite unwinds (bitcoin down 32.2% in a month, D23).",
+      "precedent": "Low-volatility factors tend to lead when the VIX stays above its median."
+     }
+    ],
+    "priced_in": "USMV is already up 6.2% over three months and 6.6% above its 200-day average, so part of the rotation is priced. The tech-heavy S&P 500 still carries high-beta weight.",
+    "falsified_if": [
+     "The VIX falls back below its 12-month median within the month",
+     "Semiconductors and the Nasdaq 100 rebound sharply on AI news",
+     "The Fed signals a quick reversal and a broad risk-on rally starts"
+    ],
+    "counter": "After a sharp sell-off a relief rally led by oversold tech (Broadcom's raised guidance, N22) could leave min vol behind. The UCITS version is a world min vol proxy, not a US twin."
+   },
+   {
+    "title": "Utilities gain from falling long rates and steady power demand",
+    "title_nl": "Nutsbedrijven profiteren van dalende lange rente en stabiele stroomvraag",
+    "instrument": "XLU",
+    "direction": "up",
+    "horizon": "1m",
+    "probability": 0.56,
+    "driver_type": "monetary",
+    "trigger": "Long yields fell: the 30-year dropped from 5.47 to 5.298 (D17) and the 10-year from 5.12 to 4.895 (D16), while slowdown warnings grow (N41) and AI data centres face power bottlenecks (N58).",
+    "evidence": [
+     "D17",
+     "D16",
+     "N41",
+     "N58",
+     "D14",
+     "N15"
+    ],
+    "chain": [
+     {
+      "step": "Lower long yields lift bond proxies",
+      "mechanism": "Utilities are valued on discounted stable cash flows, so falling long rates raise their value relative to the market.",
+      "precedent": "Utilities led in the 2019 and early 2020 rate declines."
+     },
+     {
+      "step": "Defensive demand in a slowdown",
+      "mechanism": "Regulated earnings do not depend on the cycle, which attracts flows when the VIX is high (D14, N15).",
+      "precedent": "Utilities typically outperform in growth scares."
+     },
+     {
+      "step": "AI power demand supports growth",
+      "mechanism": "Data-centre power needs (N58) give utilities a growth angle that pure bond proxies lack.",
+      "precedent": "Utilities re-rated on data-centre demand during the AI build-out."
+     }
+    ],
+    "priced_in": "XLU is up 7.3% over three months but only 1.1% above its 200-day average, less stretched than staples or health care. The fall in long rates is only one month old.",
+    "falsified_if": [
+     "The 30-year yield rises back above its level of a month ago",
+     "Natural gas keeps surging and squeezes utility margins",
+     "The AI trade sells off further and drags power-linked utilities down"
+    ],
+    "counter": "Natural gas is up 24.8% in a month (D20), raising fuel costs. Power-linked utilities also trade partly as AI plays and can fall with semis."
+   }
+  ]
+ },
+ "reviews": {
+  "new:IEF": {
+   "key": "new:IEF",
+   "verdict": "keep",
+   "probability": 0.51,
+   "counter": "The edge over AGG is thin and partly used up. Over three months IEF returned 7.3% against 7.0% for AGG (D06), and the 10-year yield has already dropped from 5.12 to 4.895 (D16). Treasuries are already the shelter trade (N08), so the next month needs a further rally, not just the same story. The Fed is still hiking: effective fed funds rose from 3.88 to 4.14 (D10). The 13-week bill is at 4.275 against a 12-month median of 3.66 (D15). The thesis assumes markets will soon price cuts, but the Fed path in the data points to a firm or rising front end, and the curve is flattening (N57). That flattening hurts the seven- to ten-year segment less than the long end, but it weakens the cut narrative. Goolsbee calls inflation 'borderline disturbing' (N02), and the deficit is up 28% to $587 billion as tariff revenue falls (N06, N23). Both can push term premia and intermediate yields back up. Fitch sees easing US-Iran tensions supporting credit in 2027 (N17), so spreads could tighten rather than widen, and AGG's corporate and mortgage carry would then beat pure Treasuries. Over one month the duration gap between IEF and AGG is small, so the result is close to a coin flip driven by noise. In euro the dollar move hits both funds equally. The Deka UCITS twin tracks the same 7-10 year segment, so tracking is not a concern, but its costs and spreads eat part of a slim edge. Points in favour: VIX at 23.77 is well above its median of 17.48 (D14), bank stocks are plunging (N61), and bond markets warn of a slowdown (N41). These keep a slight edge for Treasuries over credit.",
+   "evidence": [
+    "D06",
+    "D16",
+    "D10",
+    "D15",
+    "N08",
+    "N57",
+    "N02",
+    "N06",
+    "N23",
+    "N17",
+    "D14",
+    "N61",
+    "N41"
+   ],
+   "title_en": "Intermediate Treasuries beat the broad US bond index as growth slows.",
+   "title_nl": "Middellange Amerikaanse staatsobligaties verslaan de brede obligatie-index bij afkoelende groei."
+  }
+ },
+ "rejected": [
+  "world view 'Easing Iran tensions push oil and metals': numbers not in the inputs",
+  "world view 'A strong dollar hurts non-US assets and ': numbers not in the inputs",
+  "world view 'The AI trade is being repriced despite s': numbers not in the inputs",
+  "USMV: numbers not in the inputs: 200; title missing, too long or with digits",
+  "XLU: numbers not in the inputs: 200"
+ ]
+}

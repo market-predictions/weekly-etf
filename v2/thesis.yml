@@ -1,0 +1,121 @@
+# Kansenradar for Weekly ETF Review · US (information only). Code: v2/thesis.py (the same file as in weekly-index and
+# weekly-fx). Nothing here ever changes a decision of the rules in policy.yml.
+#
+# Pre-registered on 2026-12-17, before any live result. Owner 2026-12-17: "Bouw hem alvast. Ik wil hem eigenlijk in alle 4
+# zien ... gedifferentieerde kansenradars". Design in 10 iterations per report: project file
+# kansenradar-uitrol/ontwerp-kansenradar-per-rapport.md. Lessons from the ETF EU pilot and its review (2026-12-14):
+# no anchors in the prompts, the red team is not told the analyst's probability, no fallback model, a probability for
+# every instrument each week (the cross-section) so the value can be measured much sooner, judged against momentum.
+# A change to a number below after the start is a new pilot: log it with date and reason in OUTCOME.md.
+
+narrative:
+  report: Weekly ETF Review US
+  role: >-
+    The portfolio holds US-listed ETFs (S&P 500 and US aggregate bonds as its core, satellites across US sectors, factors,
+    themes, regions, bond segments and commodities), valued in euro, with a European UCITS mirror a Dutch investor can buy.
+  story: >-
+    Where are we in the US cycle, and which part of the market is about to lead or lag? The drivers: the Federal Reserve's
+    path against what is priced, inflation and the labour market, fiscal policy and tariffs, the AI investment wave and its
+    knock-on demand (chips, power, grid, industrials), the earnings season and guidance, credit conditions, energy and
+    metals, and US politics. Sector and factor rotation follows these: banks with the yield curve, energy with oil,
+    utilities and real estate with long rates, quality and minimum volatility when growth slows, small caps with funding costs.
+  hunt: >-
+    Rotation that has not been priced yet: a sector, factor, theme or asset class whose drivers are turning, measured
+    against its natural alternative. Second- and third-order effects (AI to chips to power to grid) are often slower to
+    be priced than the first. Bond segments compete with bonds, not with stocks.
+  event: >-
+    the instrument's return in euro beats its yardstick over the period: SPY (S&P 500) for equity and commodity funds,
+    AGG (US aggregate bonds) for bond funds (field "ref" per instrument).
+  extra_rules: >-
+    4. Valuations, earnings estimates and futures are not in the inputs: reason about them only in words, without numbers.
+    5. Instruments with a "ucits" note "none" cannot be bought by a European private investor; use them only when the
+       thesis is clearly strongest there.
+    6. The owner's themes ("owner_themes") are starting points to test, not conclusions.
+  redteam_focus: >-
+    Test whether the rotation is already priced (the fund's recent run against its yardstick), whether the Fed path in the
+    thesis differs from what markets price, and whether the UCITS version a Dutch investor would buy tracks the same thing.
+
+parameters:
+  model: opus                # Claude via the owner's subscription (CLAUDE_CODE_OAUTH_TOKEN); no API key, no fallback model
+  directions: [up]           # long only: a thesis says a fund will beat its yardstick
+  exclude_held: true         # new theses only on funds the portfolio does not hold
+  min_probability: 0.52      # final = mean(analyst, red team) must reach this, and the red team itself >= 0.5
+  max_open: 4                # open theses (idea + active); also the rows in the report
+  max_new_per_week: 2
+  horizons_weeks: {1m: 4, 3m: 13, 6m: 26}
+  score_horizon_weeks: 4     # the cross-section: every satellite fund, every week, over 4 weeks
+  confirm_within_pct: 2.0    # "active" = trend up, or at most 2% below the 200-day average
+  max_news_items: 72
+  max_news_per_feed: 4
+  max_news_age_days: 10
+  primary_ref: SPY           # shadow baskets use equity and commodity funds (yardstick SPY)
+  top_n: 5                   # Claude's top 5 and momentum's top 5 as equal-weight shadow baskets
+  show_top: 3
+
+evaluation:
+  start: 2026-12-23
+  process_check_after_weeks: 26
+  verdict_after_weeks: 52
+  primary: >-
+    Cross-section: each week the rank correlation (IC) of Claude's chances with each fund's 4-week return minus its
+    yardstick (SPY or AGG), next to the IC of 12-month momentum, and the Claude coefficient in a regression on both
+    (Newey-West t, lag 3).
+  success_if: >-
+    At the verdict: Claude coefficient > 0 with t >= 2 (Claude adds information beyond momentum), AND the theses' Brier
+    score below that of the trend alone (55% if the trend agrees, else 45%).
+  also_measured: "Claude top 5 vs momentum top 5 vs the 70/30 benchmark (shadow baskets); hits and Brier of rejected theses; per driver type"
+  then: "owner decides whether the radar may influence the satellites; otherwise it stays information only"
+
+# Regime map (deterministic starting point, not the verdict): the US cycle.
+# growth up = SPY above its 200-day average and at least half of the funds in an uptrend;
+# inflation up = US CPI (y/y) now above its level 3 months earlier.
+regimes:
+  growth_up_inflation_up:
+    label_en: US reflation
+    label_nl: Reflatie in de VS
+    favoured: [us_energy, us_financials, us_industrials, us_materials, copper, critical_minerals, value, tips, broad_commodities, us_small]
+  growth_up_inflation_down:
+    label_en: US goldilocks
+    label_nl: Groei zonder inflatiedruk in de VS
+    favoured: [us_tech, semiconductors, ai_software, us_growth, momentum, us_cons_disc, cybersecurity, robotics, us_hy]
+  growth_down_inflation_up:
+    label_en: US stagflation
+    label_nl: Stagflatie in de VS
+    favoured: [gold, gold_miners, tips, us_energy, us_cons_staples, us_utilities, min_vol]
+  growth_down_inflation_down:
+    label_en: US slowdown
+    label_nl: Afkoeling in de VS
+    favoured: [ust_long, ust_mid, us_ig, healthcare, us_cons_staples, us_utilities, quality, min_vol]
+
+market_data:
+  yahoo:
+    - {id: VIX, symbol: "^VIX", label: "VIX (expected US equity volatility)", kind: level}
+    - {id: US3M, symbol: "^IRX", label: "US 13-week Treasury bill yield (%)", kind: level}
+    - {id: US10Y, symbol: "^TNX", label: "US 10-year Treasury yield (%)", kind: level}
+    - {id: US30Y, symbol: "^TYX", label: "US 30-year Treasury yield (%)", kind: level}
+    - {id: DXY, symbol: "DX-Y.NYB", label: "US dollar index (DXY)", kind: price}
+    - {id: WTI, symbol: "CL=F", label: "WTI crude oil (USD)", kind: price}
+    - {id: NATGAS, symbol: "NG=F", label: "US natural gas (USD)", kind: price}
+    - {id: COPPER, symbol: "HG=F", label: "Copper (USD)", kind: price}
+    - {id: GOLD, symbol: "GC=F", label: "Gold (USD)", kind: price}
+    - {id: BTC, symbol: "BTC-USD", label: "Bitcoin (USD), a gauge of speculative appetite", kind: price}
+
+# Public news, numbered N01.. by code; a thesis must cite them. Broad and neutral (not steered by own themes).
+feeds:
+  - {name: Federal Reserve, url: "https://www.federalreserve.gov/feeds/press_monetary.xml"}
+  - {name: News - Fed and rates, query: "Federal Reserve rate outlook Powell"}
+  - {name: News - jobs and inflation, query: "US jobs report inflation CPI"}
+  - {name: News - consumer and housing, query: "US consumer spending housing market"}
+  - {name: News - earnings, query: "earnings results guidance S&P 500"}
+  - {name: News - fiscal and tariffs, query: "US tariffs budget Congress Treasury"}
+  - {name: News - US politics, query: "White House policy markets"}
+  - {name: News - Treasury yields and credit, query: "Treasury yields credit spreads bonds"}
+  - {name: News - AI investment and power, query: "AI capex data centers power demand chips"}
+  - {name: News - energy, query: "oil gas prices OPEC US production"}
+  - {name: News - metals and mining, query: "copper gold uranium mining prices"}
+  - {name: News - banks, query: "US banks lending regional banks"}
+  - {name: News - healthcare and biotech, query: "healthcare biotech drug pricing FDA"}
+  - {name: News - defence and industry, query: "defense spending aerospace industrial orders"}
+  - {name: News - sector rotation, query: "stock market sector rotation small caps"}
+  - {name: News - global spillovers, query: "global economy China Europe emerging markets"}
+  - {name: News - geopolitics, query: "geopolitics sanctions conflict markets"}
