@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-09",
- "cash_eur": 3287.14,
- "nav_eur": 107922.97,
+ "as_of": "2026-12-16",
+ "cash_eur": 3208.98,
+ "nav_eur": 105908.42,
  "track_record_start": "2026-08-07",
  "positions": [
   {
@@ -26,13 +26,19 @@
    "id": "SPY",
    "isin": null,
    "exchange": "US",
-   "shares": 77
+   "shares": 65
   },
   {
    "id": "XBI",
    "isin": null,
    "exchange": "US",
    "shares": 58
+  },
+  {
+   "id": "XLP",
+   "isin": null,
+   "exchange": "US",
+   "shares": 96
   },
   {
    "id": "XLV",

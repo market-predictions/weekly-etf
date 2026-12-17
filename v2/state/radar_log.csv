@@ -1,1 +1,21 @@
 date,kind,id,theme,rank,score,status
+2026-12-16,candidate,XLRE,,6,81,
+2026-12-16,candidate,USMV,,8,77,
+2026-12-16,watch,INDA,,7,80,
+2026-12-16,watch,USO,,9,75,
+2026-12-16,watch,XLE,,10,72,
+2026-12-16,watch,GSG,,11,72,
+2026-12-16,watch,IEF,,12,64,
+2026-12-16,watch,VLUE,,13,62,
+2026-12-16,watch,XLU,,14,62,
+2026-12-16,watch,QUAL,,15,61,
+2026-12-16,watch,XLY,,16,61,
+2026-12-16,watch,TIP,,18,60,
+2026-12-16,watch,XLF,,19,58,
+2026-12-16,watch,XLC,,20,58,
+2026-12-16,theme,CIBR,Cybersecurity,1,97.92,confirmed
+2026-12-16,theme,ITA,Defence,27,51.39,not_confirmed
+2026-12-16,theme,PAVE,Power grid and electrification,24,52.78,partly
+2026-12-16,theme,XLV,Healthcare,2,91.67,confirmed
+2026-12-16,theme,PHO,Water,5,86.11,confirmed
+2026-12-16,theme,VGK,Developed markets outside the US,29,50.69,not_confirmed

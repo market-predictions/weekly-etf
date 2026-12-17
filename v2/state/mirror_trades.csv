@@ -20,3 +20,5 @@ date,type,line,shares,price_eur,amount_eur,reason
 2026-12-03,sell,2B7A.DE,57,10.286,586.3,follows US decision of 2026-12-02
 2026-12-03,sell,SXR8.DE,23,739.66,17012.18,follows US decision of 2026-12-02
 2026-12-03,buy,EUNA.DE,3772,4.8762,18393.03,follows US decision of 2026-12-02
+2026-12-10,sell,SXRS.DE,1168,8.879,10370.67,follows US decision of 2026-12-09
+2026-12-10,buy,IQQQ.DE,120,69.91,8389.2,follows US decision of 2026-12-09
