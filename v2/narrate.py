@@ -176,7 +176,7 @@ def _call_claude(facts: dict, lang: str, feedback: str | None) -> dict:
 
 
 def _facts_for_model(facts: dict) -> dict:
-    slim = {k: v for k, v in facts.items() if k not in ("chart",)}
+    slim = {k: v for k, v in facts.items() if k not in ("chart", "theses")}  # the radar has its own section and its own Claude step
     if "radar" in slim:
         slim["radar"] = {k: v for k, v in slim["radar"].items() if k != "log"}
     return slim
