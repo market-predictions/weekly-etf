@@ -1,0 +1,323 @@
+{
+ "analyst": {
+  "worldview": [
+   {
+    "type": "monetary",
+    "title_en": "The Fed is hiking again and long yields stay high",
+    "title_nl": "De Fed verhoogt weer en de lange rente blijft hoog",
+    "now": "The effective fed funds rate rose to 4.14 from 3.88 a month ago (D10) after a meeting described as hawkish (N17). The US 10-year yield is 5.03 against 4.92 a month ago (D11) and the 30-year is 5.426 (D17). The CBO expects a further rise to 4.5% (N53), while core price pressure remains elevated even as headline PCE inflation slows (N03).",
+    "priced": "The 13-week bill yields 4.335 (D15), slightly above the effective policy rate, so some further tightening appears expected. The range of outcomes is wide: one outlook runs from no change to 75 bps of hikes in the first half of 2027 (N49).",
+    "breaks_if": "Core inflation or payrolls weaken clearly and the 10-year yield falls back below its 12-month median of 4.54 (D16).",
+    "evidence": [
+     "N03",
+     "N17",
+     "N49",
+     "N53",
+     "D10",
+     "D11",
+     "D15",
+     "D16",
+     "D17"
+    ]
+   },
+   {
+    "type": "risk_sentiment",
+    "title_en": "A sharp relief rally has removed much of the fear",
+    "title_nl": "Een felle opluchtingsrally heeft veel angst weggenomen",
+    "now": "The S&P 500 fund gained 6.06% in a week and the Nasdaq 100 fund 6.56% (D01, D02). The VIX fell to 15.68 from 26.62 a month ago (D14). Bitcoin is still down 21.6% over a month (D23), so speculative appetite has not recovered everywhere.",
+    "priced": "With the VIX below its 12-month median of 17.48 (D14), calm is largely priced again. Tech sentiment was reported at its lowest since the dot-com crash only days ago (N46), which leaves room for further covering but also shows how fragile confidence is.",
+    "breaks_if": "The VIX returns to its level of a month ago, or satellite breadth drops well below 69.4 (D13).",
+    "evidence": [
+     "N46",
+     "N55",
+     "D01",
+     "D02",
+     "D13",
+     "D14",
+     "D23"
+    ]
+   },
+   {
+    "type": "technology",
+    "title_en": "AI demand continues, but its financing is being questioned",
+    "title_nl": "De vraag naar AI houdt aan, maar de financiering wekt twijfel",
+    "now": "Broadcom rallied 20% after its earnings report (N04), while Wall Street is growing wary of AI debt (N08). Semiconductors are down 20.1% over three months in euro and the smart grid fund is down 4.3%.",
+    "priced": "Part of the disappointment is already in chip prices, with the semiconductor fund 9.0% below its 200-day average. Over 12 months it is still up 37.4%, so the long-term AI story is not cheaply priced on momentum alone.",
+    "breaks_if": "Lenders reopen freely to data centre projects and large cloud companies raise their investment guidance in the coming earnings season.",
+    "evidence": [
+     "N04",
+     "N08",
+     "N24",
+     "N46",
+     "D02"
+    ]
+   },
+   {
+    "type": "economy",
+    "title_en": "Growth holds up, but banks and housing show strain",
+    "title_nl": "De groei houdt stand, maar banken en huizenmarkt kraken",
+    "now": "Deloitte sees a brighter growth outlook with mounting risks (N02). At the same time US bank stocks had their worst rout in decades (N43), seven regional banks failed this year (N59), and housing is described as weaker than it looks (N51). Spending leans on the top 10% of households (N35).",
+    "priced": "Regional banks are down 8.6% over three months and trade 8.0% below their 200-day average. The broad financial fund is up 8.2%, so markets treat the stress as contained in smaller lenders.",
+    "breaks_if": "Bank failures stop and credit conditions ease, or stress spreads to large banks and high-yield spreads.",
+    "evidence": [
+     "N02",
+     "N35",
+     "N43",
+     "N51",
+     "N59"
+    ]
+   },
+   {
+    "type": "geopolitics",
+    "title_en": "The Iran conflict supports oil while a strong dollar hurts metals",
+    "title_nl": "Het Iran-conflict steunt olie, de sterke dollar drukt metalen",
+    "now": "New US-Iran fighting lifted oil prices (N25). WTI is at 81.19, up 1.3% over a month but down 14.2% over three months (D19). The dollar index is up 4.9% over three months (D18), copper is down 18.2% (D21) and gold is down 15.3% (D22).",
+    "priced": "Oil is up 39.1% over 12 months (D19) but sits 9.4% below its 200-day average, so part of the war premium has gone. Optimism on gold, copper and uranium for 2027 (N10, N26) is not confirmed by prices.",
+    "breaks_if": "A durable ceasefire takes the risk premium out of oil, or the dollar reverses and metals recover.",
+    "evidence": [
+     "N09",
+     "N10",
+     "N25",
+     "N26",
+     "D18",
+     "D19",
+     "D21",
+     "D22"
+    ]
+   }
+  ],
+  "scores": {
+   "QQQ": 0.51,
+   "IWM": 0.44,
+   "MTUM": 0.46,
+   "QUAL": 0.55,
+   "VLUE": 0.49,
+   "USMV": 0.47,
+   "XLK": 0.5,
+   "XLF": 0.49,
+   "XLE": 0.53,
+   "XLV": 0.52,
+   "XLI": 0.5,
+   "XLY": 0.48,
+   "XLP": 0.46,
+   "XLU": 0.43,
+   "XLB": 0.45,
+   "XLC": 0.52,
+   "XLRE": 0.42,
+   "SMH": 0.49,
+   "AIQ": 0.5,
+   "CIBR": 0.54,
+   "ITA": 0.51,
+   "BOTZ": 0.44,
+   "URNM": 0.42,
+   "ICLN": 0.4,
+   "GRID": 0.47,
+   "PAVE": 0.49,
+   "PHO": 0.48,
+   "XBI": 0.49,
+   "KRE": 0.38,
+   "REMX": 0.39,
+   "COPX": 0.41,
+   "GDX": 0.43,
+   "IEFA": 0.46,
+   "VGK": 0.45,
+   "EWJ": 0.47,
+   "EEM": 0.43,
+   "INDA": 0.47,
+   "MCHI": 0.42,
+   "EWZ": 0.41,
+   "TLT": 0.42,
+   "IEF": 0.46,
+   "TIP": 0.51,
+   "LQD": 0.49,
+   "HYG": 0.6,
+   "EMB": 0.53,
+   "GLD": 0.41,
+   "SLV": 0.38,
+   "GSG": 0.47,
+   "USO": 0.48
+  },
+  "theses": [
+   {
+    "title": "High-yield bonds beat broad US bonds while the Fed keeps hiking",
+    "title_nl": "Amerikaanse high-yield obligaties verslaan de brede obligatiemarkt bij stijgende rente",
+    "instrument": "HYG",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.59,
+    "driver_type": "monetary",
+    "trigger": "The effective fed funds rate rose to 4.14 from 3.88 (D10) and the CBO expects a further rise to 4.5% (N53), while the VIX dropped to 15.68 (D14).",
+    "evidence": [
+     "N39",
+     "N49",
+     "N53",
+     "D06",
+     "D10",
+     "D11",
+     "D14"
+    ],
+    "chain": [
+     {
+      "step": "A hawkish Fed and sticky core inflation keep upward pressure on yields.",
+      "mechanism": "Expected policy rates feed into Treasury yields, and rising yields lower the price of bonds with a long duration.",
+      "precedent": "In 2022 rising policy rates hurt broad investment-grade bond funds badly."
+     },
+     {
+      "step": "The broad bond fund is more sensitive to yields than high yield.",
+      "mechanism": "High-yield bonds have shorter maturities and higher coupons, so a given rise in yields costs less and income offsets more of it.",
+      "precedent": "In 2022 high yield also lost value, but held up somewhat better than long-duration bonds."
+     },
+     {
+      "step": "Calmer markets let the extra coupon income count.",
+      "mechanism": "Lower equity volatility usually goes with stable or tighter credit spreads, so the income advantage is not lost to price declines.",
+      "precedent": "After earlier volatility spikes faded, high yield typically recovered relative to government bonds."
+     }
+    ],
+    "priced_in": "Only partly. The fund returned 4.0% over three months against 6.3% for broad US bonds (D06), so it has lagged. The fall in the VIX has already helped, and rising yields with wider spreads are a known concern for 2027 (N39).",
+    "falsified_if": [
+     "The US 10-year yield falls below its 12-month median of 4.54 while credit spreads widen.",
+     "The VIX climbs back above 26.62 and stays there.",
+     "The fund keeps lagging AGG in euro after new Fed hikes."
+    ],
+    "counter": "Regional bank failures (N59) and wariness about AI debt (N08) could widen spreads. In a growth scare Treasuries would rally and high yield would lag."
+   },
+   {
+    "title": "Quality companies beat the S&P 500 as financing gets more expensive",
+    "title_nl": "Kwaliteitsbedrijven verslaan de S&P 500 nu financiering duurder wordt",
+    "instrument": "QUAL",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.55,
+    "driver_type": "style",
+    "trigger": "Lenders are growing wary of AI debt (N08) and regional banks are failing under bad loans (N59) while the Fed raises its policy rate (D10).",
+    "evidence": [
+     "N02",
+     "N08",
+     "N43",
+     "N59",
+     "D01",
+     "D10",
+     "D11"
+    ],
+    "chain": [
+     {
+      "step": "Credit becomes more expensive and more selective.",
+      "mechanism": "Higher policy rates and stressed regional lenders raise the cost of new debt, especially for weaker borrowers.",
+      "precedent": "After the regional bank failures of 2023, investors preferred companies with strong balance sheets."
+     },
+     {
+      "step": "Profitable companies with little debt are less exposed.",
+      "mechanism": "They fund investment from their own cash flow, so higher interest costs take less from their earnings.",
+      "precedent": "Quality stocks have often held up relatively well late in the cycle, when funding costs rise."
+     },
+     {
+      "step": "Guidance in the coming earnings season makes the difference visible.",
+      "mechanism": "Stable margins attract money from indebted and speculative companies, while the fund still takes part in a rising market.",
+      "precedent": "In periods of slowing but positive growth, investors have tended to pay more for earnings certainty."
+     }
+    ],
+    "priced_in": "Partly. The fund gained 3.4% over three months against 1.7% for the S&P 500 fund (D01) and is 7.2% above its 200-day average. The lead is modest compared with minimum volatility, which gained 10.7%.",
+    "falsified_if": [
+     "The fund falls behind SPY in euro over the next three months.",
+     "The Fed signals rate cuts and small caps start to lead clearly.",
+     "Lenders finance AI projects freely again and low-quality stocks lead the rally."
+    ],
+    "counter": "The fund resembles the index, so the possible lead is small. A continued relief rally would favour the most beaten-down, riskier stocks."
+   },
+   {
+    "title": "Energy stocks beat the S&P 500 if the Iran conflict drags on",
+    "title_nl": "Energieaandelen verslaan de S&P 500 als het Iran-conflict aanhoudt",
+    "instrument": "XLE",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.54,
+    "driver_type": "geopolitics",
+    "trigger": "New US-Iran fighting lifted oil prices again (N25), with WTI at 81.19 (D19).",
+    "evidence": [
+     "N09",
+     "N25",
+     "N45",
+     "D18",
+     "D19"
+    ],
+    "chain": [
+     {
+      "step": "Renewed fighting keeps a supply risk in the oil price.",
+      "mechanism": "Buyers pay for security of supply when production or shipping in the Gulf is threatened.",
+      "precedent": "In 2022 the war in Ukraine kept energy prices elevated for months."
+     },
+     {
+      "step": "US producers earn more without being in the conflict area.",
+      "mechanism": "Their costs are largely fixed in the short term, so a higher oil price flows mostly into cash flow.",
+      "precedent": "In 2022 US energy stocks clearly beat the broad market."
+     },
+     {
+      "step": "Strong cash flow supports dividends and buybacks.",
+      "mechanism": "With bond yields high, investors value cash paid out now more than distant growth.",
+      "precedent": "Energy also led in 2022 while higher rates hurt growth stocks."
+     }
+    ],
+    "priced_in": "A large part. The fund is up 52.3% over 12 months and 4.5% over three months, even though oil fell 14.2% over three months (D19). The stocks already look through some oil weakness, which limits the edge.",
+    "falsified_if": [
+     "A lasting ceasefire between the US and Iran is agreed.",
+     "WTI falls clearly below 81.19 and stays there while the dollar keeps rising.",
+     "The fund lags SPY in euro despite higher oil prices."
+    ],
+    "counter": "Oil trades 9.4% below its 200-day average (D19) and a strong dollar weighs on demand. More supply from OPEC+ or a peace deal could quickly remove the risk premium."
+   }
+  ]
+ },
+ "reviews": {
+  "new:HYG": {
+   "key": "new:HYG",
+   "verdict": "keep",
+   "probability": 0.55,
+   "counter": "The rate leg is weaker than it looks: the 10-year yield is 5.03, below 5.17 three months ago (D11), even though the funds rate rose to 4.14 (D10). More hikes can therefore flatten the curve instead of hurting AGG. HYG lagged AGG over three months (4.0% against 6.3%) and over 12 months (3.6% against 5.1%, D06), so the extra coupon has not paid off yet. The Fed path is not a clear edge either: hikes to 4.5% are already a public forecast (N53) and holding steady is an equally cited outcome (N49). Credit risk is building through wider spreads (N39), failed regional banks (N59) and wariness about AI debt (N08). With the VIX already down to 15.68 from 26.62 (D14), most of the relief in spreads is probably behind us. In favour of the thesis: the coupon advantage and lower rate sensitivity win if markets merely stay calm. The UCITS version is a close twin, so tracking is not the problem.",
+   "evidence": [
+    "N08",
+    "N39",
+    "N49",
+    "N53",
+    "N59",
+    "D06",
+    "D10",
+    "D11",
+    "D14"
+   ],
+   "title_en": "US high-yield bonds beat the broad bond market as rates rise",
+   "title_nl": "Amerikaanse high-yield obligaties verslaan de brede obligatiemarkt bij stijgende rente"
+  },
+  "new:QUAL": {
+   "key": "new:QUAL",
+   "verdict": "keep",
+   "probability": 0.52,
+   "counter": "QUAL holds large US companies much like the index, so the expected gap is small and close to a coin flip. The lead is recent and thin: 3.4% against 1.7% over three months, but 18.5% against 17.4% over 12 months (D01). The market has just moved to relief: SPY gained 6.06% in a week (D01), the VIX fell to 15.68 from 26.62 (D14) and 69.4% of satellite funds are in an uptrend (D13). Such rebounds tend to favour beaten-down, riskier stocks over quality. The credit stress cited is concentrated in regional banks (N43, N59), which carry little weight in the S&P 500, so avoiding them adds little against this yardstick. If investors want safety, minimum volatility has been the stronger choice, with 10.7% over three months. The UCITS version is a close twin, so tracking is not the main objection.",
+   "evidence": [
+    "N43",
+    "N59",
+    "D01",
+    "D13",
+    "D14"
+   ],
+   "title_en": "Quality companies beat the S&P 500 as financing gets more expensive",
+   "title_nl": "Kwaliteitsbedrijven verslaan de S&P 500 nu financiering duurder wordt"
+  },
+  "new:XLE": {
+   "key": "new:XLE",
+   "verdict": "drop",
+   "probability": 0.44,
+   "counter": "The conflict is old news and largely priced: XLE is up 52.3% over 12 months against 17.4% for SPY (D01). Despite the renewed fighting (N25), WTI is up only 1.3% in a month, down 14.2% over three months and 9.4% below its 200-day average (D19), so the risk premium is shrinking. Energy stocks rose 4.5% over three months while oil fell, which leaves them exposed if they catch down to crude. The dollar index is up 4.9% over three months (D18), a headwind for commodity demand, and the debate about oil without OPEC+ (N57) points to possible extra supply. A ceasefire would hit the fund at once, while further escalation has had fading effect. Copper, down 18.2% over three months (D21), also hints at softer industrial demand. The UCITS version is a close twin, so the objection is the price already paid, not tracking.",
+   "evidence": [
+    "N25",
+    "N57",
+    "D01",
+    "D18",
+    "D19",
+    "D21"
+   ],
+   "title_en": "Energy stocks beat the S&P 500 if the Iran conflict persists",
+   "title_nl": "Energieaandelen verslaan de S&P 500 als het Iran-conflict aanhoudt"
+  }
+ },
+ "rejected": []
+}

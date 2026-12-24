@@ -1,0 +1,6 @@
+date,event,id,instrument,direction,horizon,probability,detail
+2026-12-23,new,T001,HYG,up,3m,0.57,US high-yield bonds beat the broad bond market as rates rise
+2026-12-23,new,T002,QUAL,up,3m,0.535,Quality companies beat the S&P 500 as financing gets more expensive
+2026-12-23,rejected,T003,XLE,up,3m,0.49,"red team: The conflict is old news and largely priced: XLE is up 52.3% over 12 months against 17.4% for SPY (D01). Despite the renewed fighting (N25), WTI is up only 1.3% in a month, down 14.2% over three month"
+2026-12-23,active,T001,HYG,up,3m,0.57,
+2026-12-23,active,T002,QUAL,up,3m,0.535,

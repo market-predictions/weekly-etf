@@ -1,0 +1,36 @@
+{
+ "source": {
+  "en": "ai:claude-sonnet:attempt1",
+  "nl": "ai:claude-sonnet:attempt1"
+ },
+ "problems": {
+  "en": [],
+  "nl": []
+ },
+ "en": {
+  "headline": "Since the start, the portfolio trails its benchmark by 3.71 points.",
+  "what_happened": "The portfolio rose 3.73% this week, against 4.15% for its benchmark of 70% SPY and 30% AGG. Since the start, it fell 0.43%, while the benchmark gained 3.28%.",
+  "why": "VanEck Semiconductor (SMH) was the largest drag, costing 5.2 points as it fell 16.53% from a 27.0% starting weight. First Trust Cybersecurity (CIBR) offset part of this, adding 2.47 points with a 30.08% return from a 19.5% starting weight.",
+  "what_we_do": "The rules made no trades this week and deferred no changes. The market signal remains positive: world shares are trending up, and market breadth of 69.4% is above the 40% threshold. All seven holdings are also in upward trends.",
+  "trades": [],
+  "markets": "US shares in the S&P 500 rose 6.06% this week, while US bonds fell 0.32% and gold fell 0.6%. The US 10-year yield is 5.03% (4.92% a month ago), the ECB deposit rate 2.75% and EUR/USD 1.0678 (1.0939). US inflation data is unavailable.",
+  "watch": [
+   "Energy Select Sector (XLE) ranks 4 with score 83; replacement requires a 25-point margin.",
+   "SPDR Biotech (XBI), rank 6 with score 78, is the lowest-ranked satellite holding.",
+   "Radar candidates iShares USA Min Vol (USMV) and Real Estate Select Sector (XLRE) are information only."
+  ]
+ },
+ "nl": {
+  "headline": "Sinds de start blijft de portefeuille 3,71 procentpunt achter bij de benchmark.",
+  "what_happened": "Deze week steeg de portefeuille 3,73%, tegen 4,15% voor de benchmark (70% SPY / 30% AGG). Sinds de start daalde zij 0,43%, terwijl de benchmark 3,28% steeg.",
+  "why": "VanEck Semiconductor (SMH), startgewicht 27,0%, rendement -16,53%, droeg -5,2 procentpunt bij aan het verschil. First Trust Nasdaq Cybersecurity (CIBR), startgewicht 19,5%, rendement 30,08%, compenseerde dit deels met 2,47 procentpunt.",
+  "what_we_do": "Deze week zijn er geen transacties en geen uitgestelde wijzigingen. Het marktbeeld is volgens de regels positief: de wereldwijde aandelentrend is stijgend en de marktbreedte is 69,4%, boven de drempel van 40%. De vijf satellietfondsen blijven in portefeuille.",
+  "trades": [],
+  "markets": "Amerikaanse aandelen (S&P 500) stegen deze week 6,06%, Amerikaanse obligaties daalden 0,32% en goud daalde 0,6%. De ECB-depositorente staat op 2,75%, de Amerikaanse beleidsrente op 4,14% en de Amerikaanse 10-jaarsrente op 5,03%. EUR/USD is 1,0678. De Amerikaanse inflatie is niet beschikbaar.",
+  "watch": [
+   "SPDR S&P Biotech (XBI) staat op rang 6; de trend is nog stijgend.",
+   "Energy Select Sector SPDR (XLE) is nieuw in de top vijf, op rang 4, maar niet in portefeuille.",
+   "Ter informatie: iShares MSCI USA Min Vol (USMV) en Real Estate Select Sector SPDR (XLRE) zijn kandidaten op de radar."
+  ]
+ }
+}

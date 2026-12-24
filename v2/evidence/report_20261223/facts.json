@@ -1,0 +1,2236 @@
+{
+ "report_date": "2026-12-23",
+ "inception": null,
+ "mirror": {
+  "start": "2026-08-07",
+  "value_eur": 110231.94,
+  "cash_eur": 6083.25,
+  "cash_pct": 5.5,
+  "week_return_pct": 4.11,
+  "since_start_return_pct": -0.09,
+  "us_since_start_return_pct": -0.43,
+  "gap_vs_us_pts": 0.34,
+  "benchmark_label": "70% SXR8 / 30% EUNA",
+  "benchmark_week_return_pct": 4.16,
+  "benchmark_since_start_return_pct": 2.0,
+  "positions": [
+   {
+    "line": "SXR8.DE",
+    "ticker": "SXR8",
+    "name": "iShares Core S&P 500 UCITS",
+    "us_ids": [
+     "SPY"
+    ],
+    "kind": "twin",
+    "shares": 59,
+    "price_eur": 742.7,
+    "value_eur": 43819.3,
+    "weight_pct": 39.8,
+    "us_weight_pct": 40.6
+   },
+   {
+    "line": "EUNA.DE",
+    "ticker": "EUNA",
+    "name": "iShares Core Global Aggregate Bond UCITS EUR Hedged",
+    "us_ids": [
+     "AGG"
+    ],
+    "kind": "proxy",
+    "shares": 3772,
+    "price_eur": 4.89,
+    "value_eur": 18456.02,
+    "weight_pct": 16.7,
+    "us_weight_pct": 16.9
+   },
+   {
+    "line": "CBRS.DE",
+    "ticker": "CBRS",
+    "name": "First Trust Nasdaq Cybersecurity UCITS",
+    "us_ids": [
+     "CIBR"
+    ],
+    "kind": "twin",
+    "shares": 151,
+    "price_eur": 69.42,
+    "value_eur": 10482.42,
+    "weight_pct": 9.5,
+    "us_weight_pct": 9.8
+   },
+   {
+    "line": "2B70.DE",
+    "ticker": "2B70",
+    "name": "iShares Nasdaq US Biotechnology UCITS",
+    "us_ids": [
+     "XBI"
+    ],
+    "kind": "proxy",
+    "shares": 846,
+    "price_eur": 10.19,
+    "value_eur": 8617.36,
+    "weight_pct": 7.8,
+    "us_weight_pct": 7.8
+   },
+   {
+    "line": "IQQQ.DE",
+    "ticker": "IQQQ",
+    "name": "iShares Global Water UCITS",
+    "us_ids": [
+     "PHO"
+    ],
+    "kind": "proxy",
+    "shares": 120,
+    "price_eur": 70.03,
+    "value_eur": 8403.6,
+    "weight_pct": 7.6,
+    "us_weight_pct": 7.5
+   },
+   {
+    "line": "2B7D.DE",
+    "ticker": "2B7D",
+    "name": "iShares S&P 500 Consumer Staples Sector UCITS",
+    "us_ids": [
+     "XLP"
+    ],
+    "kind": "twin",
+    "shares": 798,
+    "price_eur": 10.24,
+    "value_eur": 8174.71,
+    "weight_pct": 7.4,
+    "us_weight_pct": 7.2
+   },
+   {
+    "line": "QDVG.DE",
+    "ticker": "QDVG",
+    "name": "iShares S&P 500 Health Care Sector UCITS",
+    "us_ids": [
+     "XLV"
+    ],
+    "kind": "twin",
+    "shares": 454,
+    "price_eur": 13.65,
+    "value_eur": 6195.28,
+    "weight_pct": 5.6,
+    "us_weight_pct": 7.3
+   }
+  ],
+  "executed": [
+   {
+    "date": "2026-12-17",
+    "side": "sell",
+    "line": "SXR8.DE",
+    "ticker": "SXR8",
+    "name": "iShares Core S&P 500 UCITS",
+    "shares": 12,
+    "price_eur": 722.78,
+    "amount_eur": 8673,
+    "decided": "2026-12-16"
+   },
+   {
+    "date": "2026-12-17",
+    "side": "buy",
+    "line": "2B7D.DE",
+    "ticker": "2B7D",
+    "name": "iShares S&P 500 Consumer Staples Sector UCITS",
+    "shares": 798,
+    "price_eur": 10.01,
+    "amount_eur": 7990,
+    "decided": "2026-12-16"
+   }
+  ],
+  "planned": [],
+  "n_proxy": 3,
+  "n_cash_line": 0
+ },
+ "data_through": "2026-12-23",
+ "track_record_start": "2026-08-07",
+ "benchmark": {
+  "label": "70% SPY / 30% AGG",
+  "weights": {
+   "SPY": 0.7,
+   "AGG": 0.3
+  }
+ },
+ "portfolio": {
+  "value_eur": 109859.06,
+  "value_before_trades_eur": 109859.06,
+  "cash_eur": 3208.98,
+  "cash_pct": 2.9,
+  "week_return_pct": 3.73,
+  "since_start_return_pct": -0.43,
+  "benchmark_week_return_pct": 4.15,
+  "benchmark_since_start_return_pct": 3.28,
+  "difference_vs_benchmark_pts": -3.71,
+  "n_positions": 7,
+  "start_value_eur": 110331.09
+ },
+ "regime": {
+  "state": "risk_on",
+  "breadth_pct": 69.4,
+  "world_equity_trend": "up",
+  "breadth_threshold_pct": 40,
+  "n_ranked": 49
+ },
+ "attribution": {
+  "since_start": {
+   "from": "2026-08-07",
+   "to": "2026-12-23",
+   "gap_pts": -3.71,
+   "benchmark_return_pct": 3.28,
+   "items": [
+    {
+     "id": "SMH",
+     "name": "VanEck Semiconductor ETF",
+     "pts": -5.2,
+     "own_return_pct": -16.53,
+     "start_weight_pct": 27.0
+    },
+    {
+     "id": "IEFA",
+     "name": "iShares Core MSCI EAFE ETF",
+     "pts": -0.83,
+     "own_return_pct": -1.04,
+     "start_weight_pct": 24.8
+    },
+    {
+     "id": "URNM",
+     "name": "Sprott Uranium Miners ETF",
+     "pts": -0.57,
+     "own_return_pct": -24.96,
+     "start_weight_pct": 2.1
+    },
+    {
+     "id": "PAVE",
+     "name": "Global X U.S. Infrastructure Development ETF",
+     "pts": -0.36,
+     "own_return_pct": -2.36,
+     "start_weight_pct": 4.9
+    },
+    {
+     "id": "PHO",
+     "name": "Invesco Water Resources ETF",
+     "pts": -0.32,
+     "own_return_pct": 10.5,
+     "start_weight_pct": 0.0
+    },
+    {
+     "id": "XLP",
+     "name": "Consumer Staples Select Sector SPDR Fund",
+     "pts": -0.21,
+     "own_return_pct": 11.79,
+     "start_weight_pct": 0.0
+    },
+    {
+     "id": "CASH",
+     "name": "Cash",
+     "pts": -0.1,
+     "own_return_pct": 0.0,
+     "start_weight_pct": 2.3
+    },
+    {
+     "id": "XLU",
+     "name": "Utilities Select Sector SPDR Fund",
+     "pts": 0.03,
+     "own_return_pct": 7.04,
+     "start_weight_pct": 0.5
+    },
+    {
+     "id": "AGG",
+     "name": "iShares Core U.S. Aggregate Bond ETF",
+     "pts": 0.04,
+     "own_return_pct": 5.23,
+     "start_weight_pct": 0.0
+    },
+    {
+     "id": "SPY",
+     "name": "SPDR S&P 500 ETF Trust",
+     "pts": 0.2,
+     "own_return_pct": 2.27,
+     "start_weight_pct": 0.0
+    },
+    {
+     "id": "XBI",
+     "name": "SPDR S&P Biotech ETF",
+     "pts": 0.38,
+     "own_return_pct": 7.52,
+     "start_weight_pct": 5.0
+    },
+    {
+     "id": "XLV",
+     "name": "Health Care Select Sector SPDR Fund",
+     "pts": 0.58,
+     "own_return_pct": 16.83,
+     "start_weight_pct": 4.8
+    },
+    {
+     "id": "GSG",
+     "name": "iShares S&P GSCI Commodity-Indexed Trust",
+     "pts": 0.88,
+     "own_return_pct": 11.11,
+     "start_weight_pct": 9.1
+    },
+    {
+     "id": "CIBR",
+     "name": "First Trust NASDAQ Cybersecurity ETF",
+     "pts": 2.47,
+     "own_return_pct": 30.08,
+     "start_weight_pct": 19.5
+    }
+   ],
+   "residual_pts": -0.7
+  },
+  "week": {
+   "from": "2026-12-16",
+   "to": "2026-12-23",
+   "gap_pts": -0.42,
+   "benchmark_return_pct": 4.15,
+   "items": [
+    {
+     "id": "AGG",
+     "name": "iShares Core U.S. Aggregate Bond ETF",
+     "pts": -0.78,
+     "own_return_pct": -0.32,
+     "start_weight_pct": 17.6
+    },
+    {
+     "id": "XBI",
+     "name": "SPDR S&P Biotech ETF",
+     "pts": -0.26,
+     "own_return_pct": 0.94,
+     "start_weight_pct": 8.0
+    },
+    {
+     "id": "XLP",
+     "name": "Consumer Staples Select Sector SPDR Fund",
+     "pts": -0.21,
+     "own_return_pct": 1.27,
+     "start_weight_pct": 7.4
+    },
+    {
+     "id": "PHO",
+     "name": "Invesco Water Resources ETF",
+     "pts": -0.17,
+     "own_return_pct": 1.92,
+     "start_weight_pct": 7.7
+    },
+    {
+     "id": "CASH",
+     "name": "Cash",
+     "pts": -0.13,
+     "own_return_pct": 0.0,
+     "start_weight_pct": 3.0
+    },
+    {
+     "id": "XLV",
+     "name": "Health Care Select Sector SPDR Fund",
+     "pts": -0.12,
+     "own_return_pct": 2.48,
+     "start_weight_pct": 7.4
+    },
+    {
+     "id": "CIBR",
+     "name": "First Trust NASDAQ Cybersecurity ETF",
+     "pts": 0.5,
+     "own_return_pct": 9.52,
+     "start_weight_pct": 9.2
+    },
+    {
+     "id": "SPY",
+     "name": "SPDR S&P 500 ETF Trust",
+     "pts": 0.76,
+     "own_return_pct": 6.06,
+     "start_weight_pct": 39.7
+    }
+   ],
+   "residual_pts": -0.01
+  }
+ },
+ "trades": [],
+ "deferred": [],
+ "decision_notes": [],
+ "positions": [
+  {
+   "id": "SPY",
+   "name": "SPDR S&P 500 ETF Trust",
+   "role": "core",
+   "shares": 65,
+   "price_eur": 686.2,
+   "value_eur": 44603.13,
+   "weight_pct": 40.6,
+   "week_return_pct": 6.06,
+   "return_3m_pct": 1.74,
+   "trend": "up",
+   "rank": null,
+   "score": null,
+   "mirror_line": "SXR8.DE",
+   "mirror_kind": "twin"
+  },
+  {
+   "id": "AGG",
+   "name": "iShares Core U.S. Aggregate Bond ETF",
+   "role": "core",
+   "shares": 208,
+   "price_eur": 89.12,
+   "value_eur": 18536.0,
+   "weight_pct": 16.9,
+   "week_return_pct": -0.32,
+   "return_3m_pct": 6.76,
+   "trend": "up",
+   "rank": null,
+   "score": null,
+   "mirror_line": "EUNA.DE",
+   "mirror_kind": "proxy"
+  },
+  {
+   "id": "CIBR",
+   "name": "First Trust NASDAQ Cybersecurity ETF",
+   "role": "satellite",
+   "shares": 97,
+   "price_eur": 110.45,
+   "value_eur": 10713.26,
+   "weight_pct": 9.8,
+   "week_return_pct": 9.52,
+   "return_3m_pct": 21.75,
+   "trend": "up",
+   "rank": 1,
+   "score": 99,
+   "mirror_line": "CBRS.DE",
+   "mirror_kind": "twin"
+  },
+  {
+   "id": "XBI",
+   "name": "SPDR S&P Biotech ETF",
+   "role": "satellite",
+   "shares": 58,
+   "price_eur": 146.82,
+   "value_eur": 8515.5,
+   "weight_pct": 7.8,
+   "week_return_pct": 0.94,
+   "return_3m_pct": 7.02,
+   "trend": "up",
+   "rank": 6,
+   "score": 78,
+   "mirror_line": "2B70.DE",
+   "mirror_kind": "proxy"
+  },
+  {
+   "id": "PHO",
+   "name": "Invesco Water Resources ETF",
+   "role": "satellite",
+   "shares": 118,
+   "price_eur": 70.29,
+   "value_eur": 8294.09,
+   "weight_pct": 7.5,
+   "week_return_pct": 1.92,
+   "return_3m_pct": 17.44,
+   "trend": "up",
+   "rank": 5,
+   "score": 80,
+   "mirror_line": "IQQQ.DE",
+   "mirror_kind": "proxy"
+  },
+  {
+   "id": "XLV",
+   "name": "Health Care Select Sector SPDR Fund",
+   "role": "satellite",
+   "shares": 48,
+   "price_eur": 167.95,
+   "value_eur": 8061.76,
+   "weight_pct": 7.3,
+   "week_return_pct": 2.48,
+   "return_3m_pct": 12.46,
+   "trend": "up",
+   "rank": 2,
+   "score": 88,
+   "mirror_line": "QDVG.DE",
+   "mirror_kind": "twin"
+  },
+  {
+   "id": "XLP",
+   "name": "Consumer Staples Select Sector SPDR Fund",
+   "role": "satellite",
+   "shares": 96,
+   "price_eur": 82.57,
+   "value_eur": 7926.33,
+   "weight_pct": 7.2,
+   "week_return_pct": 1.27,
+   "return_3m_pct": 14.95,
+   "trend": "up",
+   "rank": 3,
+   "score": 84,
+   "mirror_line": "2B7D.DE",
+   "mirror_kind": "twin"
+  }
+ ],
+ "scan_top5": [
+  {
+   "rank": 1,
+   "id": "CIBR",
+   "name": "First Trust NASDAQ Cybersecurity ETF",
+   "score": 99,
+   "return_3m_pct": 21.7,
+   "return_6m_pct": 50.0,
+   "return_12m_pct": 76.1,
+   "trend": "up",
+   "held": true,
+   "new_in_top5": false
+  },
+  {
+   "rank": 2,
+   "id": "XLV",
+   "name": "Health Care Select Sector SPDR Fund",
+   "score": 88,
+   "return_3m_pct": 12.5,
+   "return_6m_pct": 22.6,
+   "return_12m_pct": 26.6,
+   "trend": "up",
+   "held": true,
+   "new_in_top5": false
+  },
+  {
+   "rank": 3,
+   "id": "XLP",
+   "name": "Consumer Staples Select Sector SPDR Fund",
+   "score": 84,
+   "return_3m_pct": 15.0,
+   "return_6m_pct": 11.8,
+   "return_12m_pct": 24.1,
+   "trend": "up",
+   "held": true,
+   "new_in_top5": false
+  },
+  {
+   "rank": 4,
+   "id": "XLE",
+   "name": "Energy Select Sector SPDR Fund",
+   "score": 83,
+   "return_3m_pct": 4.5,
+   "return_6m_pct": 20.8,
+   "return_12m_pct": 52.3,
+   "trend": "up",
+   "held": false,
+   "new_in_top5": true
+  },
+  {
+   "rank": 5,
+   "id": "PHO",
+   "name": "Invesco Water Resources ETF",
+   "score": 80,
+   "return_3m_pct": 17.4,
+   "return_6m_pct": 15.5,
+   "return_12m_pct": 14.5,
+   "trend": "up",
+   "held": true,
+   "new_in_top5": false
+  }
+ ],
+ "radar": {
+  "items": [
+   {
+    "id": "USMV",
+    "name": "iShares MSCI USA Min Vol Factor ETF",
+    "rank": 7,
+    "rank_before": 10,
+    "score": 78,
+    "score_before": 76,
+    "return_12m_pct": 18.2,
+    "trend": "up",
+    "stage": "candidate",
+    "missing": []
+   },
+   {
+    "id": "XLRE",
+    "name": "Real Estate Select Sector SPDR Fund",
+    "rank": 8,
+    "rank_before": 15,
+    "score": 77,
+    "score_before": 68,
+    "return_12m_pct": 21.5,
+    "trend": "up",
+    "stage": "candidate",
+    "missing": []
+   },
+   {
+    "id": "USO",
+    "name": "United States Oil Fund",
+    "rank": 9,
+    "rank_before": 1,
+    "score": 77,
+    "score_before": 94,
+    "return_12m_pct": 115.7,
+    "trend": "up",
+    "stage": "watch",
+    "missing": [
+     "improving"
+    ]
+   },
+   {
+    "id": "GSG",
+    "name": "iShares S&P GSCI Commodity-Indexed Trust",
+    "rank": 10,
+    "rank_before": 6,
+    "score": 71,
+    "score_before": 82,
+    "return_12m_pct": 51.7,
+    "trend": "up",
+    "stage": "watch",
+    "missing": [
+     "improving"
+    ]
+   },
+   {
+    "id": "INDA",
+    "name": "iShares MSCI India ETF",
+    "rank": 11,
+    "rank_before": 12,
+    "score": 70,
+    "score_before": 74,
+    "return_12m_pct": 5.5,
+    "trend": "up",
+    "stage": "watch",
+    "missing": [
+     "beats_reference",
+     "improving"
+    ]
+   }
+  ],
+  "n_watch": 14,
+  "n_candidates": 2,
+  "reference": "SPY",
+  "reference_return_12m_pct": 17.3,
+  "keep_limit": 15,
+  "compare_weeks": 4,
+  "entry_threshold_score": 103,
+  "themes": [
+   {
+    "name_en": "Cybersecurity",
+    "name_nl": "Cyberbeveiliging",
+    "thesis_en": "Spending on digital security keeps growing with cloud, AI and geopolitical risk.",
+    "thesis_nl": "Uitgaven aan digitale beveiliging groeien mee met cloud, AI en geopolitiek risico.",
+    "approved": true,
+    "as_of": "2026-12-14",
+    "review_due": false,
+    "funds": [
+     "CIBR"
+    ],
+    "best": "CIBR",
+    "rank": 1,
+    "trend": "up",
+    "return_12m_pct": 76.1,
+    "held": true,
+    "status": "confirmed"
+   },
+   {
+    "name_en": "Defence",
+    "name_nl": "Defensie",
+    "thesis_en": "NATO members are raising defence budgets for years to come.",
+    "thesis_nl": "NAVO-landen verhogen hun defensiebudgetten voor jaren.",
+    "approved": true,
+    "as_of": "2026-12-14",
+    "review_due": false,
+    "funds": [
+     "ITA"
+    ],
+    "best": "ITA",
+    "rank": 17,
+    "trend": "up",
+    "return_12m_pct": 12.7,
+    "held": false,
+    "status": "partly"
+   },
+   {
+    "name_en": "Power grid and electrification",
+    "name_nl": "Stroomnet en elektrificatie",
+    "thesis_en": "Data centres, electrification and reshoring need large grid investment.",
+    "thesis_nl": "Datacenters, elektrificatie en terughalen van productie vragen grote investeringen in het stroomnet.",
+    "approved": true,
+    "as_of": "2026-12-14",
+    "review_due": false,
+    "funds": [
+     "GRID",
+     "PAVE"
+    ],
+    "best": "PAVE",
+    "rank": 20,
+    "trend": "up",
+    "return_12m_pct": 18.7,
+    "held": false,
+    "status": "partly"
+   },
+   {
+    "name_en": "Healthcare",
+    "name_nl": "Zorg",
+    "thesis_en": "Ageing populations support steady demand; healthcare can hold up when growth slows.",
+    "thesis_nl": "Vergrijzing houdt de vraag stabiel; zorg kan standhouden als de groei vertraagt.",
+    "approved": true,
+    "as_of": "2026-12-14",
+    "review_due": false,
+    "funds": [
+     "XLV",
+     "XBI"
+    ],
+    "best": "XLV",
+    "rank": 2,
+    "trend": "up",
+    "return_12m_pct": 26.6,
+    "held": true,
+    "status": "confirmed"
+   },
+   {
+    "name_en": "Water",
+    "name_nl": "Water",
+    "thesis_en": "Water scarcity and ageing networks require steady investment.",
+    "thesis_nl": "Waterschaarste en verouderde netten vragen blijvende investeringen.",
+    "approved": true,
+    "as_of": "2026-12-14",
+    "review_due": false,
+    "funds": [
+     "PHO"
+    ],
+    "best": "PHO",
+    "rank": 5,
+    "trend": "up",
+    "return_12m_pct": 14.5,
+    "held": true,
+    "status": "partly"
+   },
+   {
+    "name_en": "Developed markets outside the US",
+    "name_nl": "Ontwikkelde markten buiten de VS",
+    "thesis_en": "Lower valuations than US equities and less concentration in a few tech stocks.",
+    "thesis_nl": "Lagere waarderingen dan Amerikaanse aandelen en minder afhankelijk van een paar techfondsen.",
+    "approved": true,
+    "as_of": "2026-12-14",
+    "review_due": false,
+    "funds": [
+     "IEFA",
+     "VGK",
+     "EWJ"
+    ],
+    "best": "EWJ",
+    "rank": 18,
+    "trend": "up",
+    "return_12m_pct": 22.1,
+    "held": false,
+    "status": "partly"
+   }
+  ],
+  "log": [
+   {
+    "kind": "candidate",
+    "id": "USMV",
+    "theme": "",
+    "rank": 7,
+    "score": 78
+   },
+   {
+    "kind": "candidate",
+    "id": "XLRE",
+    "theme": "",
+    "rank": 8,
+    "score": 77
+   },
+   {
+    "kind": "watch",
+    "id": "USO",
+    "theme": "",
+    "rank": 9,
+    "score": 77
+   },
+   {
+    "kind": "watch",
+    "id": "GSG",
+    "theme": "",
+    "rank": 10,
+    "score": 71
+   },
+   {
+    "kind": "watch",
+    "id": "INDA",
+    "theme": "",
+    "rank": 11,
+    "score": 70
+   },
+   {
+    "kind": "watch",
+    "id": "XLC",
+    "theme": "",
+    "rank": 12,
+    "score": 69
+   },
+   {
+    "kind": "watch",
+    "id": "XLY",
+    "theme": "",
+    "rank": 13,
+    "score": 68
+   },
+   {
+    "kind": "watch",
+    "id": "XLF",
+    "theme": "",
+    "rank": 14,
+    "score": 65
+   },
+   {
+    "kind": "watch",
+    "id": "QUAL",
+    "theme": "",
+    "rank": 15,
+    "score": 64
+   },
+   {
+    "kind": "watch",
+    "id": "XLU",
+    "theme": "",
+    "rank": 16,
+    "score": 64
+   },
+   {
+    "kind": "watch",
+    "id": "ITA",
+    "theme": "",
+    "rank": 17,
+    "score": 62
+   },
+   {
+    "kind": "watch",
+    "id": "EWJ",
+    "theme": "",
+    "rank": 18,
+    "score": 61
+   },
+   {
+    "kind": "watch",
+    "id": "XLB",
+    "theme": "",
+    "rank": 19,
+    "score": 59
+   },
+   {
+    "kind": "watch",
+    "id": "PAVE",
+    "theme": "",
+    "rank": 20,
+    "score": 55
+   },
+   {
+    "kind": "theme",
+    "id": "CIBR",
+    "theme": "Cybersecurity",
+    "rank": 1,
+    "score": 99.31,
+    "status": "confirmed"
+   },
+   {
+    "kind": "theme",
+    "id": "ITA",
+    "theme": "Defence",
+    "rank": 17,
+    "score": 62.5,
+    "status": "partly"
+   },
+   {
+    "kind": "theme",
+    "id": "PAVE",
+    "theme": "Power grid and electrification",
+    "rank": 20,
+    "score": 54.86,
+    "status": "partly"
+   },
+   {
+    "kind": "theme",
+    "id": "XLV",
+    "theme": "Healthcare",
+    "rank": 2,
+    "score": 87.5,
+    "status": "confirmed"
+   },
+   {
+    "kind": "theme",
+    "id": "PHO",
+    "theme": "Water",
+    "rank": 5,
+    "score": 79.86,
+    "status": "partly"
+   },
+   {
+    "kind": "theme",
+    "id": "EWJ",
+    "theme": "Developed markets outside the US",
+    "rank": 18,
+    "score": 61.11,
+    "status": "partly"
+   }
+  ]
+ },
+ "market": [
+  {
+   "id": "SPY",
+   "label_en": "US equity (S&P 500)",
+   "label_nl": "Amerikaanse aandelen (S&P 500)",
+   "week_pct": 6.06,
+   "return_3m_pct": 1.7,
+   "return_12m_pct": 17.4
+  },
+  {
+   "id": "QQQ",
+   "label_en": "US tech (Nasdaq 100)",
+   "label_nl": "Amerikaanse tech (Nasdaq 100)",
+   "week_pct": 6.56,
+   "return_3m_pct": -2.8,
+   "return_12m_pct": 19.7
+  },
+  {
+   "id": "IWM",
+   "label_en": "US small caps",
+   "label_nl": "Amerikaanse small caps",
+   "week_pct": 3.73,
+   "return_3m_pct": 0.6,
+   "return_12m_pct": 16.3
+  },
+  {
+   "id": "IEFA",
+   "label_en": "Developed markets ex-US",
+   "label_nl": "Ontwikkelde markten buiten de VS",
+   "week_pct": 4.75,
+   "return_3m_pct": 1.0,
+   "return_12m_pct": 13.8
+  },
+  {
+   "id": "EEM",
+   "label_en": "Emerging markets",
+   "label_nl": "Opkomende markten",
+   "week_pct": 2.49,
+   "return_3m_pct": -10.6,
+   "return_12m_pct": 15.3
+  },
+  {
+   "id": "AGG",
+   "label_en": "US bonds",
+   "label_nl": "Amerikaanse obligaties",
+   "week_pct": -0.32,
+   "return_3m_pct": 6.3,
+   "return_12m_pct": 5.1
+  },
+  {
+   "id": "TLT",
+   "label_en": "Long US Treasuries",
+   "label_nl": "Lange Amerikaanse staatsobligaties",
+   "week_pct": -1.63,
+   "return_3m_pct": 5.6,
+   "return_12m_pct": 0.4
+  },
+  {
+   "id": "GLD",
+   "label_en": "Gold",
+   "label_nl": "Goud",
+   "week_pct": -0.6,
+   "return_3m_pct": -10.3,
+   "return_12m_pct": -11.9
+  }
+ ],
+ "macro": {
+  "ecb_deposit_rate": {
+   "label_en": "ECB deposit rate",
+   "label_nl": "ECB-depositorente",
+   "unit": "%",
+   "source": "ecb",
+   "series": "FM/D.U2.EUR.4F.KR.DFR.LEV",
+   "date": "2026-12-23",
+   "value": 2.75,
+   "value_1m_ago": 2.5,
+   "value_1y_ago": 2.0,
+   "value_3m_ago": 2.5,
+   "stale": false,
+   "available": true
+  },
+  "fed_funds_effective": {
+   "label_en": "US federal funds rate (effective)",
+   "label_nl": "Amerikaanse federal funds-rente (effectief)",
+   "unit": "%",
+   "source": "nyfed",
+   "series": "effr",
+   "date": "2026-12-22",
+   "value": 4.14,
+   "value_1m_ago": 3.88,
+   "value_1y_ago": 3.64,
+   "value_3m_ago": 3.88,
+   "stale": false,
+   "available": true
+  },
+  "us_10y_yield": {
+   "label_en": "US 10-year Treasury yield",
+   "label_nl": "Rente 10-jaars Amerikaanse staatsobligaties",
+   "unit": "%",
+   "source": "treasury",
+   "series": "10 Yr",
+   "date": "2026-12-23",
+   "value": 5.03,
+   "value_1m_ago": 4.92,
+   "value_1y_ago": 4.18,
+   "value_3m_ago": 5.17,
+   "stale": false,
+   "available": true
+  },
+  "eurusd": {
+   "label_en": "EUR/USD",
+   "label_nl": "EUR/USD",
+   "unit": "",
+   "source": "ecb",
+   "series": "EXR/D.USD.EUR.SP00.A",
+   "date": "2026-12-23",
+   "value": 1.0678,
+   "value_1m_ago": 1.0939,
+   "value_1y_ago": 1.1786,
+   "value_3m_ago": 1.1403,
+   "stale": false,
+   "available": true
+  },
+  "us_inflation": {
+   "label_en": "US inflation (CPI, y/y)",
+   "label_nl": "Inflatie VS (CPI, j/j)",
+   "unit": "%",
+   "source": "bls",
+   "series": "CUUR0000SA0",
+   "available": false,
+   "error": "ValueError: could not convert string to float: '-'"
+  }
+ },
+ "chart": [
+  {
+   "date": "2026-08-07",
+   "portfolio_index": 100.0,
+   "benchmark_index": 100.0,
+   "mirror_index": 100.0
+  },
+  {
+   "date": "2026-08-12",
+   "portfolio_index": 101.15,
+   "benchmark_index": 99.83,
+   "mirror_index": 100.89
+  },
+  {
+   "date": "2026-08-19",
+   "portfolio_index": 98.34,
+   "benchmark_index": 98.41,
+   "mirror_index": 97.98
+  },
+  {
+   "date": "2026-08-26",
+   "portfolio_index": 97.98,
+   "benchmark_index": 98.32,
+   "mirror_index": 97.6
+  },
+  {
+   "date": "2026-09-02",
+   "portfolio_index": 98.06,
+   "benchmark_index": 98.52,
+   "mirror_index": 97.41
+  },
+  {
+   "date": "2026-09-09",
+   "portfolio_index": 98.83,
+   "benchmark_index": 97.81,
+   "mirror_index": 98.63
+  },
+  {
+   "date": "2026-09-16",
+   "portfolio_index": 99.36,
+   "benchmark_index": 98.18,
+   "mirror_index": 99.0
+  },
+  {
+   "date": "2026-09-23",
+   "portfolio_index": 103.42,
+   "benchmark_index": 100.08,
+   "mirror_index": 103.19
+  },
+  {
+   "date": "2026-09-30",
+   "portfolio_index": 103.54,
+   "benchmark_index": 99.81,
+   "mirror_index": 103.49
+  },
+  {
+   "date": "2026-10-07",
+   "portfolio_index": 105.88,
+   "benchmark_index": 102.21,
+   "mirror_index": 105.72
+  },
+  {
+   "date": "2026-10-14",
+   "portfolio_index": 102.48,
+   "benchmark_index": 101.73,
+   "mirror_index": 103.02
+  },
+  {
+   "date": "2026-10-21",
+   "portfolio_index": 102.4,
+   "benchmark_index": 101.85,
+   "mirror_index": 101.44
+  },
+  {
+   "date": "2026-10-28",
+   "portfolio_index": 105.15,
+   "benchmark_index": 102.93,
+   "mirror_index": 104.07
+  },
+  {
+   "date": "2026-11-04",
+   "portfolio_index": 99.05,
+   "benchmark_index": 101.86,
+   "mirror_index": 97.77
+  },
+  {
+   "date": "2026-11-11",
+   "portfolio_index": 98.84,
+   "benchmark_index": 101.39,
+   "mirror_index": 99.76
+  },
+  {
+   "date": "2026-11-18",
+   "portfolio_index": 95.51,
+   "benchmark_index": 100.1,
+   "mirror_index": 95.3
+  },
+  {
+   "date": "2026-11-25",
+   "portfolio_index": 94.55,
+   "benchmark_index": 99.4,
+   "mirror_index": 92.02
+  },
+  {
+   "date": "2026-12-02",
+   "portfolio_index": 98.53,
+   "benchmark_index": 102.11,
+   "mirror_index": 98.26
+  },
+  {
+   "date": "2026-12-09",
+   "portfolio_index": 97.82,
+   "benchmark_index": 100.9,
+   "mirror_index": 97.89
+  },
+  {
+   "date": "2026-12-16",
+   "portfolio_index": 95.99,
+   "benchmark_index": 99.17,
+   "mirror_index": 95.96
+  },
+  {
+   "date": "2026-12-23",
+   "portfolio_index": 99.57,
+   "benchmark_index": 103.28,
+   "mirror_index": 99.91
+  }
+ ],
+ "rules": {
+  "satellites": {
+   "risk_on": 5,
+   "risk_off": 3
+  },
+  "satellite_weight_pct": 8.0,
+  "max_changes_per_week": 2,
+  "replacement_margin_pts": 25,
+  "cash_target_pct": 3.0,
+  "cost_bps": 10
+ },
+ "price_checks": {
+  "AGG": "verified",
+  "CIBR": "verified",
+  "PHO": "verified",
+  "SPY": "verified",
+  "XBI": "verified",
+  "XLP": "verified",
+  "XLV": "verified"
+ },
+ "theses": {
+  "available": true,
+  "source": "ai:claude-opus",
+  "problems": [],
+  "regime": {
+   "key": "growth_up_inflation_down",
+   "label_en": "US goldilocks",
+   "label_nl": "Groei zonder inflatiedruk in de VS"
+  },
+  "view_date": "2026-12-23",
+  "worldview": [
+   {
+    "type": "monetary",
+    "now": "The effective fed funds rate rose to 4.14 from 3.88 a month ago (D10) after a meeting described as hawkish (N17). The US 10-year yield is 5.03 against 4.92 a month ago (D11) and the 30-year is 5.426 (D17). The CBO expects a further rise to 4.5% (N53), while core price pressure remains elevated even as headline PCE inflation slows (N03).",
+    "priced": "The 13-week bill yields 4.335 (D15), slightly above the effective policy rate, so some further tightening appears expected. The range of outcomes is wide: one outlook runs from no change to 75 bps of hikes in the first half of 2027 (N49).",
+    "breaks_if": "Core inflation or payrolls weaken clearly and the 10-year yield falls back below its 12-month median of 4.54 (D16).",
+    "evidence": [
+     "N03",
+     "N17",
+     "N49",
+     "N53",
+     "D10",
+     "D11",
+     "D15",
+     "D16",
+     "D17"
+    ],
+    "title_en": "The Fed is hiking again and long yields stay high",
+    "title_nl": "De Fed verhoogt weer en de lange rente blijft hoog"
+   },
+   {
+    "type": "risk_sentiment",
+    "now": "The S&P 500 fund gained 6.06% in a week and the Nasdaq 100 fund 6.56% (D01, D02). The VIX fell to 15.68 from 26.62 a month ago (D14). Bitcoin is still down 21.6% over a month (D23), so speculative appetite has not recovered everywhere.",
+    "priced": "With the VIX below its 12-month median of 17.48 (D14), calm is largely priced again. Tech sentiment was reported at its lowest since the dot-com crash only days ago (N46), which leaves room for further covering but also shows how fragile confidence is.",
+    "breaks_if": "The VIX returns to its level of a month ago, or satellite breadth drops well below 69.4 (D13).",
+    "evidence": [
+     "N46",
+     "N55",
+     "D01",
+     "D02",
+     "D13",
+     "D14",
+     "D23"
+    ],
+    "title_en": "A sharp relief rally has removed much of the fear",
+    "title_nl": "Een felle opluchtingsrally heeft veel angst weggenomen"
+   },
+   {
+    "type": "technology",
+    "now": "Broadcom rallied 20% after its earnings report (N04), while Wall Street is growing wary of AI debt (N08). Semiconductors are down 20.1% over three months in euro and the smart grid fund is down 4.3%.",
+    "priced": "Part of the disappointment is already in chip prices, with the semiconductor fund 9.0% below its 200-day average. Over 12 months it is still up 37.4%, so the long-term AI story is not cheaply priced on momentum alone.",
+    "breaks_if": "Lenders reopen freely to data centre projects and large cloud companies raise their investment guidance in the coming earnings season.",
+    "evidence": [
+     "N04",
+     "N08",
+     "N24",
+     "N46",
+     "D02"
+    ],
+    "title_en": "AI demand continues, but its financing is being questioned",
+    "title_nl": "De vraag naar AI houdt aan, maar de financiering wekt twijfel"
+   },
+   {
+    "type": "economy",
+    "now": "Deloitte sees a brighter growth outlook with mounting risks (N02). At the same time US bank stocks had their worst rout in decades (N43), seven regional banks failed this year (N59), and housing is described as weaker than it looks (N51). Spending leans on the top 10% of households (N35).",
+    "priced": "Regional banks are down 8.6% over three months and trade 8.0% below their 200-day average. The broad financial fund is up 8.2%, so markets treat the stress as contained in smaller lenders.",
+    "breaks_if": "Bank failures stop and credit conditions ease, or stress spreads to large banks and high-yield spreads.",
+    "evidence": [
+     "N02",
+     "N35",
+     "N43",
+     "N51",
+     "N59"
+    ],
+    "title_en": "Growth holds up, but banks and housing show strain",
+    "title_nl": "De groei houdt stand, maar banken en huizenmarkt kraken"
+   },
+   {
+    "type": "geopolitics",
+    "now": "New US-Iran fighting lifted oil prices (N25). WTI is at 81.19, up 1.3% over a month but down 14.2% over three months (D19). The dollar index is up 4.9% over three months (D18), copper is down 18.2% (D21) and gold is down 15.3% (D22).",
+    "priced": "Oil is up 39.1% over 12 months (D19) but sits 9.4% below its 200-day average, so part of the war premium has gone. Optimism on gold, copper and uranium for 2027 (N10, N26) is not confirmed by prices.",
+    "breaks_if": "A durable ceasefire takes the risk premium out of oil, or the dollar reverses and metals recover.",
+    "evidence": [
+     "N09",
+     "N10",
+     "N25",
+     "N26",
+     "D18",
+     "D19",
+     "D21",
+     "D22"
+    ],
+    "title_en": "The Iran conflict supports oil while a strong dollar hurts metals",
+    "title_nl": "Het Iran-conflict steunt olie, de sterke dollar drukt metalen"
+   }
+  ],
+  "min_probability_pct": 52,
+  "score_horizon_weeks": 4,
+  "open": [
+   {
+    "id": "T001",
+    "instrument": "HYG",
+    "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
+    "ref": "AGG",
+    "direction": "up",
+    "title_en": "US high-yield bonds beat the broad bond market as rates rise",
+    "title_nl": "Amerikaanse high-yield obligaties verslaan de brede obligatiemarkt bij stijgende rente",
+    "probability_pct": 57,
+    "horizon": "3m",
+    "stage": "active",
+    "created": "2026-12-23",
+    "note": "UCITS: iShares $ High Yield Corp Bond UCITS",
+    "review": "2027-03-24"
+   },
+   {
+    "id": "T002",
+    "instrument": "QUAL",
+    "name": "iShares MSCI USA Quality Factor ETF",
+    "ref": "SPY",
+    "direction": "up",
+    "title_en": "Quality companies beat the S&P 500 as financing gets more expensive",
+    "title_nl": "Kwaliteitsbedrijven verslaan de S&P 500 nu financiering duurder wordt",
+    "probability_pct": 54,
+    "horizon": "3m",
+    "stage": "active",
+    "created": "2026-12-23",
+    "note": "UCITS: iShares Edge MSCI USA Quality Factor UCITS",
+    "review": "2027-03-24"
+   },
+   {
+    "id": "T003",
+    "instrument": "XLE",
+    "name": "Energy Select Sector SPDR Fund",
+    "ref": "SPY",
+    "direction": "up",
+    "title_en": "Energy stocks beat the S&P 500 if the Iran conflict persists",
+    "title_nl": "Energieaandelen verslaan de S&P 500 als het Iran-conflict aanhoudt",
+    "probability_pct": 49,
+    "horizon": "3m",
+    "stage": "rejected",
+    "created": "2026-12-23",
+    "note": "UCITS: iShares S&P 500 Energy Sector UCITS",
+    "review": "2027-03-24"
+   }
+  ],
+  "top": [
+   {
+    "id": "HYG",
+    "probability_pct": 60,
+    "ref": "AGG"
+   },
+   {
+    "id": "QUAL",
+    "probability_pct": 55,
+    "ref": "SPY"
+   },
+   {
+    "id": "CIBR",
+    "probability_pct": 54,
+    "ref": "SPY"
+   }
+  ],
+  "bottom": [
+   {
+    "id": "SLV",
+    "probability_pct": 38,
+    "ref": "SPY"
+   },
+   {
+    "id": "KRE",
+    "probability_pct": 38,
+    "ref": "SPY"
+   },
+   {
+    "id": "REMX",
+    "probability_pct": 39,
+    "ref": "SPY"
+   }
+  ],
+  "scores_all": [
+   {
+    "id": "HYG",
+    "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
+    "ref": "AGG",
+    "probability_pct": 60,
+    "return_12m_pct": 3.6,
+    "held": false
+   },
+   {
+    "id": "QUAL",
+    "name": "iShares MSCI USA Quality Factor ETF",
+    "ref": "SPY",
+    "probability_pct": 55,
+    "return_12m_pct": 18.5,
+    "held": false
+   },
+   {
+    "id": "CIBR",
+    "name": "First Trust NASDAQ Cybersecurity ETF",
+    "ref": "SPY",
+    "probability_pct": 54,
+    "return_12m_pct": 76.1,
+    "held": true
+   },
+   {
+    "id": "XLE",
+    "name": "Energy Select Sector SPDR Fund",
+    "ref": "SPY",
+    "probability_pct": 53,
+    "return_12m_pct": 52.3,
+    "held": false
+   },
+   {
+    "id": "EMB",
+    "name": "iShares J.P. Morgan USD Emerging Markets Bond ETF",
+    "ref": "AGG",
+    "probability_pct": 53,
+    "return_12m_pct": 2.1,
+    "held": false
+   },
+   {
+    "id": "XLV",
+    "name": "Health Care Select Sector SPDR Fund",
+    "ref": "SPY",
+    "probability_pct": 52,
+    "return_12m_pct": 26.6,
+    "held": true
+   },
+   {
+    "id": "XLC",
+    "name": "Communication Services Select Sector SPDR Fund",
+    "ref": "SPY",
+    "probability_pct": 52,
+    "return_12m_pct": 9.4,
+    "held": false
+   },
+   {
+    "id": "QQQ",
+    "name": "Invesco QQQ Trust",
+    "ref": "SPY",
+    "probability_pct": 51,
+    "return_12m_pct": 19.6,
+    "held": false
+   },
+   {
+    "id": "ITA",
+    "name": "iShares U.S. Aerospace & Defense ETF",
+    "ref": "SPY",
+    "probability_pct": 51,
+    "return_12m_pct": 12.7,
+    "held": false
+   },
+   {
+    "id": "TIP",
+    "name": "iShares TIPS Bond ETF",
+    "ref": "AGG",
+    "probability_pct": 51,
+    "return_12m_pct": 3.9,
+    "held": false
+   },
+   {
+    "id": "XLK",
+    "name": "Technology Select Sector SPDR Fund",
+    "ref": "SPY",
+    "probability_pct": 50,
+    "return_12m_pct": 25.7,
+    "held": false
+   },
+   {
+    "id": "XLI",
+    "name": "Industrial Select Sector SPDR Fund",
+    "ref": "SPY",
+    "probability_pct": 50,
+    "return_12m_pct": 17.4,
+    "held": false
+   },
+   {
+    "id": "AIQ",
+    "name": "Global X Artificial Intelligence & Technology ETF",
+    "ref": "SPY",
+    "probability_pct": 50,
+    "return_12m_pct": 27.0,
+    "held": false
+   },
+   {
+    "id": "VLUE",
+    "name": "iShares MSCI USA Value Factor ETF",
+    "ref": "SPY",
+    "probability_pct": 49,
+    "return_12m_pct": 45.7,
+    "held": false
+   },
+   {
+    "id": "XLF",
+    "name": "Financial Select Sector SPDR Fund",
+    "ref": "SPY",
+    "probability_pct": 49,
+    "return_12m_pct": 9.8,
+    "held": false
+   },
+   {
+    "id": "SMH",
+    "name": "VanEck Semiconductor ETF",
+    "ref": "SPY",
+    "probability_pct": 49,
+    "return_12m_pct": 37.4,
+    "held": false
+   },
+   {
+    "id": "PAVE",
+    "name": "Global X U.S. Infrastructure Development ETF",
+    "ref": "SPY",
+    "probability_pct": 49,
+    "return_12m_pct": 18.7,
+    "held": false
+   },
+   {
+    "id": "XBI",
+    "name": "SPDR S&P Biotech ETF",
+    "ref": "SPY",
+    "probability_pct": 49,
+    "return_12m_pct": 36.5,
+    "held": true
+   },
+   {
+    "id": "LQD",
+    "name": "iShares iBoxx $ Investment Grade Corporate Bond ETF",
+    "ref": "AGG",
+    "probability_pct": 49,
+    "return_12m_pct": 2.4,
+    "held": false
+   },
+   {
+    "id": "XLY",
+    "name": "Consumer Discretionary Select Sector SPDR Fund",
+    "ref": "SPY",
+    "probability_pct": 48,
+    "return_12m_pct": 5.9,
+    "held": false
+   },
+   {
+    "id": "PHO",
+    "name": "Invesco Water Resources ETF",
+    "ref": "SPY",
+    "probability_pct": 48,
+    "return_12m_pct": 14.5,
+    "held": true
+   },
+   {
+    "id": "USO",
+    "name": "United States Oil Fund",
+    "ref": "SPY",
+    "probability_pct": 48,
+    "return_12m_pct": 115.7,
+    "held": false
+   },
+   {
+    "id": "USMV",
+    "name": "iShares MSCI USA Min Vol Factor ETF",
+    "ref": "SPY",
+    "probability_pct": 47,
+    "return_12m_pct": 18.2,
+    "held": false
+   },
+   {
+    "id": "GRID",
+    "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
+    "ref": "SPY",
+    "probability_pct": 47,
+    "return_12m_pct": 14.2,
+    "held": false
+   },
+   {
+    "id": "EWJ",
+    "name": "iShares MSCI Japan ETF",
+    "ref": "SPY",
+    "probability_pct": 47,
+    "return_12m_pct": 22.1,
+    "held": false
+   },
+   {
+    "id": "INDA",
+    "name": "iShares MSCI India ETF",
+    "ref": "SPY",
+    "probability_pct": 47,
+    "return_12m_pct": 5.5,
+    "held": false
+   },
+   {
+    "id": "GSG",
+    "name": "iShares S&P GSCI Commodity-Indexed Trust",
+    "ref": "SPY",
+    "probability_pct": 47,
+    "return_12m_pct": 51.7,
+    "held": false
+   },
+   {
+    "id": "MTUM",
+    "name": "iShares MSCI USA Momentum Factor ETF",
+    "ref": "SPY",
+    "probability_pct": 46,
+    "return_12m_pct": 16.1,
+    "held": false
+   },
+   {
+    "id": "XLP",
+    "name": "Consumer Staples Select Sector SPDR Fund",
+    "ref": "SPY",
+    "probability_pct": 46,
+    "return_12m_pct": 24.1,
+    "held": true
+   },
+   {
+    "id": "IEFA",
+    "name": "iShares Core MSCI EAFE ETF",
+    "ref": "SPY",
+    "probability_pct": 46,
+    "return_12m_pct": 14.0,
+    "held": false
+   },
+   {
+    "id": "IEF",
+    "name": "iShares 7-10 Year Treasury Bond ETF",
+    "ref": "AGG",
+    "probability_pct": 46,
+    "return_12m_pct": 3.3,
+    "held": false
+   },
+   {
+    "id": "XLB",
+    "name": "Materials Select Sector SPDR Fund",
+    "ref": "SPY",
+    "probability_pct": 45,
+    "return_12m_pct": 18.1,
+    "held": false
+   },
+   {
+    "id": "VGK",
+    "name": "Vanguard FTSE Europe ETF",
+    "ref": "SPY",
+    "probability_pct": 45,
+    "return_12m_pct": 11.2,
+    "held": false
+   },
+   {
+    "id": "IWM",
+    "name": "iShares Russell 2000 ETF",
+    "ref": "SPY",
+    "probability_pct": 44,
+    "return_12m_pct": 15.1,
+    "held": false
+   },
+   {
+    "id": "BOTZ",
+    "name": "Global X Robotics & Artificial Intelligence ETF",
+    "ref": "SPY",
+    "probability_pct": 44,
+    "return_12m_pct": -6.3,
+    "held": false
+   },
+   {
+    "id": "XLU",
+    "name": "Utilities Select Sector SPDR Fund",
+    "ref": "SPY",
+    "probability_pct": 43,
+    "return_12m_pct": 11.7,
+    "held": false
+   },
+   {
+    "id": "GDX",
+    "name": "VanEck Gold Miners ETF",
+    "ref": "SPY",
+    "probability_pct": 43,
+    "return_12m_pct": -6.4,
+    "held": false
+   },
+   {
+    "id": "EEM",
+    "name": "iShares MSCI Emerging Markets ETF",
+    "ref": "SPY",
+    "probability_pct": 43,
+    "return_12m_pct": 15.3,
+    "held": false
+   },
+   {
+    "id": "XLRE",
+    "name": "Real Estate Select Sector SPDR Fund",
+    "ref": "SPY",
+    "probability_pct": 42,
+    "return_12m_pct": 21.5,
+    "held": false
+   },
+   {
+    "id": "URNM",
+    "name": "Sprott Uranium Miners ETF",
+    "ref": "SPY",
+    "probability_pct": 42,
+    "return_12m_pct": -25.3,
+    "held": false
+   },
+   {
+    "id": "MCHI",
+    "name": "iShares MSCI China ETF",
+    "ref": "SPY",
+    "probability_pct": 42,
+    "return_12m_pct": -15.0,
+    "held": false
+   },
+   {
+    "id": "TLT",
+    "name": "iShares 20+ Year Treasury Bond ETF",
+    "ref": "AGG",
+    "probability_pct": 42,
+    "return_12m_pct": 0.0,
+    "held": false
+   },
+   {
+    "id": "COPX",
+    "name": "Global X Copper Miners ETF",
+    "ref": "SPY",
+    "probability_pct": 41,
+    "return_12m_pct": -7.7,
+    "held": false
+   },
+   {
+    "id": "EWZ",
+    "name": "iShares MSCI Brazil ETF",
+    "ref": "SPY",
+    "probability_pct": 41,
+    "return_12m_pct": 6.8,
+    "held": false
+   },
+   {
+    "id": "GLD",
+    "name": "SPDR Gold Shares",
+    "ref": "SPY",
+    "probability_pct": 41,
+    "return_12m_pct": -11.2,
+    "held": false
+   },
+   {
+    "id": "ICLN",
+    "name": "iShares Global Clean Energy ETF",
+    "ref": "SPY",
+    "probability_pct": 40,
+    "return_12m_pct": -2.2,
+    "held": false
+   },
+   {
+    "id": "REMX",
+    "name": "VanEck Rare Earth and Strategic Metals ETF",
+    "ref": "SPY",
+    "probability_pct": 39,
+    "return_12m_pct": -30.0,
+    "held": false
+   },
+   {
+    "id": "KRE",
+    "name": "SPDR S&P Regional Banking ETF",
+    "ref": "SPY",
+    "probability_pct": 38,
+    "return_12m_pct": -0.6,
+    "held": false
+   },
+   {
+    "id": "SLV",
+    "name": "iShares Silver Trust",
+    "ref": "SPY",
+    "probability_pct": 38,
+    "return_12m_pct": -33.7,
+    "held": false
+   }
+  ],
+  "new_this_week": 2,
+  "rejected_this_week": 1,
+  "score": {
+   "closed": 0,
+   "hits": 0,
+   "brier": null,
+   "brier_naive": null,
+   "rejected_closed": 0,
+   "rejected_hits": 0,
+   "start": "2026-12-23",
+   "verdict_after_weeks": 52
+  },
+  "cross_section": {
+   "weeks": 0,
+   "ic_claude": null,
+   "ic_momentum": null,
+   "claude_coef_pts": null,
+   "claude_coef_t": null,
+   "top_minus_bottom_pts": null
+  },
+  "shadow": {
+   "since": "2026-12-23",
+   "shadow_pct": 0.0,
+   "claude_top_pct": 0.0,
+   "momentum_top_pct": 0.0,
+   "benchmark_pct": 0.0,
+   "n_active": 2,
+   "top_n": 5
+  },
+  "cards": [
+   {
+    "id": "T001",
+    "status": "active",
+    "instrument": "HYG",
+    "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
+    "ref": "AGG",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.57,
+    "probability_analyst": 0.59,
+    "probability_redteam": 0.55,
+    "title_en": "US high-yield bonds beat the broad bond market as rates rise",
+    "title_nl": "Amerikaanse high-yield obligaties verslaan de brede obligatiemarkt bij stijgende rente",
+    "driver_type": "monetary",
+    "trigger": "The effective fed funds rate rose to 4.14 from 3.88 (D10) and the CBO expects a further rise to 4.5% (N53), while the VIX dropped to 15.68 (D14).",
+    "chain": [
+     {
+      "step": "A hawkish Fed and sticky core inflation keep upward pressure on yields.",
+      "mechanism": "Expected policy rates feed into Treasury yields, and rising yields lower the price of bonds with a long duration.",
+      "precedent": "In 2022 rising policy rates hurt broad investment-grade bond funds badly."
+     },
+     {
+      "step": "The broad bond fund is more sensitive to yields than high yield.",
+      "mechanism": "High-yield bonds have shorter maturities and higher coupons, so a given rise in yields costs less and income offsets more of it.",
+      "precedent": "In 2022 high yield also lost value, but held up somewhat better than long-duration bonds."
+     },
+     {
+      "step": "Calmer markets let the extra coupon income count.",
+      "mechanism": "Lower equity volatility usually goes with stable or tighter credit spreads, so the income advantage is not lost to price declines.",
+      "precedent": "After earlier volatility spikes faded, high yield typically recovered relative to government bonds."
+     }
+    ],
+    "priced_in": "Only partly. The fund returned 4.0% over three months against 6.3% for broad US bonds (D06), so it has lagged. The fall in the VIX has already helped, and rising yields with wider spreads are a known concern for 2027 (N39).",
+    "falsified_if": [
+     "The US 10-year yield falls below its 12-month median of 4.54 while credit spreads widen.",
+     "The VIX climbs back above 26.62 and stays there.",
+     "The fund keeps lagging AGG in euro after new Fed hikes."
+    ],
+    "counter_analyst": "Regional bank failures (N59) and wariness about AI debt (N08) could widen spreads. In a growth scare Treasuries would rally and high yield would lag.",
+    "counter": "The rate leg is weaker than it looks: the 10-year yield is 5.03, below 5.17 three months ago (D11), even though the funds rate rose to 4.14 (D10). More hikes can therefore flatten the curve instead of hurting AGG. HYG lagged AGG over three months (4.0% against 6.3%) and over 12 months (3.6% against 5.1%, D06), so the extra coupon has not paid off yet. The Fed path is not a clear edge either: hikes to 4.5% are already a public forecast (N53) and holding steady is an equally cited outcome (N49). Credit risk is building through wider spreads (N39), failed regional banks (N59) and wariness about AI debt (N08). With the VIX already down to 15.68 from 26.62 (D14), most of the relief in spreads is probably behind us. In favour of the thesis: the coupon advantage and lower rate sensitivity win if markets merely stay calm. The UCITS version is a close twin, so tracking is not the problem.",
+    "note": "UCITS: iShares $ High Yield Corp Bond UCITS",
+    "sources": [
+     {
+      "title": "Rising Yields & Wider Spreads Test Bond Investors in 2027 - ETF Database",
+      "summary": "Rising Yields & Wider Spreads Test Bond Investors in 2027    ETF Database",
+      "source": "ETF Database",
+      "date": "2026-12-23",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzlqSk9tejdDb0QtblFDd1B4S082TDRrREtCZmZ6WGR2Tkc4SU4ybDVfLUZMUTdIbllCYV9YNGVVTzdzN2tXTUVmUHNkN1NTazM5a3FXSi1YVTNiT1JhTVhkZjdqWng3aG1vS1dkWFlWSG1FUmpOSWVHLUh6ZXNYVVVMNkN5bjdiRGRjRHpQZ2laRDFKUy01R0p3?oc=5",
+      "feed": "News - Treasury yields and credit",
+      "nid": "N39"
+     },
+     {
+      "title": "Federal Reserve may hike 75 bps or hold steady in H1 2027 as conditions evolve while doves replace hawks on FOMC - Kitco",
+      "summary": "",
+      "source": "Kitco",
+      "date": "2026-12-22",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMlI0TjB4N21Zb2ZETDRTQmYtSmhnVmFGREZHUjNzamM5aDBmWkNHMGVzVVJxbXlIR21aTDJSZFVnM3NIT0ZFZjBMSEVEZ2p6U1o3emJvOVliVl9mWWw2R0N0UjlLa3BFaTQwWTNzYjkzeFFMNTNXVVVpcjlkT09jRmNkb09xOG9Fd1d2Yk5wekNBS2JsMXFXNndTNzJKV2c0aDZxekR4bjI0anUyUG55UGFsSXBRSEdvZlE?oc=5",
+      "feed": "News - Fed and rates",
+      "nid": "N49"
+     },
+     {
+      "title": "U.S. Congressional Budget Office Raises Growth and Inflation Forecasts, Expects Federal Reserve to Hike to 4.5% in Q2 2027 - BigGo Finance",
+      "summary": "",
+      "source": "BigGo Finance",
+      "date": "2026-12-18",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SNlZZZzUzWm9id3M2ZGZiaVFoTktZOVZoS2Q1ZzdXd0trbHE0SEFpZXF6SXZUSjdNZm9uTHFSaHVJNGJYUG1wYXcxNUN4MnNxUk1QSG8zOXF2bkJVTDF4Zlk1eC1CMFppcDM0V1VXSmJTVmN6OGc?oc=5",
+      "feed": "News - fiscal and tariffs",
+      "nid": "N53"
+     },
+     {
+      "what": "US bonds (AGG)",
+      "week_pct": -0.32,
+      "return_3m_pct": 6.3,
+      "return_12m_pct": 5.1,
+      "did": "D06"
+     },
+     {
+      "what": "US federal funds rate (effective)",
+      "date": "2026-12-22",
+      "value": 4.14,
+      "value_1m_ago": 3.88,
+      "value_3m_ago": 3.88,
+      "value_1y_ago": 3.64,
+      "did": "D10"
+     },
+     {
+      "what": "US 10-year Treasury yield",
+      "date": "2026-12-23",
+      "value": 5.03,
+      "value_1m_ago": 4.92,
+      "value_3m_ago": 5.17,
+      "value_1y_ago": 4.18,
+      "did": "D11"
+     },
+     {
+      "what": "VIX (expected US equity volatility)",
+      "latest": 15.68,
+      "1m_ago": 26.62,
+      "3m_ago": 15.18,
+      "12m_ago": 14.0,
+      "median_12m": 17.48,
+      "did": "D14"
+     }
+    ],
+    "created": "2026-12-23",
+    "history": [
+     [
+      "2026-12-23",
+      0.57
+     ]
+    ]
+   },
+   {
+    "id": "T002",
+    "status": "active",
+    "instrument": "QUAL",
+    "name": "iShares MSCI USA Quality Factor ETF",
+    "ref": "SPY",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.535,
+    "probability_analyst": 0.55,
+    "probability_redteam": 0.52,
+    "title_en": "Quality companies beat the S&P 500 as financing gets more expensive",
+    "title_nl": "Kwaliteitsbedrijven verslaan de S&P 500 nu financiering duurder wordt",
+    "driver_type": "style",
+    "trigger": "Lenders are growing wary of AI debt (N08) and regional banks are failing under bad loans (N59) while the Fed raises its policy rate (D10).",
+    "chain": [
+     {
+      "step": "Credit becomes more expensive and more selective.",
+      "mechanism": "Higher policy rates and stressed regional lenders raise the cost of new debt, especially for weaker borrowers.",
+      "precedent": "After the regional bank failures of 2023, investors preferred companies with strong balance sheets."
+     },
+     {
+      "step": "Profitable companies with little debt are less exposed.",
+      "mechanism": "They fund investment from their own cash flow, so higher interest costs take less from their earnings.",
+      "precedent": "Quality stocks have often held up relatively well late in the cycle, when funding costs rise."
+     },
+     {
+      "step": "Guidance in the coming earnings season makes the difference visible.",
+      "mechanism": "Stable margins attract money from indebted and speculative companies, while the fund still takes part in a rising market.",
+      "precedent": "In periods of slowing but positive growth, investors have tended to pay more for earnings certainty."
+     }
+    ],
+    "priced_in": "Partly. The fund gained 3.4% over three months against 1.7% for the S&P 500 fund (D01) and is 7.2% above its 200-day average. The lead is modest compared with minimum volatility, which gained 10.7%.",
+    "falsified_if": [
+     "The fund falls behind SPY in euro over the next three months.",
+     "The Fed signals rate cuts and small caps start to lead clearly.",
+     "Lenders finance AI projects freely again and low-quality stocks lead the rally."
+    ],
+    "counter_analyst": "The fund resembles the index, so the possible lead is small. A continued relief rally would favour the most beaten-down, riskier stocks.",
+    "counter": "QUAL holds large US companies much like the index, so the expected gap is small and close to a coin flip. The lead is recent and thin: 3.4% against 1.7% over three months, but 18.5% against 17.4% over 12 months (D01). The market has just moved to relief: SPY gained 6.06% in a week (D01), the VIX fell to 15.68 from 26.62 (D14) and 69.4% of satellite funds are in an uptrend (D13). Such rebounds tend to favour beaten-down, riskier stocks over quality. The credit stress cited is concentrated in regional banks (N43, N59), which carry little weight in the S&P 500, so avoiding them adds little against this yardstick. If investors want safety, minimum volatility has been the stronger choice, with 10.7% over three months. The UCITS version is a close twin, so tracking is not the main objection.",
+    "note": "UCITS: iShares Edge MSCI USA Quality Factor UCITS",
+    "sources": [
+     {
+      "title": "US growth outlook brightens but risks are mounting - Deloitte",
+      "summary": "US growth outlook brightens but risks are mounting    Deloitte",
+      "source": "Deloitte",
+      "date": "2026-12-18",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenRYbVVidzhLTkVVbXN2VHd4VjY3ZGlZWjBFa0NCQ2xPcEhneHlWZVhud3p2cUVMcWNsdkEzLTlpcmVxREZBbDBkOGFEa0wySEx4YkdoMkdzT3N6NXRnQ19waFNqM3BCdkE1bmczY1pHNVNxQkxoRnpkMk15cERnSklGLTc0ZlZvMzFxeEEtalR1UWF3R0VWNjZCWXFqMUk0VERZWHdpaHplWTdFdmlldQ?oc=5",
+      "feed": "News - jobs and inflation",
+      "nid": "N02"
+     },
+     {
+      "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance - CNBC",
+      "summary": "",
+      "source": "CNBC",
+      "date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX3EtdlpOSGlJRFNkekdIWEFtN3NQUlRpYTJxR1h0a2E4QTZaZ1ZFWWpTbzVZMm9xU0VBMUhLY1JzallSZC1RbGx4RkpKWmtBM2lxYUQwWjh1eXpGcVEtU3Y4ZjhYRVkyX2xaQ0Rfd1E2YlRKd2J3aDVWcWvSAYIBQVVfeXFMT3BMQ0hBQ0RvUTktc19YZGF4TlJUNUV1cjFrd0dOalYyYllQTS1ENWJSeGdpT0lwQktTRFZTeFRsdXl",
+      "feed": "News - AI investment and power",
+      "nid": "N08"
+     },
+     {
+      "title": "US bank stocks endure worst rout in decades as pitfalls multiply - Reuters",
+      "summary": "",
+      "source": "Reuters",
+      "date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVBUTTBmaGh2VWFjSzZMa0VXSzBuRU95YVVkVlJkY0FvbmNDSjl0OTZrYy1LenBFNk0zbGg5cW9OdzJjNTRUWFpqaFZFY253THNxek5GSHcwUFZya2lzeFB6VU5DZDc5cXNlU1pualZ3bzI5UU9IS3BoVmE3bHhXdllfdzBSSGl3M0FkNXYzTXVWSHluR2hHR3c4Rkp3Vk1WV25yR09CODBxS3NCR2hIWA?oc=5",
+      "feed": "News - banks",
+      "nid": "N43"
+     },
+     {
+      "title": "Bad Loans, Hacking Pressures Batter US Regional Banks as Seven Fail This Year - bloomingbit",
+      "summary": "",
+      "source": "bloomingbit",
+      "date": "2026-12-23",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CeUwtV0t6NjJuWWU4alB0WXdDYXRNMktnTEJVUDFNTGtBS2FFSV9nN05waGJYb3I1azk3X1E0dWxsZnNoLTFvN3htVWx2UEN2Mncycw?oc=5",
+      "feed": "News - banks",
+      "nid": "N59"
+     },
+     {
+      "what": "US equity (S&P 500) (SPY)",
+      "week_pct": 6.06,
+      "return_3m_pct": 1.7,
+      "return_12m_pct": 17.4,
+      "did": "D01"
+     },
+     {
+      "what": "US federal funds rate (effective)",
+      "date": "2026-12-22",
+      "value": 4.14,
+      "value_1m_ago": 3.88,
+      "value_3m_ago": 3.88,
+      "value_1y_ago": 3.64,
+      "did": "D10"
+     },
+     {
+      "what": "US 10-year Treasury yield",
+      "date": "2026-12-23",
+      "value": 5.03,
+      "value_1m_ago": 4.92,
+      "value_3m_ago": 5.17,
+      "value_1y_ago": 4.18,
+      "did": "D11"
+     }
+    ],
+    "created": "2026-12-23",
+    "history": [
+     [
+      "2026-12-23",
+      0.535
+     ]
+    ]
+   },
+   {
+    "id": "T003",
+    "status": "rejected",
+    "instrument": "XLE",
+    "name": "Energy Select Sector SPDR Fund",
+    "ref": "SPY",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.49,
+    "probability_analyst": 0.54,
+    "probability_redteam": 0.44,
+    "title_en": "Energy stocks beat the S&P 500 if the Iran conflict persists",
+    "title_nl": "Energieaandelen verslaan de S&P 500 als het Iran-conflict aanhoudt",
+    "driver_type": "geopolitics",
+    "trigger": "New US-Iran fighting lifted oil prices again (N25), with WTI at 81.19 (D19).",
+    "chain": [
+     {
+      "step": "Renewed fighting keeps a supply risk in the oil price.",
+      "mechanism": "Buyers pay for security of supply when production or shipping in the Gulf is threatened.",
+      "precedent": "In 2022 the war in Ukraine kept energy prices elevated for months."
+     },
+     {
+      "step": "US producers earn more without being in the conflict area.",
+      "mechanism": "Their costs are largely fixed in the short term, so a higher oil price flows mostly into cash flow.",
+      "precedent": "In 2022 US energy stocks clearly beat the broad market."
+     },
+     {
+      "step": "Strong cash flow supports dividends and buybacks.",
+      "mechanism": "With bond yields high, investors value cash paid out now more than distant growth.",
+      "precedent": "Energy also led in 2022 while higher rates hurt growth stocks."
+     }
+    ],
+    "priced_in": "A large part. The fund is up 52.3% over 12 months and 4.5% over three months, even though oil fell 14.2% over three months (D19). The stocks already look through some oil weakness, which limits the edge.",
+    "falsified_if": [
+     "A lasting ceasefire between the US and Iran is agreed.",
+     "WTI falls clearly below 81.19 and stays there while the dollar keeps rising.",
+     "The fund lags SPY in euro despite higher oil prices."
+    ],
+    "counter_analyst": "Oil trades 9.4% below its 200-day average (D19) and a strong dollar weighs on demand. More supply from OPEC+ or a peace deal could quickly remove the risk premium.",
+    "counter": "The conflict is old news and largely priced: XLE is up 52.3% over 12 months against 17.4% for SPY (D01). Despite the renewed fighting (N25), WTI is up only 1.3% in a month, down 14.2% over three months and 9.4% below its 200-day average (D19), so the risk premium is shrinking. Energy stocks rose 4.5% over three months while oil fell, which leaves them exposed if they catch down to crude. The dollar index is up 4.9% over three months (D18), a headwind for commodity demand, and the debate about oil without OPEC+ (N57) points to possible extra supply. A ceasefire would hit the fund at once, while further escalation has had fading effect. Copper, down 18.2% over three months (D21), also hints at softer industrial demand. The UCITS version is a close twin, so the objection is the price already paid, not tracking.",
+    "note": "UCITS: iShares S&P 500 Energy Sector UCITS",
+    "sources": [
+     {
+      "title": "Iran war impact on global oil markets - Oil & Gas Journal",
+      "summary": "Iran war impact on global oil markets    Oil & Gas Journal",
+      "source": "Oil & Gas Journal",
+      "date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1UVDNzMnV4NzBqQXJ4NUM4OTBKQlJSdnlOQjdGbXlSZkJSMDBvQkJITkgydndPR1ZPZTZPeEpmTjI?oc=5",
+      "feed": "News - energy",
+      "nid": "N09"
+     },
+     {
+      "title": "US Pain at the Pump Worsens After More US-Iran Fighting Lifts Oil Prices - EnergyNow.com",
+      "summary": "",
+      "source": "EnergyNow.com",
+      "date": "2026-12-22",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY0lMbnZ0dUdpSkN1VTNPZm5TMlNLVVBsTkVrRUE3TUhPdE9McXlEWGp0Tkpsc3d2S1I3dF95QkFhTHFKMldlRXNSWmJqR2hpYjNOOXlGcHBZS09qdy0zSHg3bGM2bWpXSXNGdUNOWnpLT0hpRVRCajRBR0NQRlhDTU53MzlYZk5hcS14QnM3YzJXazhTLVlTQkc4eTBKcVhFSUZzUy1n?oc=5",
+      "feed": "News - energy",
+      "nid": "N25"
+     },
+     {
+      "title": "The Iran War and an emerging regional order - Atlantic Council",
+      "summary": "The Iran War and an emerging regional order    Atlantic Council",
+      "source": "Atlantic Council",
+      "date": "2026-12-23",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUdrMmozZ1U1aWd5NV96OXBrUFBLYlV4aW1KMzM3UE5EYW9JSUdkdXdMUWlVSVp3Y2IzdFJZZlp4aXZTQkhDQmFwWnNIV2hJdUlPeWh2ZUNmc0JTem9mRE1XWS00bnFRRGFFd0lSYVBCNjFkU1BOOWoyejhBTWVQZHo3TGJPOVI4SHNGSTQ1Xy1ISDJqU3lYZHdQTVM1WHo5Rm55cGE5SFZueGYwWFE?oc=5",
+      "feed": "News - defence and industry",
+      "nid": "N45"
+     },
+     {
+      "what": "US dollar index (DXY)",
+      "latest": 106.22,
+      "change_1m_pct": 1.8,
+      "change_3m_pct": 4.9,
+      "change_12m_pct": 8.5,
+      "vs_200d_avg_pct": 5.4,
+      "did": "D18"
+     },
+     {
+      "what": "WTI crude oil (USD)",
+      "latest": 81.19,
+      "change_1m_pct": 1.3,
+      "change_3m_pct": -14.2,
+      "change_12m_pct": 39.1,
+      "vs_200d_avg_pct": -9.4,
+      "did": "D19"
+     }
+    ],
+    "created": "2026-12-23",
+    "history": [
+     [
+      "2026-12-23",
+      0.49
+     ]
+    ]
+   }
+  ],
+  "view_sources": [
+   {
+    "title": "US growth outlook brightens but risks are mounting - Deloitte",
+    "summary": "US growth outlook brightens but risks are mounting    Deloitte",
+    "source": "Deloitte",
+    "date": "2026-12-18",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenRYbVVidzhLTkVVbXN2VHd4VjY3ZGlZWjBFa0NCQ2xPcEhneHlWZVhud3p2cUVMcWNsdkEzLTlpcmVxREZBbDBkOGFEa0wySEx4YkdoMkdzT3N6NXRnQ19waFNqM3BCdkE1bmczY1pHNVNxQkxoRnpkMk15cERnSklGLTc0ZlZvMzFxeEEtalR1UWF3R0VWNjZCWXFqMUk0VERZWHdpaHplWTdFdmlldQ?oc=5",
+    "feed": "News - jobs and inflation",
+    "nid": "N02"
+   },
+   {
+    "title": "US PCE inflation slows in November but core pressures remain elevated - ColoradoBiz",
+    "summary": "",
+    "source": "ColoradoBiz",
+    "date": "2026-12-23",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON1c1ZWtaTVpBcWprUmxHRjRtcklxSDNTSXFtMXgzMVE1RU13bDA2ME1CVmZ5NlZMQkRWdEFlUlFlWXg3V2R5cEwzcUFlclZDbGlUMmNMOGVtc01KS0I3ZkkwRF9CWFJyMEh0TGN6M2hwMkwxaXBib0R0OWdNOXVLaENBdEEyLW9NNHp4eFg1TVFnN25ybW02M2xB?oc=5",
+    "feed": "News - consumer and housing",
+    "nid": "N03"
+   },
+   {
+    "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report? - Nasdaq",
+    "summary": "",
+    "source": "Nasdaq",
+    "date": "2026-12-18",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUmZZN041SEJEeVlZcU1Oc3d5U2FYdzVuaDA5bVpjTk1VVlAwLXQ3SjM2ZURJOEZZWjI0RkZEcm9NUXpQcU5KNl8zSTlxRXpoRllQbHc2bUprVVJqV2lCdmxYR2RHOWRtaks1b3hGc0VmaFR1NGZ2cVVHUEplWmp0aGtnVnBhdm14VVItZ3FsWEVjNjhsUmhfbmJob2tOQQ?oc=5",
+    "feed": "News - earnings",
+    "nid": "N04"
+   },
+   {
+    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance - CNBC",
+    "summary": "",
+    "source": "CNBC",
+    "date": "2026-12-17",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX3EtdlpOSGlJRFNkekdIWEFtN3NQUlRpYTJxR1h0a2E4QTZaZ1ZFWWpTbzVZMm9xU0VBMUhLY1JzallSZC1RbGx4RkpKWmtBM2lxYUQwWjh1eXpGcVEtU3Y4ZjhYRVkyX2xaQ0Rfd1E2YlRKd2J3aDVWcWvSAYIBQVVfeXFMT3BMQ0hBQ0RvUTktc19YZGF4TlJUNUV1cjFrd0dOalYyYllQTS1ENWJSeGdpT0lwQktTRFZTeFRsdXl",
+    "feed": "News - AI investment and power",
+    "nid": "N08"
+   },
+   {
+    "title": "Iran war impact on global oil markets - Oil & Gas Journal",
+    "summary": "Iran war impact on global oil markets    Oil & Gas Journal",
+    "source": "Oil & Gas Journal",
+    "date": "2026-12-17",
+    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1UVDNzMnV4NzBqQXJ4NUM4OTBKQlJSdnlOQjdGbXlSZkJSMDBvQkJITkgydndPR1ZPZTZPeEpmTjI?oc=5",
+    "feed": "News - energy",
+    "nid": "N09"
+   },
+   {
+    "title": "Gold, Silver, Copper, Uranium in 2027 — 12 Execs on Why They're Bullish - Nasdaq",
+    "summary": "",
+    "source": "Nasdaq",
+    "date": "2026-12-17",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVZCYzdIbHlIYlBPeDVrYUNZT0RqcThKQmFJNjJCdm4wRkFTeC1LR2RhLThwMUJYMFdpSFAwMmJzblo4Z0twSzQ5UVF6dEthdWxJZ3B0YnN5MlFkenFqTnBlcVBudzlFNUFNb3g2LUNkaW9LYzZrQjY2aWFZaWt2WklTajlWZ1dOZ1R6N2xUcVRxbF9EclE?oc=5",
+    "feed": "News - metals and mining",
+    "nid": "N10"
+   },
+   {
+    "title": "FOMC recap Hawkish statement and projections hesitant Powell - Forex.com",
+    "summary": "",
+    "source": "Forex.com",
+    "date": "2026-12-17",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbS1peWVHTkM0X1NkWUJ5UU9pSVJ2Q3NPRldkX1lUb2NVNGE5N2h5YzRMRmNmekxLN2xmWXc3ejA3N0p1b0NEMXlOc1JfZnVPcVFsVXAwdVFES0VMOTRsUTNYbU9TTWcwWVA4S2NxRjVJNEdDLTlWSUNnTGdPZFRxSEdWWTFTUWhBQUtmbTV2NjBwODJnX0ROOXh5SE9FaGhCSWRyOGlFWQ?oc=5",
+    "feed": "News - Fed and rates",
+    "nid": "N17"
+   },
+   {
+    "title": "3 AI Infrastructure Stocks Retail Investors Are Watching Beyond Nvidia - Webull",
+    "summary": "",
+    "source": "Webull",
+    "date": "2026-12-18",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNQTBtSkQtRllMMjRsRExvNkxLel9JaWswVW5NS0pqN0FQWURVeEU3SUtMLWxySV9qdlVaVkxoT2pscTZYenptSHF4NnJ3UXdYWFZ6T1pfbTg?oc=5",
+    "feed": "News - AI investment and power",
+    "nid": "N24"
+   },
+   {
+    "title": "US Pain at the Pump Worsens After More US-Iran Fighting Lifts Oil Prices - EnergyNow.com",
+    "summary": "",
+    "source": "EnergyNow.com",
+    "date": "2026-12-22",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY0lMbnZ0dUdpSkN1VTNPZm5TMlNLVVBsTkVrRUE3TUhPdE9McXlEWGp0Tkpsc3d2S1I3dF95QkFhTHFKMldlRXNSWmJqR2hpYjNOOXlGcHBZS09qdy0zSHg3bGM2bWpXSXNGdUNOWnpLT0hpRVRCajRBR0NQRlhDTU53MzlYZk5hcS14QnM3YzJXazhTLVlTQkc4eTBKcVhFSUZzUy1n?oc=5",
+    "feed": "News - energy",
+    "nid": "N25"
+   },
+   {
+    "title": "Market experts tip gold, copper and uranium stocks for 2027 - NT News",
+    "summary": "",
+    "source": "NT News",
+    "date": "2026-12-21",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOb0hrbE8xclJlZ0wzZVctdkZDeV9iQVV4bmFTbXJMSnB0R1dGaVJSSkRqZ1dSSlZoWnlCbS1ZTUtlNzc5RERiSDBWMXlrLW9uMXZvM1QxOU9TNEhhZ3BKYUdibDVCUzBrN2ZtVzJEV1dkSEJ5RkNfZnY5eXA3VTYtUjhwNkhubTlUeXJhTmVTRHhsckJxdzlhZmF0bVZrR1JNazN2X2RmU3JPSWhoYS14eDNvX3BwdGw4TEhfV05Ub2F",
+    "feed": "News - metals and mining",
+    "nid": "N26"
+   },
+   {
+    "title": "Wealth Effect: The Top 10% Is Carrying the Economy. Hope They Stay Happy - Housing Notes by Jonathan Miller",
+    "summary": "",
+    "source": "Housing Notes by Jonathan Miller",
+    "date": "2026-12-17",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01OGYzM1NBZ1MyaUNOZER4enMxdFpxNFRiZ01iZHZyaUNLU2lKeTU1ZGpkSU03ZFlHMG1zcGhUd2Jhc0UtY000WldTWUlVOHZaSVVtc3hrSVprM0xYVDhUbFNqRFhrdnFGWW9peXJ0OXA?oc=5",
+    "feed": "News - consumer and housing",
+    "nid": "N35"
+   },
+   {
+    "title": "US bank stocks endure worst rout in decades as pitfalls multiply - Reuters",
+    "summary": "",
+    "source": "Reuters",
+    "date": "2026-12-17",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVBUTTBmaGh2VWFjSzZMa0VXSzBuRU95YVVkVlJkY0FvbmNDSjl0OTZrYy1LenBFNk0zbGg5cW9OdzJjNTRUWFpqaFZFY253THNxek5GSHcwUFZya2lzeFB6VU5DZDc5cXNlU1pualZ3bzI5UU9IS3BoVmE3bHhXdllfdzBSSGl3M0FkNXYzTXVWSHluR2hHR3c4Rkp3Vk1WV25yR09CODBxS3NCR2hIWA?oc=5",
+    "feed": "News - banks",
+    "nid": "N43"
+   },
+   {
+    "title": "Tech stock sentiment hits lowest levels since dot-com crash - Yahoo Finance",
+    "summary": "",
+    "source": "Yahoo Finance",
+    "date": "2026-12-17",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUDFtYkhaQ0JPX2thVE1EYUl4ZDItb0RXZzNJYWZDNkpNMEJGYzBMS1ZYTGRNSkNObTlPeU9sb3FVdHdWcEhiQXRYNmdyY1N2amlWTFA3SkZnel9BVFJsVU1yejZMUElidHFHdXZPeE5zczc4N0N2VlpjTHdFcFFhYVhlLUtUb1J5aFhkVDEwSHBNcTM2T19mblU1UGtQUQ?oc=5",
+    "feed": "News - sector rotation",
+    "nid": "N46"
+   },
+   {
+    "title": "Federal Reserve may hike 75 bps or hold steady in H1 2027 as conditions evolve while doves replace hawks on FOMC - Kitco",
+    "summary": "",
+    "source": "Kitco",
+    "date": "2026-12-22",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMlI0TjB4N21Zb2ZETDRTQmYtSmhnVmFGREZHUjNzamM5aDBmWkNHMGVzVVJxbXlIR21aTDJSZFVnM3NIT0ZFZjBMSEVEZ2p6U1o3emJvOVliVl9mWWw2R0N0UjlLa3BFaTQwWTNzYjkzeFFMNTNXVVVpcjlkT09jRmNkb09xOG9Fd1d2Yk5wekNBS2JsMXFXNndTNzJKV2c0aDZxekR4bjI0anUyUG55UGFsSXBRSEdvZlE?oc=5",
+    "feed": "News - Fed and rates",
+    "nid": "N49"
+   },
+   {
+    "title": "The housing slump is even worse than it looks - Curzio Research",
+    "summary": "The housing slump is even worse than it looks    Curzio Research",
+    "source": "Curzio Research",
+    "date": "2026-12-18",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRlBmcC1mc0NsM1l5WU02WnluMHJHdFdpRi1yWlVSSzllODhMazl6TmtkVFVyVHczQUxQSHIzaVFSNTJtTXlJdG9UNjltMmFzTFh6QWM2T0xHRU0zc09pc012Rzlmc0V0T2ljQVduYUY0RHRDRlhyTVgzV3IweV93eHU4WQ?oc=5",
+    "feed": "News - consumer and housing",
+    "nid": "N51"
+   },
+   {
+    "title": "U.S. Congressional Budget Office Raises Growth and Inflation Forecasts, Expects Federal Reserve to Hike to 4.5% in Q2 2027 - BigGo Finance",
+    "summary": "",
+    "source": "BigGo Finance",
+    "date": "2026-12-18",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SNlZZZzUzWm9id3M2ZGZiaVFoTktZOVZoS2Q1ZzdXd0trbHE0SEFpZXF6SXZUSjdNZm9uTHFSaHVJNGJYUG1wYXcxNUN4MnNxUk1QSG8zOXF2bkJVTDF4Zlk1eC1CMFppcDM0V1VXSmJTVmN6OGc?oc=5",
+    "feed": "News - fiscal and tariffs",
+    "nid": "N53"
+   },
+   {
+    "title": "Daily: Relief rally - UBS",
+    "summary": "Daily: Relief rally    UBS",
+    "source": "UBS",
+    "date": "2026-12-18",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTUxFSVptN09EaGM2UTJDUUhpUUZMYTkyT01TYUZwRVEydWlEVjZWMkstRG5kX0pfelFlcEZnMFFYRlBKZ0VDZXRQaV9CX0ROM2dmXzJDWF91MEdmNFRJb2E4SmtEUnRfeGtPbzdIRGZ2VTl2QnJHSzVaejBsdVFfNVJVSUVmWlVjUjlNWi1wSTRCcTV5NElzYkpQQ0Z6ZHVGV2xMZ1M3R2c2bndDRjZWWUF3SmVvWXZ6eGlDTmFjTQ?",
+    "feed": "News - Treasury yields and credit",
+    "nid": "N55"
+   },
+   {
+    "title": "Bad Loans, Hacking Pressures Batter US Regional Banks as Seven Fail This Year - bloomingbit",
+    "summary": "",
+    "source": "bloomingbit",
+    "date": "2026-12-23",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CeUwtV0t6NjJuWWU4alB0WXdDYXRNMktnTEJVUDFNTGtBS2FFSV9nN05waGJYb3I1azk3X1E0dWxsZnNoLTFvN3htVWx2UEN2Mncycw?oc=5",
+    "feed": "News - banks",
+    "nid": "N59"
+   }
+  ]
+ }
+}
