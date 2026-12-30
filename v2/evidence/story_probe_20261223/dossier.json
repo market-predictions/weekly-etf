@@ -1,0 +1,83 @@
+{
+ "stories": {
+  "T001": {
+   "opened": "2026-12-23",
+   "kind": "thesis",
+   "last_told": "2026-12-23",
+   "last_status": "new",
+   "last_text_en": "The Fed funds rate rose from 3.88 to 4.14. The CBO expects 4.5% [N53]. High-yield corporate bonds (HYG) have shorter maturities and higher coupons. They could therefore beat broad bonds (AGG), if markets stay calm. Probability: 57% over 3 months. Not held in the portfolio; no specific UCITS fund is given. The dollar can change the return in euros.",
+   "last_text_nl": "De Fed-rente steeg van 3,88 naar 4,14. Het CBO verwacht 4,5% [N53]. Hoogrentende bedrijfsobligaties (HYG) hebben kortere looptijden en hogere coupons. Daardoor zouden ze brede obligaties (AGG) kunnen verslaan, als de markt rustig blijft. Kans: 57% over 3 maanden. Niet in portefeuille; een specifiek UCITS-fonds is niet opgegeven. De dollar kan het eurorendement veranderen.",
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "status": "new"
+    }
+   ],
+   "card": {
+    "id": "T001",
+    "instrument": "HYG",
+    "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.57,
+    "title_en": "US high-yield bonds beat the broad bond market as rates rise",
+    "title_nl": "Amerikaanse high-yield obligaties verslaan de brede obligatiemarkt bij stijgende rente",
+    "created": "2026-12-23"
+   },
+   "last": {
+    "date": "2026-12-23",
+    "stage": "active",
+    "rank": null,
+    "trend_up": null,
+    "recheck": 0.57
+   }
+  },
+  "T002": {
+   "opened": "2026-12-23",
+   "kind": "thesis",
+   "last_told": "2026-12-23",
+   "last_status": "new",
+   "last_text_en": "Lenders are growing wary of AI debt [N08] and regional banks are failing under bad loans [N59]. Costlier financing could favour profitable companies with little debt. The quality fund QUAL could then beat the S&P 500 (SPY). Probability: 53.5% over 3 months. Not held in the portfolio. European twin: iShares Edge MSCI USA Quality Factor UCITS. For euro investors, the dollar matters too.",
+   "last_text_nl": "Geldschieters worden voorzichtiger met AI-schuld [N08] en regionale banken vallen om door slechte leningen [N59]. Duurdere financiering zou winstgevende bedrijven met weinig schuld kunnen bevoordelen. Dan zou kwaliteitsfonds QUAL de S&P 500 (SPY) kunnen verslaan. Kans: 53,5% over 3 maanden. Niet in portefeuille. Europese tweeling: iShares Edge MSCI USA Quality Factor UCITS. Voor eurobeleggers telt de dollar mee.",
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "status": "new"
+    }
+   ],
+   "card": {
+    "id": "T002",
+    "instrument": "QUAL",
+    "name": "iShares MSCI USA Quality Factor ETF",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.535,
+    "title_en": "Quality companies beat the S&P 500 as financing gets more expensive",
+    "title_nl": "Kwaliteitsbedrijven verslaan de S&P 500 nu financiering duurder wordt",
+    "created": "2026-12-23"
+   },
+   "last": {
+    "date": "2026-12-23",
+    "stage": "active",
+    "rank": 15,
+    "trend_up": null,
+    "recheck": 0.535
+   }
+  },
+  "driver:monetary": {
+   "opened": "2026-12-23",
+   "kind": "driver",
+   "last_told": "2026-12-23",
+   "last_status": "driver",
+   "last_text_en": "The Fed funds rate rose to 4.14 after a meeting described as hawkish [N17]. The 10-year yield is 5.03, the 30-year 5.426. The CBO expects a 4.5% policy rate [N53]. This could hurt housing, heavily indebted companies and long-duration bonds. Investors in short-term paper could benefit. For euro investors, the dollar matters too. No specific UCITS fund is given.",
+   "last_text_nl": "De Fed-rente steeg naar 4,14 na een als streng omschreven vergadering [N17]. De 10-jaarsrente staat op 5,03, de 30-jaarsrente op 5,426. Het CBO verwacht 4,5% beleidsrente [N53]. Dit zou woningmarkt, bedrijven met veel schuld en langlopende obligaties kunnen raken. Beleggers in kortlopend papier zouden kunnen profiteren. Voor eurobeleggers telt ook de dollar. Een specifiek UCITS-fonds is niet opgegeven.",
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "status": "driver"
+    }
+   ],
+   "title_en": "The Fed is hiking again and long yields stay high"
+  }
+ }
+}

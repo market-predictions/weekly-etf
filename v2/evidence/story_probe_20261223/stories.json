@@ -1,0 +1,76 @@
+{
+ "2026-12-23": {
+  "available": true,
+  "quiet": [],
+  "stories": [
+   {
+    "key": "T001",
+    "status": "new",
+    "rejected": false,
+    "instrument": "HYG",
+    "held": false,
+    "probability": 0.57,
+    "horizon": "3m",
+    "direction": "up",
+    "nl": {
+     "title": "Kunnen junkobligaties de brede obligatiemarkt verslaan?",
+     "text": "De Fed-rente steeg van 3,88 naar 4,14. Het CBO verwacht 4,5% [N53]. Hoogrentende bedrijfsobligaties (HYG) hebben kortere looptijden en hogere coupons. Daardoor zouden ze brede obligaties (AGG) kunnen verslaan, als de markt rustig blijft. Kans: 57% over 3 maanden. Niet in portefeuille; een specifiek UCITS-fonds is niet opgegeven. De dollar kan het eurorendement veranderen.",
+     "counter": "HYG bleef over drie maanden al achter: 4,0% tegen 6,3% voor brede obligaties.",
+     "wrong_if": "De VIX klimt weer boven 26,62 en blijft daar."
+    },
+    "en": {
+     "title": "Can high-yield bonds beat the broad market?",
+     "text": "The Fed funds rate rose from 3.88 to 4.14. The CBO expects 4.5% [N53]. High-yield corporate bonds (HYG) have shorter maturities and higher coupons. They could therefore beat broad bonds (AGG), if markets stay calm. Probability: 57% over 3 months. Not held in the portfolio; no specific UCITS fund is given. The dollar can change the return in euros.",
+     "counter": "HYG already lagged over three months: 4.0% against 6.3% for broad bonds.",
+     "wrong_if": "The VIX climbs back above 26.62 and stays there."
+    }
+   },
+   {
+    "key": "T002",
+    "status": "new",
+    "rejected": false,
+    "instrument": "QUAL",
+    "held": false,
+    "probability": 0.535,
+    "horizon": "3m",
+    "direction": "up",
+    "nl": {
+     "title": "Kwaliteitsaandelen als lenen duurder wordt",
+     "text": "Geldschieters worden voorzichtiger met AI-schuld [N08] en regionale banken vallen om door slechte leningen [N59]. Duurdere financiering zou winstgevende bedrijven met weinig schuld kunnen bevoordelen. Dan zou kwaliteitsfonds QUAL de S&P 500 (SPY) kunnen verslaan. Kans: 53,5% over 3 maanden. Niet in portefeuille. Europese tweeling: iShares Edge MSCI USA Quality Factor UCITS. Voor eurobeleggers telt de dollar mee.",
+     "counter": "QUAL lijkt sterk op de index: het verwachte verschil is klein, bijna kop-of-munt.",
+     "wrong_if": "QUAL blijft in euro de komende drie maanden achter bij SPY."
+    },
+    "en": {
+     "title": "Quality stocks as borrowing gets more expensive",
+     "text": "Lenders are growing wary of AI debt [N08] and regional banks are failing under bad loans [N59]. Costlier financing could favour profitable companies with little debt. The quality fund QUAL could then beat the S&P 500 (SPY). Probability: 53.5% over 3 months. Not held in the portfolio. European twin: iShares Edge MSCI USA Quality Factor UCITS. For euro investors, the dollar matters too.",
+     "counter": "QUAL closely resembles the index: the expected gap is small, near a coin flip.",
+     "wrong_if": "QUAL falls behind SPY in euros over the next three months."
+    }
+   },
+   {
+    "key": "driver:monetary",
+    "status": "driver",
+    "rejected": false,
+    "instrument": null,
+    "held": false,
+    "probability": null,
+    "horizon": null,
+    "direction": null,
+    "nl": {
+     "title": "Fed verhoogt weer, lange rente blijft hoog",
+     "text": "De Fed-rente steeg naar 4,14 na een als streng omschreven vergadering [N17]. De 10-jaarsrente staat op 5,03, de 30-jaarsrente op 5,426. Het CBO verwacht 4,5% beleidsrente [N53]. Dit zou woningmarkt, bedrijven met veel schuld en langlopende obligaties kunnen raken. Beleggers in kortlopend papier zouden kunnen profiteren. Voor eurobeleggers telt ook de dollar. Een specifiek UCITS-fonds is niet opgegeven.",
+     "counter": "De totale PCE-inflatie koelt af [N03], dus verdere verhogingen kunnen uitblijven.",
+     "wrong_if": "Kerninflatie of banen verzwakken duidelijk en de 10-jaarsrente zakt onder 4,54."
+    },
+    "en": {
+     "title": "Fed hikes again, long yields stay high",
+     "text": "The Fed funds rate rose to 4.14 after a meeting described as hawkish [N17]. The 10-year yield is 5.03, the 30-year 5.426. The CBO expects a 4.5% policy rate [N53]. This could hurt housing, heavily indebted companies and long-duration bonds. Investors in short-term paper could benefit. For euro investors, the dollar matters too. No specific UCITS fund is given.",
+     "counter": "Headline PCE inflation is slowing [N03], so further hikes may not come.",
+     "wrong_if": "Core inflation or payrolls weaken clearly and the 10-year yield drops below 4.54."
+    }
+   }
+  ],
+  "problems": [],
+  "source": "ai:claude-sonnet:attempt1"
+ }
+}
