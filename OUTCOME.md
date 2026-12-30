@@ -14,6 +14,7 @@
 **Status:** laatste run van `.github/workflows/weekly.yml`; verzendmodus in `v2/delivery.yml` (nu: trial, alleen de eigenaar).
 
 ## Besluiten
+- 2026-12-30 — Verhalen van de week (alleen informatie; eigenaar: "goede lengte en toon, laten we beginnen met 3, voor alle vier, maar kijk goed naar de differentiatie"). Max. 3 korte verhalen bij de Kansenradar; hoek voor dit rapport: Amerikaanse cyclus en sectorrotatie, altijd met de UCITS-variant. Status door code (nieuw/sterker/zwakker/afgesloten), dossier in `v2/state/stories.json`, geschreven door Sonnet nadat de kansen vastliggen (geen extra Opus-aanroep, geen terugkoppeling naar de radar). Proef op echte data: `v2/evidence/story_probe_20261223/`.
 - 2026-12-17 — Kansenradar ingebouwd (alleen informatie; eigenaar: "Bouw hem alvast ... in alle 4"). Eigen verhaal voor ETF US: de Amerikaanse cyclus en sectorrotatie; maatstaf SPY voor aandelen en grondstoffen, AGG voor obligaties; regime = Amerikaanse groei × inflatie. Elke week een kans per satellietfonds (4 weken) en max. 2 theses met UCITS-variant; eigen thema's zijn input voor Claude in plaats van een tabel. Vooraf vastgelegd in `v2/thesis.yml`, eerste oordeel na 52 weken.
 - 2026-11-15 — Overgestapt op het outcome-first model (control-plane). Oudere plan-, status- en controledocumenten in deze repo zijn niet meer leidend.
 - 2026-11-15 — Actief project, niet dormant.

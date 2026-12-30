@@ -156,7 +156,8 @@ def radar_context(d: str, facts: dict, prices: Prices, sc: dict, uni_by: dict, h
         cpi = (facts.get("macro") or {}).get("us_inflation") or {}
         known = bool(cpi.get("available")) and cpi.get("value") is not None and cpi.get("value_3m_ago") is not None
         infl = known and cpi["value"] > cpi["value_3m_ago"]
-        return (f"growth_{'up' if growth else 'down'}_inflation_{'up' if infl else 'down'}",
+        # Without a CPI reading the regime does not pretend to know inflation (review 2026-12-30).
+        return (f"growth_{'up' if growth else 'down'}_inflation_{('up' if infl else 'down') if known else 'unknown'}",
                 {"spy_trend": "up" if sc["benchmark_trend_up"] else "down", "breadth_pct": sc["breadth_pct"], "us_cpi": cpi.get("value"),
                  "us_cpi_3m_ago": cpi.get("value_3m_ago"), "inflation_known": known})
 
@@ -270,10 +271,18 @@ def main() -> None:
     append_csv("radar_log.csv", [dict(x, date=d) for x in facts["radar"]["log"]])  # radar candidates per week, for the 13-week forward check
     try:  # Kansenradar (information only): a failure here never blocks the report
         from v2 import thesis as TH
-        facts["theses"] = TH.run(d, radar_context(d, facts, prices, sc, uni_by, set(hold_after)), STATE, out_dir=out)
+        ctx = radar_context(d, facts, prices, sc, uni_by, set(hold_after))
+        facts["theses"] = TH.run(d, ctx, STATE, out_dir=out)
     except Exception as exc:
+        ctx = {"instruments": []}
         facts["theses"] = {"available": False, "error": f"{type(exc).__name__}: {str(exc)[:200]}"}
     print("THESES " + json.dumps({k: facts["theses"].get(k) for k in ("source", "new_this_week", "problems", "error")}, ensure_ascii=False))
+    try:  # Stories of the week (information only), written after the probabilities are fixed; never blocks the report
+        from v2 import stories as SR
+        facts["stories"] = SR.run(d, facts, {i["id"]: {k: v for k, v in i.items() if k not in ("id", "name")} for i in ctx["instruments"]}, STATE)
+    except Exception as exc:
+        facts["stories"] = {"available": False, "problems": [f"{type(exc).__name__}: {str(exc)[:200]}"]}
+    print("STORIES " + json.dumps({k: facts["stories"].get(k) for k in ("available", "source", "problems")}, ensure_ascii=False), flush=True)
     (out / "facts.json").write_text(json.dumps(facts, indent=1, ensure_ascii=False))
     commentary = N.narrate(facts)
     (out / "commentary.json").write_text(json.dumps(commentary, indent=1, ensure_ascii=False))

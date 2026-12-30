@@ -91,13 +91,24 @@ def _treasury(key: str, start: date) -> list[tuple[str, float]]:
     return sorted(x for x in out if x[0] >= start.isoformat())
 
 
+def _is_num(v) -> bool:
+    try:
+        float(v)
+        return True
+    except (TypeError, ValueError):
+        return False
+
+
 def _bls(key: str, start: date) -> list[tuple[str, float]]:
     """CPI index from the BLS public API (no key); returns year-on-year % per month."""
     r = requests.post("https://api.bls.gov/publicAPI/v2/timeseries/data/",
                       json={"seriesid": [key], "startyear": str(start.year - 1), "endyear": str(date.today().year)}, headers=UA, timeout=30)
     r.raise_for_status()
     rows = r.json()["Results"]["series"][0]["data"]
-    lvl = {f"{x['year']}-{x['period'][1:]}": float(x["value"]) for x in rows if x["period"].startswith("M") and x["period"] != "M13"}
+    # BLS marks a month it did not publish with "-" (the October 2025 CPI was never collected); skip it instead of
+    # failing the whole series, which left US inflation "not available" in every report (review 2026-12-30).
+    lvl = {f"{x['year']}-{x['period'][1:]}": float(x["value"]) for x in rows
+           if x["period"].startswith("M") and x["period"] != "M13" and _is_num(x.get("value"))}
     out = []
     for k, v in lvl.items():
         y, m = k.split("-")

@@ -11,6 +11,7 @@ import re
 from datetime import date
 from pathlib import Path
 
+from v2 import stories as S
 from v2 import thesis as TH
 
 ROOT = Path(__file__).resolve().parent
@@ -57,6 +58,7 @@ T = {
     "chart_title": {"en": "Value of €100 invested on", "nl": "Waarde van €100 belegd op"},
     "portfolio": {"en": "Portfolio", "nl": "Portefeuille"},
     "positions": {"en": "Positions after this week's trades", "nl": "Posities na de transacties van deze week"},
+    "positions_now": {"en": "Positions this week", "nl": "Posities deze week"},  # weeks without trades (review 2026-12-30)
     "role": {"en": "Role", "nl": "Rol"}, "weight": {"en": "Weight", "nl": "Gewicht"},
     "w1": {"en": "1 wk", "nl": "1 wk"}, "m3": {"en": "3 mo", "nl": "3 mnd"}, "m6": {"en": "6 mo", "nl": "6 mnd"}, "m12": {"en": "12 mo", "nl": "12 mnd"},
     "trend": {"en": "Trend", "nl": "Trend"}, "rank": {"en": "Rank", "nl": "Rang"}, "score": {"en": "Score", "nl": "Score"},
@@ -207,7 +209,7 @@ def decisions_table(f, c, lang):
     texts = {x.get("id"): x.get("text", "") for x in c.get("trades", []) if isinstance(x, dict)}
     rows = []
     for tr in f["trades"]:
-        rows.append(f'<tr><td><span class="tag {tr["side"]}">{t(tr["side"], lang)}</span></td><td><b>{e(tr["id"])}</b><div class="sub">{e(short_name(tr["name"]))}</div></td>'
+        rows.append(f'<tr><td><span class="tag {tr["side"]}">{t(tr["side"], lang)}</span></td><td><b>{e(tr["id"])}</b> <span class="sub-inline">{e(short_name(tr["name"]))}</span></td>'
                     f'<td class="num">{eur(tr["amount_eur"], lang)}</td><td>{e(texts.get(tr["id"], ""))}</td></tr>')
     if f["deferred"]:  # one compact row: planned changes follow in later weeks
         ids = ", ".join(f'{x["id"]} ({("koop" if x["kind"] == "entry" else "verkoop") if lang == "nl" else ("buy" if x["kind"] == "entry" else "sell")})' for x in f["deferred"])
@@ -292,7 +294,7 @@ def page_performance(f, c, lang):
     return f'''<section class="page flow">
 <h2 class="top">{t("decisions", lang)}</h2>
 {decisions_table(f, c, lang)}
-<h2>{t("positions", lang)}</h2>
+<h2>{t("positions" if f["trades"] else "positions_now", lang)}</h2>
 <table class="pos"><thead><tr><th>{t("fund", lang)}</th><th>{t("role", lang)}</th><th class="num">{"Value" if lang == "en" else "Waarde"}</th><th class="num">{t("weight", lang)}</th>
 <th class="num">{t("w1", lang)}</th><th class="num">{t("m3", lang)}</th><th>{t("trend", lang)}</th><th class="num">{t("rank", lang)}</th>
 <th class="mir">{t("mirror", lang)} (UCITS)</th><th class="num mir">{t("weight", lang)}</th></tr></thead><tbody>{"".join(rows)}</tbody></table>
@@ -310,26 +312,30 @@ def page_scan(f, c, lang, method=""):
         if r.get("new_in_top5"):
             flags.append(f'<span class="pill new">{t("new", lang)}</span>')
         bar = f'<span class="bar"><span style="width:{max(2, r["score"])}%"></span></span>'
-        return (f'<tr><td class="num">{r["rank"]}</td><td><b>{e(r["id"])}</b> {"".join(flags)}<div class="sub">{e(short_name(r["name"]))}</div></td>'
+        return (f'<tr><td class="num">{r["rank"]}</td><td><b>{e(r["id"])}</b> <span class="sub-inline">{e(short_name(r["name"]))}</span> {"".join(flags)}</td>'
                 f'<td class="num">{r["score"]} {bar}</td>'
                 f'<td class="num {tone(r["return_3m_pct"])}">{num(r["return_3m_pct"], lang, 1, True)}%</td>'
                 f'<td class="num {tone(r["return_6m_pct"])}">{num(r["return_6m_pct"], lang, 1, True)}%</td>'
                 f'<td class="num {tone(r["return_12m_pct"])}">{num(r["return_12m_pct"], lang, 1, True)}%</td><td>{t(r["trend"], lang)}</td></tr>')
     head = (f'<thead><tr><th class="num">#</th><th>{t("fund", lang)}</th><th class="num">{t("score", lang)}</th><th class="num">{t("m3", lang)}</th>'
             f'<th class="num">{t("m6", lang)}</th><th class="num">{t("m12", lang)}</th><th>{t("trend", lang)}</th></tr></thead>')
-    mk = "".join(f'<tr><td>{e(m["label_" + lang])} <span class="sub-inline">{e(m["id"])}</span></td><td class="num {tone(m["week_pct"])}">{num(m["week_pct"], lang, sign=True)}%</td>'
-                 f'<td class="num {tone(m["return_3m_pct"])}">{num(m["return_3m_pct"], lang, 1, True)}%</td><td class="num {tone(m["return_12m_pct"])}">{num(m["return_12m_pct"], lang, 1, True)}%</td></tr>' for m in f["market"])
+    mkc = [f'<td>{e(m["label_" + lang])} <span class="sub-inline">{e(m["id"])}</span></td><td class="num {tone(m["week_pct"])}">{num(m["week_pct"], lang, sign=True)}%</td>'
+                 f'<td class="num {tone(m["return_3m_pct"])}">{num(m["return_3m_pct"], lang, 1, True)}%</td><td class="num {tone(m["return_12m_pct"])}">{num(m["return_12m_pct"], lang, 1, True)}%</td>' for m in f["market"]]
+    # two markets per row (review 2026-12-30: room for the stories of the week)
+    mk = "".join("<tr>" + "".join(mkc[k:k + 2]) + ('<td colspan="4"></td>' if len(mkc[k:k + 2]) == 1 else "") + "</tr>" for k in range(0, len(mkc), 2))
     mac = []
     for m in f["macro"].values():
         if not m.get("available"):
-            mac.append(f'<tr class="muted"><td>{e(m["label_" + lang])}</td><td colspan="4">{t("unavailable", lang)}</td></tr>')
+            mac.append(f'<td class="muted">{e(m["label_" + lang])}: {t("unavailable", lang)}</td>')
             continue
         u = m["unit"]
         monthly = m.get("source") == "eurostat"
         nd = 4 if not u else (1 if monthly else 2)
         stale = f' <span class="pill">{t("not_current", lang)}</span>' if m.get("stale") else ""
-        mac.append(f'<tr><td>{e(m["label_" + lang])}{stale}</td><td class="num"><b>{num(m["value"], lang, nd)}{u}</b></td><td class="num">{num(m["value_1m_ago"], lang, nd)}{u if m["value_1m_ago"] is not None else ""}</td>'
-                   f'<td class="num">{num(m["value_1y_ago"], lang, nd)}{u if m["value_1y_ago"] is not None else ""}</td><td class="num sub-inline">{(MONTHS[lang][int(m["date"][5:7]) - 1] + " " + m["date"][:4]) if monthly else long_date(m["date"], lang)}</td></tr>')
+        # two indicators per row, the latest value first (review 2026-12-30: room for the stories of the week)
+        when = (MONTHS[lang][int(m["date"][5:7]) - 1] + " " + m["date"][:4]) if monthly else long_date(m["date"], lang)
+        mac.append(f'<td>{e(m["label_" + lang])}{stale} <b>{num(m["value"], lang, nd)}{u}</b> <span class="sub-inline">{e(when)} · {t("m1ago", lang)} {num(m["value_1m_ago"], lang, nd)}{u if m["value_1m_ago"] is not None else ""}'
+                   f' · {t("y1ago", lang)} {num(m["value_1y_ago"], lang, nd)}{u if m["value_1y_ago"] is not None else ""}</span></td>')
     watch = "".join(f"<li>{e(w)}</li>" for w in c.get("watch", []))
     return f'''<section class="flow">
 <h2>{t("scan", lang)}</h2>
@@ -341,9 +347,10 @@ def page_scan(f, c, lang, method=""):
 <h2>{t("watch", lang)}</h2><ul class="watch">{watch}</ul>
 <h2>{t("markets", lang)}</h2>
 <p>{e(c["markets"])}</p>
-<table><thead><tr><th>{t("asset", lang)}</th><th class="num">{t("w1", lang)}</th><th class="num">{t("m3", lang)}</th><th class="num">{t("m12", lang)}</th></tr></thead><tbody>{mk}</tbody></table>
-<table class="gap"><thead><tr><th>{t("indicator", lang)}</th><th class="num">{t("latest", lang)}</th><th class="num">{t("m1ago", lang)}</th><th class="num">{t("y1ago", lang)}</th><th class="num">{t("asof", lang)}</th></tr></thead><tbody>{"".join(mac)}</tbody></table>
+<table><thead><tr><th>{t("asset", lang)}</th><th class="num">{t("w1", lang)}</th><th class="num">{t("m3", lang)}</th><th class="num">{t("m12", lang)}</th><th>{t("asset", lang)}</th><th class="num">{t("w1", lang)}</th><th class="num">{t("m3", lang)}</th><th class="num">{t("m12", lang)}</th></tr></thead><tbody>{mk}</tbody></table>
+<table class="gap"><tbody>{"".join("<tr>" + "".join(mac[k:k + 2]) + ("<td></td>" if len(mac[k:k + 2]) == 1 else "") + "</tr>" for k in range(0, len(mac), 2))}</tbody></table>
 {TH.section_html(f.get("theses"), lang)}
+{S.html(S.for_week(f), lang, e)}
 {method}'''
 
 
@@ -384,7 +391,8 @@ def page_method(f, lang, ai=False):
                 "the European mirror shows how the portfolio can be followed with UCITS funds. Investing involves risk; you can lose some or all of your money. "
                 "Past performance is no guarantee of future results. Read the funds' key information documents (KID) before investing.")
     items = "".join(f"<li>{e(x)}</li>" for x in how)
-    return f'''<h2>{t("method", lang)}</h2><ol class="how">{items}</ol>
+    how_block = f'<h2>{t("method", lang)}</h2><ol class="how">{items}</ol>' if S.show_method(f) else ""  # stories take its place (except the first report of a month)
+    return f'''{how_block}
 <h2>{t("data", lang)}</h2><p class="small">{e(data)}</p>
 <h2>{t("disclaimer", lang)}</h2><p class="small">{e(disc)}</p>
 </section>'''
@@ -398,6 +406,9 @@ RADAR_T = {
                     "nl": "Alleen informatie, geen besluit. Volgen: niet in bezit, rang {a}–{b}, trend op. Kandidaat: daarnaast 2 weken in de top {k} met trend op, over 12 maanden beter dan {ref} ({rr}%), score hoger dan {w} weken geleden, geen overlap met bezit."},
     "radar_threshold": {"en": " With all satellite slots filled, a newcomer needs a score of at least {s} under the current rules.",
                         "nl": " Met alle satellietplaatsen bezet heeft een nieuw fonds volgens de huidige regels een score van minstens {s} nodig."},
+    # A threshold above 100 cannot be reached on the 0-100 scale: say what that means (review 2026-12-30).
+    "radar_threshold_none": {"en": " With all satellite slots filled, a newcomer can only come in under the current rules when a holding leaves (outside the top 15 or trend down).",
+                             "nl": " Met alle satellietplaatsen bezet komt een nieuw fonds er volgens de huidige regels alleen in als een positie eruit gaat (buiten de top 15 of trend neer)."},
     "radar_none": {"en": "No fund meets the watch conditions this week.", "nl": "Geen fonds voldoet deze week aan de voorwaarden om te volgen."},
     "stage": {"en": "Stage", "nl": "Fase"}, "candidate": {"en": "Candidate", "nl": "Kandidaat"}, "watch_stage": {"en": "Watching", "nl": "Volgen"},
     "rank_then": {"en": "Rank (then)", "nl": "Rang (toen)"}, "score_then": {"en": "Score (then)", "nl": "Score (toen)"},
@@ -428,7 +439,7 @@ def radar_html(f: dict, lang: str) -> str:
     k, ref = rd["keep_limit"], rd["reference"]
     intro = rt("radar_intro", lang, a=6, b=20, k=k, ref=ref, rr=num(rd["reference_return_12m_pct"], lang, 1, True), w=rd["compare_weeks"])
     if rd.get("entry_threshold_score") is not None:
-        intro += rt("radar_threshold", lang, s=rd["entry_threshold_score"])
+        intro += rt("radar_threshold", lang, s=rd["entry_threshold_score"]) if rd["entry_threshold_score"] <= 100 else rt("radar_threshold_none", lang)
     rows = []
     for x in rd["items"]:
         need = ", ".join(rt("m_" + m, lang, k=k, ref=ref) for m in x["missing"]) or "–"
@@ -504,7 +515,7 @@ td.nw {{ white-space: nowrap; }} table.scan td {{ padding: 2.5pt 4pt; }} table.s
 
 
 def render_html(f: dict, c: dict, lang: str, ai: bool = False) -> str:
-    css = CSS.replace("var(--footer)", f'"{T["footer"][lang]}"')
+    css = CSS.replace("var(--footer)", f'"{T["footer"][lang]}"') + S.CSS
     body = page_summary(f, c, lang) + page_performance(f, c, lang) + page_scan(f, c, lang, method=page_method(f, lang, ai=ai))
     return f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><title>{t("title", lang)} {f["report_date"]}</title><style>{css}</style></head><body>{body}</body></html>'
 
