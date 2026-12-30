@@ -1,4 +1,4 @@
-"""One-off probe (removed before merge): write the stories of the week with the real Sonnet model on saved weeks.
+"""One-off probe (removed before merge; run 2: whole percentages, one story per driver kind): write the stories of the week with the real Sonnet model on saved weeks.
 
 Reads saved facts from v2/evidence, keeps the dossier in a scratch folder (the real state is not touched), renders the
 last week's report with its stories into v2/evidence/story_probe_<date>/. Sends nothing.

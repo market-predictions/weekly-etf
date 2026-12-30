@@ -103,8 +103,12 @@ def plan(d: str, theses: dict, market: dict[str, dict], dossier: dict, state_the
         cand.append(dict(card=dict(ent["card"], status=(t or {}).get("status")), now=None, held=False, status="closed", rejected=False,
                          closed_why=why, review=(t or {}).get("review")))
     # World-view drivers (shared core only): a story when new, or when its framing changed since the last story.
+    seen = set()
     for w in theses.get("worldview") or []:
         key = f"driver:{w.get('type')}"
+        if key in seen:  # one story per kind of driver a week
+            continue
+        seen.add(key)
         prev = entries.get(key)
         if prev and prev.get("title_en") == w.get("title_en"):
             continue
@@ -135,7 +139,11 @@ Hard rules:
    - warning: a view that a currency or fund the portfolio HOLDS may do worse; say clearly it is information, not a decision
      of the rules, and whether it passed the red team ("rejected": true means it did not, and is shown only as a warning).
    - driver / follow_up: a world-view driver; explain the mechanism and who could gain or lose among the listed instruments.
-3. Never estimate, change or argue about a probability. You may quote the given probability and horizon.
+3. Never estimate, change or argue about a probability. You may quote the given probability as a whole percentage
+   ("probability_pct", e.g. 57%), never as a fraction. Round scores to whole numbers; write rates with a % sign.
+   Do not repeat what the line above each story already shows (held or not, the probability, the horizon) unless it is
+   part of the argument. For a driver story, name instruments only when the inputs link them; never say that something is
+   "not given" or "not specified".
 4. No advice, no "you should", no promises. The portfolio is run by fixed rules; a story never changes them.
 5. Never write field names or codes with underscores.
 
@@ -161,6 +169,7 @@ def _payload(d: str, p: dict, market: dict, dossier: dict, th: dict) -> list[dic
         c, prev = x["card"], ent.get(x["card"]["id"]) or {}
         m = market.get(c["instrument"]) or {}
         out.append({"key": c["id"], "status": x["status"], "rejected": x.get("rejected", False),
+                    "probability_pct": None if c.get("probability") is None else round(c["probability"] * 100),
                     "thesis": {k: c.get(k) for k in ("instrument", "name", "direction", "horizon", "probability", "title_en", "trigger", "chain",
                                                      "priced_in", "falsified_if", "counter", "created")},
                     "sources": c.get("sources"), "now": x.get("now"), "last": prev.get("last"), "last_text": prev.get("last_text_en"),
