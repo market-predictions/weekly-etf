@@ -86,6 +86,15 @@ regimes:
     label_en: US slowdown
     label_nl: Afkoeling in de VS
     favoured: [ust_long, ust_mid, us_ig, healthcare, us_cons_staples, us_utilities, quality, min_vol]
+  # used only when the US CPI is missing: growth is known, inflation is not
+  growth_up_inflation_unknown:
+    label_en: US growth, inflation unknown
+    label_nl: Groei in de VS, inflatie onbekend
+    favoured: [us_tech, us_industrials, us_financials, us_small, momentum, quality]
+  growth_down_inflation_unknown:
+    label_en: US slowdown, inflation unknown
+    label_nl: Afkoeling in de VS, inflatie onbekend
+    favoured: [us_cons_staples, us_utilities, healthcare, quality, min_vol, us_ig]
 
 market_data:
   yahoo:

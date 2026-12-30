@@ -57,6 +57,7 @@ T = {
     "chart_title": {"en": "Value of €100 invested on", "nl": "Waarde van €100 belegd op"},
     "portfolio": {"en": "Portfolio", "nl": "Portefeuille"},
     "positions": {"en": "Positions after this week's trades", "nl": "Posities na de transacties van deze week"},
+    "positions_now": {"en": "Positions this week", "nl": "Posities deze week"},  # weeks without trades (review 2026-12-30)
     "role": {"en": "Role", "nl": "Rol"}, "weight": {"en": "Weight", "nl": "Gewicht"},
     "w1": {"en": "1 wk", "nl": "1 wk"}, "m3": {"en": "3 mo", "nl": "3 mnd"}, "m6": {"en": "6 mo", "nl": "6 mnd"}, "m12": {"en": "12 mo", "nl": "12 mnd"},
     "trend": {"en": "Trend", "nl": "Trend"}, "rank": {"en": "Rank", "nl": "Rang"}, "score": {"en": "Score", "nl": "Score"},
@@ -292,7 +293,7 @@ def page_performance(f, c, lang):
     return f'''<section class="page flow">
 <h2 class="top">{t("decisions", lang)}</h2>
 {decisions_table(f, c, lang)}
-<h2>{t("positions", lang)}</h2>
+<h2>{t("positions" if f["trades"] else "positions_now", lang)}</h2>
 <table class="pos"><thead><tr><th>{t("fund", lang)}</th><th>{t("role", lang)}</th><th class="num">{"Value" if lang == "en" else "Waarde"}</th><th class="num">{t("weight", lang)}</th>
 <th class="num">{t("w1", lang)}</th><th class="num">{t("m3", lang)}</th><th>{t("trend", lang)}</th><th class="num">{t("rank", lang)}</th>
 <th class="mir">{t("mirror", lang)} (UCITS)</th><th class="num mir">{t("weight", lang)}</th></tr></thead><tbody>{"".join(rows)}</tbody></table>
@@ -398,6 +399,9 @@ RADAR_T = {
                     "nl": "Alleen informatie, geen besluit. Volgen: niet in bezit, rang {a}–{b}, trend op. Kandidaat: daarnaast 2 weken in de top {k} met trend op, over 12 maanden beter dan {ref} ({rr}%), score hoger dan {w} weken geleden, geen overlap met bezit."},
     "radar_threshold": {"en": " With all satellite slots filled, a newcomer needs a score of at least {s} under the current rules.",
                         "nl": " Met alle satellietplaatsen bezet heeft een nieuw fonds volgens de huidige regels een score van minstens {s} nodig."},
+    # A threshold above 100 cannot be reached on the 0-100 scale: say what that means (review 2026-12-30).
+    "radar_threshold_none": {"en": " With all satellite slots filled, a newcomer can only come in under the current rules when a holding leaves (outside the top 15 or trend down).",
+                             "nl": " Met alle satellietplaatsen bezet komt een nieuw fonds er volgens de huidige regels alleen in als een positie eruit gaat (buiten de top 15 of trend neer)."},
     "radar_none": {"en": "No fund meets the watch conditions this week.", "nl": "Geen fonds voldoet deze week aan de voorwaarden om te volgen."},
     "stage": {"en": "Stage", "nl": "Fase"}, "candidate": {"en": "Candidate", "nl": "Kandidaat"}, "watch_stage": {"en": "Watching", "nl": "Volgen"},
     "rank_then": {"en": "Rank (then)", "nl": "Rang (toen)"}, "score_then": {"en": "Score (then)", "nl": "Score (toen)"},
@@ -428,7 +432,7 @@ def radar_html(f: dict, lang: str) -> str:
     k, ref = rd["keep_limit"], rd["reference"]
     intro = rt("radar_intro", lang, a=6, b=20, k=k, ref=ref, rr=num(rd["reference_return_12m_pct"], lang, 1, True), w=rd["compare_weeks"])
     if rd.get("entry_threshold_score") is not None:
-        intro += rt("radar_threshold", lang, s=rd["entry_threshold_score"])
+        intro += rt("radar_threshold", lang, s=rd["entry_threshold_score"]) if rd["entry_threshold_score"] <= 100 else rt("radar_threshold_none", lang)
     rows = []
     for x in rd["items"]:
         need = ", ".join(rt("m_" + m, lang, k=k, ref=ref) for m in x["missing"]) or "–"
