@@ -13,16 +13,16 @@
     "horizon": "3m",
     "direction": "up",
     "nl": {
-     "title": "Kunnen junkobligaties de brede obligatiemarkt verslaan?",
-     "text": "De Fed-rente steeg van 3,88 naar 4,14. Het CBO verwacht 4,5% [N53]. Hoogrentende bedrijfsobligaties (HYG) hebben kortere looptijden en hogere coupons. Daardoor zouden ze brede obligaties (AGG) kunnen verslaan, als de markt rustig blijft. Kans: 57% over 3 maanden. Niet in portefeuille; een specifiek UCITS-fonds is niet opgegeven. De dollar kan het eurorendement veranderen.",
-     "counter": "HYG bleef over drie maanden al achter: 4,0% tegen 6,3% voor brede obligaties.",
-     "wrong_if": "De VIX klimt weer boven 26,62 en blijft daar."
+     "title": "Hoogrentende obligaties kunnen de brede markt verslaan",
+     "text": "De Fed-rente steeg van 3,88% naar 4,14%. Het CBO verwacht 4,5% [N53]. Amerikaanse hoogrentende bedrijfsobligaties (HYG) zijn minder rentegevoelig dan de brede obligatiemarkt en betalen meer coupon. Blijven markten rustig, dan zouden ze kunnen winnen. Over drie maanden bleven ze nog achter: 4,0% tegen 6,3%. Europeanen kunnen een vrijwel gelijke UCITS-versie gebruiken; de dollar telt mee.",
+     "counter": "Grotere renteopslagen kunnen de extra coupon tenietdoen [N39], zeker nu veel opluchting al verwerkt lijkt.",
+     "wrong_if": "De VIX klimt blijvend boven 26,62, of HYG blijft na nieuwe renteverhogingen achter in euro."
     },
     "en": {
-     "title": "Can high-yield bonds beat the broad market?",
-     "text": "The Fed funds rate rose from 3.88 to 4.14. The CBO expects 4.5% [N53]. High-yield corporate bonds (HYG) have shorter maturities and higher coupons. They could therefore beat broad bonds (AGG), if markets stay calm. Probability: 57% over 3 months. Not held in the portfolio; no specific UCITS fund is given. The dollar can change the return in euros.",
-     "counter": "HYG already lagged over three months: 4.0% against 6.3% for broad bonds.",
-     "wrong_if": "The VIX climbs back above 26.62 and stays there."
+     "title": "High-yield bonds could beat the broad market",
+     "text": "The Fed funds rate rose from 3.88% to 4.14%. The CBO expects 4.5% [N53]. US high-yield corporate bonds (HYG) are less rate-sensitive than the broad bond market and pay higher coupons. If markets stay calm, they could come out ahead. Over three months they still lagged: 4.0% against 6.3%. Europeans can use a close UCITS twin; the dollar matters too.",
+     "counter": "Wider credit spreads could wipe out the extra coupon [N39], with much relief apparently already priced.",
+     "wrong_if": "The VIX climbs back above 26.62 and stays there, or HYG lags after new hikes."
     }
    },
    {
@@ -35,16 +35,16 @@
     "horizon": "3m",
     "direction": "up",
     "nl": {
-     "title": "Kwaliteitsaandelen als lenen duurder wordt",
-     "text": "Geldschieters worden voorzichtiger met AI-schuld [N08] en regionale banken vallen om door slechte leningen [N59]. Duurdere financiering zou winstgevende bedrijven met weinig schuld kunnen bevoordelen. Dan zou kwaliteitsfonds QUAL de S&P 500 (SPY) kunnen verslaan. Kans: 53,5% over 3 maanden. Niet in portefeuille. Europese tweeling: iShares Edge MSCI USA Quality Factor UCITS. Voor eurobeleggers telt de dollar mee.",
-     "counter": "QUAL lijkt sterk op de index: het verwachte verschil is klein, bijna kop-of-munt.",
-     "wrong_if": "QUAL blijft in euro de komende drie maanden achter bij SPY."
+     "title": "Duurder krediet kan kwaliteitsbedrijven helpen",
+     "text": "Geldschieters worden voorzichtiger met AI-schulden [N08] en regionale banken kampen met slechte leningen [N59]. Duurder krediet zou winstgevende bedrijven met weinig schuld kunnen bevoordelen, ten koste van zwakkere leners. Het kwaliteitsfonds QUAL won in drie maanden 3,4%, tegen 1,7% voor de S&P 500. Europese variant: iShares Edge MSCI USA Quality Factor UCITS. Voor eurobeleggers telt de dollar mee.",
+     "counter": "QUAL lijkt sterk op de index, en opluchtingsrally's belonen vaak juist riskantere aandelen.",
+     "wrong_if": "QUAL blijft de komende drie maanden in euro achter bij de S&P 500-tracker SPY."
     },
     "en": {
-     "title": "Quality stocks as borrowing gets more expensive",
-     "text": "Lenders are growing wary of AI debt [N08] and regional banks are failing under bad loans [N59]. Costlier financing could favour profitable companies with little debt. The quality fund QUAL could then beat the S&P 500 (SPY). Probability: 53.5% over 3 months. Not held in the portfolio. European twin: iShares Edge MSCI USA Quality Factor UCITS. For euro investors, the dollar matters too.",
-     "counter": "QUAL closely resembles the index: the expected gap is small, near a coin flip.",
-     "wrong_if": "QUAL falls behind SPY in euros over the next three months."
+     "title": "Costlier credit could favour quality companies",
+     "text": "Lenders are growing wary of AI debt [N08] and regional banks are struggling with bad loans [N59]. Costlier credit could favour profitable companies with little debt, at the expense of weaker borrowers. The quality fund QUAL gained 3.4% over three months, against 1.7% for the S&P 500. European version: iShares Edge MSCI USA Quality Factor UCITS. For euro investors, the dollar matters too.",
+     "counter": "QUAL closely resembles the index, and relief rallies often reward riskier stocks instead.",
+     "wrong_if": "QUAL lags the S&P 500 tracker SPY in euro over the next three months."
     }
    },
    {
@@ -58,15 +58,15 @@
     "direction": null,
     "nl": {
      "title": "Fed verhoogt weer, lange rente blijft hoog",
-     "text": "De Fed-rente steeg naar 4,14 na een als streng omschreven vergadering [N17]. De 10-jaarsrente staat op 5,03, de 30-jaarsrente op 5,426. Het CBO verwacht 4,5% beleidsrente [N53]. Dit zou woningmarkt, bedrijven met veel schuld en langlopende obligaties kunnen raken. Beleggers in kortlopend papier zouden kunnen profiteren. Voor eurobeleggers telt ook de dollar. Een specifiek UCITS-fonds is niet opgegeven.",
-     "counter": "De totale PCE-inflatie koelt af [N03], dus verdere verhogingen kunnen uitblijven.",
-     "wrong_if": "Kerninflatie of banen verzwakken duidelijk en de 10-jaarsrente zakt onder 4,54."
+     "text": "De Fed-rente steeg in een maand van 3,88% naar 4,14%, na een strenge vergadering [N17]. De Amerikaanse tienjaarsrente is 5,03%. De kerninflatie blijft hoog [N03] en het CBO verwacht een Fed-rente van 4,5% [N53]. Lenen kan zo duur blijven. Dat zou bedrijven met veel schuld en langlopende obligaties kunnen raken, terwijl kortlopend spaargeld profiteert. Hogere rente kan ook de dollar steunen.",
+     "counter": "De Fed kan ook pauzeren: voor begin 2027 loopt één vooruitblik van niets tot 75 basispunten [N49].",
+     "wrong_if": "Kerninflatie of banencijfers verzwakken duidelijk en de tienjaarsrente zakt onder 4,54%."
     },
     "en": {
      "title": "Fed hikes again, long yields stay high",
-     "text": "The Fed funds rate rose to 4.14 after a meeting described as hawkish [N17]. The 10-year yield is 5.03, the 30-year 5.426. The CBO expects a 4.5% policy rate [N53]. This could hurt housing, heavily indebted companies and long-duration bonds. Investors in short-term paper could benefit. For euro investors, the dollar matters too. No specific UCITS fund is given.",
-     "counter": "Headline PCE inflation is slowing [N03], so further hikes may not come.",
-     "wrong_if": "Core inflation or payrolls weaken clearly and the 10-year yield drops below 4.54."
+     "text": "The Fed funds rate rose from 3.88% to 4.14% in a month, after a hawkish meeting [N17]. The US 10-year yield is 5.03%. Core inflation remains elevated [N03] and the CBO expects a Fed rate of 4.5% [N53]. Borrowing could stay expensive. That could hurt heavily indebted companies and long-dated bonds, while short-term savings benefit. Higher rates could also support the dollar.",
+     "counter": "The Fed could also pause: one outlook for early 2027 ranges from nothing to 75 basis points [N49].",
+     "wrong_if": "Core inflation or payrolls weaken clearly and the 10-year yield falls below 4.54%."
     }
    }
   ],
