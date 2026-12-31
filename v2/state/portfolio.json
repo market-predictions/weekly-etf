@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-23",
- "cash_eur": 3208.98,
- "nav_eur": 109859.06,
+ "as_of": "2026-12-30",
+ "cash_eur": 5662.29,
+ "nav_eur": 110553.2,
  "track_record_start": "2026-08-07",
  "positions": [
   {
@@ -14,7 +14,7 @@
    "id": "CIBR",
    "isin": null,
    "exchange": "US",
-   "shares": 97
+   "shares": 76
   },
   {
    "id": "PHO",

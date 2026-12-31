@@ -1,5 +1,5 @@
 {
- "next_id": 4,
+ "next_id": 6,
  "theses": [
   {
    "id": "T001",
@@ -59,6 +59,10 @@
     [
      "2026-12-23",
      0.57
+    ],
+    [
+     "2026-12-30",
+     0.51
     ]
    ],
    "sources": [
@@ -183,6 +187,10 @@
     [
      "2026-12-23",
      0.535
+    ],
+    [
+     "2026-12-30",
+     0.53
     ]
    ],
    "sources": [
@@ -354,94 +362,324 @@
      "did": "D19"
     }
    ]
+  },
+  {
+   "id": "T004",
+   "created": "2026-12-30",
+   "status": "active",
+   "instrument": "XLF",
+   "name": "Financial Select Sector SPDR Fund",
+   "ref": "SPY",
+   "direction": "up",
+   "horizon": "3m",
+   "probability": 0.53,
+   "probability_analyst": 0.56,
+   "probability_redteam": 0.5,
+   "title_en": "Broad financials beat the S&P 500 while regional banks lag",
+   "title_nl": "Brede financiële waarden verslaan de S&P 500, regionale banken blijven achter",
+   "driver_type": "monetary",
+   "trigger": "The 10-year yield rose to 5.06 from 4.93 in a month (D11), while higher rates put pressure on funding costs at regional banks (N28).",
+   "evidence": [
+    "D11",
+    "D15",
+    "D10",
+    "N28",
+    "N12",
+    "D01"
+   ],
+   "chain": [
+    {
+     "step": "Both short and long rates stay high.",
+     "mechanism": "The 10-year yield of 5.056 is above the bill yield of 4.303, so the curve is still positive and lending against cheap deposits stays profitable.",
+     "precedent": "Large banks saw interest income rise during the rate increases of 2022."
+    },
+    {
+     "step": "Funding stress stays concentrated in smaller banks.",
+     "mechanism": "Large banks have broader deposit bases and fee income, while regional banks compete harder for savings and report more repayment problems.",
+     "precedent": "In the regional bank stress of 2023 deposits moved to the largest banks."
+    },
+    {
+     "step": "Investors choose broad financials over regional banks and expensive technology.",
+     "mechanism": "The sector fund also holds insurers and payment companies. Insurers earn more on new bonds, and the sector depends little on AI spending.",
+     "precedent": "In 2022 insurers held up better than the broad market as yields rose."
+    }
+   ],
+   "priced_in": "Partly priced: the fund gained 10.6% in three months, but its gain of 11.0% over twelve months still trails the 17.6% of the S&P 500 fund. The regional bank fund lost 7.8% in three months, so the split within the sector is already visible.",
+   "falsified_if": [
+    "The fund lags SPY in euro over the three months.",
+    "The 10-year yield falls below the 13-week bill yield, so the curve inverts.",
+    "Large banks report sharply higher loan losses or cut their guidance in the coming earnings season."
+   ],
+   "counter_analyst": "Repayment problems at regional banks (N12) can be an early sign of wider credit losses. In that case the whole sector would fall, including the large banks.",
+   "counter": "The fund already gained 10.6% in three months against 2.0% for SPY, so much of the catch-up has happened. The rate argument is weaker than it looks: the 10-year yield is 5.06, up over one month but down from 5.28 three months ago, while the bill yield rose to 4.303 from 4.03, so the curve has flattened and lending margins come under pressure. Rising repayment problems at regional banks (N12) and higher funding costs (N28) can be an early sign of broader credit losses, and the regional bank fund is already down 7.8% in three months. The sector fund also holds many payment and insurance companies, so it is not a clean bet on bank margins. The UCITS version is a close twin, so tracking is not the main problem.",
+   "verdict": "keep",
+   "model": "opus",
+   "note": "UCITS: iShares S&P 500 Financials Sector UCITS",
+   "trend_agreed_at_entry": true,
+   "history": [
+    [
+     "2026-12-30",
+     0.53
+    ]
+   ],
+   "sources": [
+    {
+     "title": "Dallas Fed Survey Shows Rising Loan Repayment Problems at US Regional Banks - CEO Magazyn",
+     "summary": "",
+     "source": "CEO Magazyn",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFVkTlQ5UmQ5YkNGMmNBUVAtaGhmakZyaUl3NEtzQk9LOVRoeDBLWWVVcTdIbDdNNmpyNFR2TmZ0eEp3d3ZuYlViWUxvSjFVYXpseE44X0FwM1BVWEtiV1hRZU9tcU9lWXVHdDZnVHlhWUJURWJ2eEwzWHdwZHhIdXA0ZVlqM3Zt?oc=5",
+     "feed": "News - banks",
+     "nid": "N12"
+    },
+    {
+     "title": "3 Regional Bank Stocks Worth Watching As Higher Rates Pressure Funding Costs - Yahoo Finance",
+     "summary": "",
+     "source": "Yahoo Finance",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEJVTms4cE9Vei0yRXFHTk5QdWk5Q2lyODZxWEdscEZtQ0UzUGRhMkZIMTUzZUxIVkt1RjMyMjZCYzdSZXQtRTBoZFZiOUJMT0ZGYlNaVFpIREllWDI4TmdBZE9INkJBRjhSNUFMTDVQaG1FQk02MVAzODE0aUZIdG5OeFhyYnFraUoyYk5LbkFpUDlxeXh5TA?oc=5",
+     "feed": "News - banks",
+     "nid": "N28"
+    },
+    {
+     "what": "US equity (S&P 500) (SPY)",
+     "week_pct": 0.03,
+     "return_3m_pct": 2.0,
+     "return_12m_pct": 17.6,
+     "did": "D01"
+    },
+    {
+     "what": "US federal funds rate (effective)",
+     "date": "2026-12-29",
+     "value": 4.14,
+     "value_1m_ago": 3.88,
+     "value_3m_ago": 3.88,
+     "value_1y_ago": 3.64,
+     "did": "D10"
+    },
+    {
+     "what": "US 10-year Treasury yield",
+     "date": "2026-12-30",
+     "value": 5.06,
+     "value_1m_ago": 4.93,
+     "value_3m_ago": 5.28,
+     "value_1y_ago": 4.14,
+     "did": "D11"
+    },
+    {
+     "what": "US 13-week Treasury bill yield (%)",
+     "latest": 4.303,
+     "1m_ago": 4.15,
+     "3m_ago": 4.03,
+     "12m_ago": 3.54,
+     "median_12m": 3.68,
+     "did": "D15"
+    }
+   ]
+  },
+  {
+   "id": "T005",
+   "created": "2026-12-30",
+   "status": "rejected",
+   "instrument": "USMV",
+   "name": "iShares MSCI USA Min Vol Factor ETF",
+   "ref": "SPY",
+   "direction": "up",
+   "horizon": "3m",
+   "probability": 0.52,
+   "probability_analyst": 0.57,
+   "probability_redteam": 0.47,
+   "title_en": "Calm stocks beat the S&P 500 as the Fed raises rates",
+   "title_nl": "Rustige aandelen verslaan de S&P 500 nu de Fed de rente verhoogt",
+   "driver_type": "monetary",
+   "trigger": "The effective federal funds rate rose to 4.14 from 3.88 within a month (D10), and the Fed is reported to project higher rates through 2027 (N18).",
+   "evidence": [
+    "D10",
+    "N18",
+    "N03",
+    "N50",
+    "D02",
+    "D14",
+    "D23"
+   ],
+   "chain": [
+    {
+     "step": "The Fed raises rates while inflation is climbing.",
+     "mechanism": "Sticky inflation limits the Fed's room to rescue markets, so the discount rate on distant profits stays high.",
+     "precedent": "In 2022 rate rises hurt expensive growth stocks more than stable companies."
+    },
+    {
+     "step": "Investors pay less for distant growth and speculation.",
+     "mechanism": "The Nasdaq 100 fund already lags the S&P 500 fund, and Bitcoin fell 42.5% in three months, which points to lower risk appetite.",
+     "precedent": "The tightening of 2018 ended with a sharp fall in shares, in which low-volatility stocks held up better."
+    },
+    {
+     "step": "Money moves to companies with steady earnings.",
+     "mechanism": "A minimum volatility fund spreads across calm companies in several sectors and typically holds less in chips than the S&P 500, so it gains relatively when chips stay weak.",
+     "precedent": "In 2022 low-volatility funds fell less than the broad market."
+    }
+   ],
+   "priced_in": "A good part is priced: the fund gained 12.4% in three months against 2.0% for the S&P 500 fund, and it is 11.9% above its long-term average. The VIX at 16.82, down from 21.96 a month ago, shows that investors are not paying much for protection against a new setback.",
+   "falsified_if": [
+    "The fund lags SPY in euro over the three months.",
+    "The Fed signals that its rate increases are finished and technology takes the lead again.",
+    "The semiconductor fund recovers its loss of 23.5% while the VIX stays below 16.82."
+   ],
+   "counter_analyst": "The fund has already run far ahead of the market. In a calm market with strong AI guidance, low-volatility stocks usually lag.",
+   "counter": "The rotation is largely behind us: the fund gained 12.4% in three months against 2.0% for SPY and stands 11.9% above its 200-day average. The Fed hike is not new information either: rate-hike bets were already firm (N56) and higher rates through 2027 are already reported (N18). The VIX fell to 16.82 from 21.96 and the S&P 500 is said to have reclaimed its 200-day average (N63), a backdrop in which low-volatility shares usually lag. If semiconductors, down 23.5% in three months, bounce, SPY gains more than this fund. The UCITS route is only an approximation: it tracks a world minimum volatility index, not a US one, so a Dutch investor also gets Japanese and European defensive shares and may miss the US effect.",
+   "verdict": "keep",
+   "model": "opus",
+   "note": "UCITS: iShares Edge MSCI World Minimum Volatility UCITS (approximation)",
+   "trend_agreed_at_entry": true,
+   "history": [
+    [
+     "2026-12-30",
+     0.52
+    ]
+   ],
+   "sources": [
+    {
+     "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News - Breaking News, Latest News and Videos",
+     "summary": "",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGh",
+     "feed": "News - jobs and inflation",
+     "nid": "N03"
+    },
+    {
+     "title": "Don't Expect Cheaper Credit Soon: Fed Projects Higher Rates Through 2027 Pushing Relief to 2028 - Latin Times",
+     "summary": "",
+     "source": "Latin Times",
+     "date": "2026-12-26",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51QzhPUUQ4cW1xcTBOb1doLWFOQkZkbVRtSmppM0pBNkV2SXFRdzJGSXVLdFd5WEgtczdHdG9sejJLZThSa0VLVUFHRUVTeWplSS1nZ3JvWDlwQ29JLWVWaVkwd0tEQ2Y1OW8yRnR6aEx2SFI2Z0IzLXk0WQ?oc=5",
+     "feed": "News - Fed and rates",
+     "nid": "N18"
+    },
+    {
+     "title": "S&P 500 Faces a Fed Hike With 2018 and 2022 in Mind - FinanceFeeds",
+     "summary": "S&P 500 Faces a Fed Hike With 2018 and 2022 in Mind    FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "2026-12-26",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGTEpyWEd0cFhCaHZ6Uy1PWkFKTUEzVXdQQ2hodHZTdlVodTl6YWV6akM1RkJibFZpek1NSHBibjBsVXB6QzE3NndSV05PcU5YUFdqMWs1dmlnQ3ZtRjc4WW5mc3ktU3YwV3ViM1dnYm9LS180dEd6eHdXYlVWUkU?oc=5",
+     "feed": "News - Fed and rates",
+     "nid": "N50"
+    },
+    {
+     "what": "US tech (Nasdaq 100) (QQQ)",
+     "week_pct": -0.44,
+     "return_3m_pct": -3.5,
+     "return_12m_pct": 19.7,
+     "did": "D02"
+    },
+    {
+     "what": "US federal funds rate (effective)",
+     "date": "2026-12-29",
+     "value": 4.14,
+     "value_1m_ago": 3.88,
+     "value_3m_ago": 3.88,
+     "value_1y_ago": 3.64,
+     "did": "D10"
+    },
+    {
+     "what": "VIX (expected US equity volatility)",
+     "latest": 16.82,
+     "1m_ago": 21.96,
+     "3m_ago": 16.34,
+     "12m_ago": 14.33,
+     "median_12m": 17.48,
+     "did": "D14"
+    },
+    {
+     "what": "Bitcoin (USD), a gauge of speculative appetite",
+     "latest": 48033.08,
+     "change_1m_pct": -19.3,
+     "change_3m_pct": -42.5,
+     "change_12m_pct": -45.7,
+     "vs_200d_avg_pct": -29.5,
+     "did": "D23"
+    }
+   ]
   }
  ],
  "view": {
-  "date": "2026-12-23",
+  "date": "2026-12-30",
   "worldview": [
    {
     "type": "monetary",
-    "now": "The effective fed funds rate rose to 4.14 from 3.88 a month ago (D10) after a meeting described as hawkish (N17). The US 10-year yield is 5.03 against 4.92 a month ago (D11) and the 30-year is 5.426 (D17). The CBO expects a further rise to 4.5% (N53), while core price pressure remains elevated even as headline PCE inflation slows (N03).",
-    "priced": "The 13-week bill yields 4.335 (D15), slightly above the effective policy rate, so some further tightening appears expected. The range of outcomes is wide: one outlook runs from no change to 75 bps of hikes in the first half of 2027 (N49).",
-    "breaks_if": "Core inflation or payrolls weaken clearly and the 10-year yield falls back below its 12-month median of 4.54 (D16).",
+    "now": "The effective federal funds rate is 4.14, up from 3.88 a month ago (D10). The Fed's preferred inflation gauge is climbing (N03) and the Fed is reported to project higher rates through 2027 (N18). The 10-year yield is 5.06, above the 4.93 of a month ago but below the 5.28 of three months ago (D11).",
+    "priced": "Rate-hike bets are holding firm (N56) and the 13-week bill yields 4.303 (D15), so further tightening is at least partly priced. The bond recovery of the past three months suggests that investors see the peak in long yields as close.",
+    "breaks_if": "Inflation cools or jobs weaken enough for the Fed to signal a pause, or political pressure on the Fed (N02, N34) pushes long yields sharply higher.",
     "evidence": [
-     "N03",
-     "N17",
-     "N49",
-     "N53",
      "D10",
      "D11",
      "D15",
-     "D16",
-     "D17"
+     "N03",
+     "N18",
+     "N56",
+     "N02",
+     "N34"
     ],
-    "title_en": "The Fed is hiking again and long yields stay high",
-    "title_nl": "De Fed verhoogt weer en de lange rente blijft hoog"
+    "title_en": "The Fed is raising rates again while inflation stays sticky",
+    "title_nl": "De Fed verhoogt de rente weer terwijl de inflatie hardnekkig blijft"
    },
    {
-    "type": "risk_sentiment",
-    "now": "The S&P 500 fund gained 6.06% in a week and the Nasdaq 100 fund 6.56% (D01, D02). The VIX fell to 15.68 from 26.62 a month ago (D14). Bitcoin is still down 21.6% over a month (D23), so speculative appetite has not recovered everywhere.",
-    "priced": "With the VIX below its 12-month median of 17.48 (D14), calm is largely priced again. Tech sentiment was reported at its lowest since the dot-com crash only days ago (N46), which leaves room for further covering but also shows how fragile confidence is.",
-    "breaks_if": "The VIX returns to its level of a month ago, or satellite breadth drops well below 69.4 (D13).",
+    "type": "style",
+    "now": "The Nasdaq 100 fund lost 3.5% in three months while the S&P 500 fund gained 2.0% (D01, D02). In the instrument list semiconductors fell 23.5%, while minimum volatility gained 12.4% and staples 16.5%. Commentators now write about a rotation into healthcare (N47).",
+    "priced": "Much of the move in healthcare and staples is visible in prices. Breadth of 67.3% (D13) shows that the rotation is broad, which leaves less room for surprise.",
+    "breaks_if": "Strong guidance from chip makers and cloud companies in the coming earnings season brings investors back to technology.",
     "evidence": [
-     "N46",
-     "N55",
      "D01",
      "D02",
      "D13",
-     "D14",
-     "D23"
+     "N47",
+     "N05"
     ],
-    "title_en": "A sharp relief rally has removed much of the fear",
-    "title_nl": "Een felle opluchtingsrally heeft veel angst weggenomen"
+    "title_en": "Leadership has moved from chips to defensive and cash-rich sectors",
+    "title_nl": "De leiding verschuift van chips naar defensieve en kasrijke sectoren"
    },
    {
     "type": "technology",
-    "now": "Broadcom rallied 20% after its earnings report (N04), while Wall Street is growing wary of AI debt (N08). Semiconductors are down 20.1% over three months in euro and the smart grid fund is down 4.3%.",
-    "priced": "Part of the disappointment is already in chip prices, with the semiconductor fund 9.0% below its 200-day average. Over 12 months it is still up 37.4%, so the long-term AI story is not cheaply priced on momentum alone.",
-    "breaks_if": "Lenders reopen freely to data centre projects and large cloud companies raise their investment guidance in the coming earnings season.",
+    "now": "The data centre boom is masking weak housing construction (N36). At the same time AI debt is a focus for investors (N25), new export curbs hit Gulf data centre plans (N57) and the chip dispute with China is growing despite a longer trade truce (N38).",
+    "priced": "The fall in chip shares shows that part of the doubt is priced. Grid and infrastructure funds have fallen much less than chips, so they are not clearly cheap relative to the risk.",
+    "breaks_if": "Large cloud companies raise their investment plans again and finance them easily, or export rules are relaxed.",
     "evidence": [
-     "N04",
-     "N08",
-     "N24",
-     "N46",
-     "D02"
-    ],
-    "title_en": "AI demand continues, but its financing is being questioned",
-    "title_nl": "De vraag naar AI houdt aan, maar de financiering wekt twijfel"
-   },
-   {
-    "type": "economy",
-    "now": "Deloitte sees a brighter growth outlook with mounting risks (N02). At the same time US bank stocks had their worst rout in decades (N43), seven regional banks failed this year (N59), and housing is described as weaker than it looks (N51). Spending leans on the top 10% of households (N35).",
-    "priced": "Regional banks are down 8.6% over three months and trade 8.0% below their 200-day average. The broad financial fund is up 8.2%, so markets treat the stress as contained in smaller lenders.",
-    "breaks_if": "Bank failures stop and credit conditions ease, or stress spreads to large banks and high-yield spreads.",
-    "evidence": [
-     "N02",
-     "N35",
-     "N43",
-     "N51",
-     "N59"
-    ],
-    "title_en": "Growth holds up, but banks and housing show strain",
-    "title_nl": "De groei houdt stand, maar banken en huizenmarkt kraken"
-   },
-   {
-    "type": "geopolitics",
-    "now": "New US-Iran fighting lifted oil prices (N25). WTI is at 81.19, up 1.3% over a month but down 14.2% over three months (D19). The dollar index is up 4.9% over three months (D18), copper is down 18.2% (D21) and gold is down 15.3% (D22).",
-    "priced": "Oil is up 39.1% over 12 months (D19) but sits 9.4% below its 200-day average, so part of the war premium has gone. Optimism on gold, copper and uranium for 2027 (N10, N26) is not confirmed by prices.",
-    "breaks_if": "A durable ceasefire takes the risk premium out of oil, or the dollar reverses and metals recover.",
-    "evidence": [
-     "N09",
-     "N10",
+     "N36",
      "N25",
-     "N26",
-     "D18",
-     "D19",
-     "D21",
-     "D22"
+     "N57",
+     "N38"
     ],
-    "title_en": "The Iran conflict supports oil while a strong dollar hurts metals",
-    "title_nl": "Het Iran-conflict steunt olie, de sterke dollar drukt metalen"
+    "title_en": "AI building continues, but funding and export rules now matter more",
+    "title_nl": "De AI-bouw gaat door, maar financiering en exportregels wegen zwaarder"
+   },
+   {
+    "type": "currency",
+    "now": "The dollar index rose 4.8% in three months (D18) and EUR/USD fell from 1.1225 to 1.0597 (D12). Gold in dollars lost 15.7% (D22), copper 14.7% (D21) and the emerging markets fund 10.1% in euro (D05).",
+    "priced": "The dollar is 6.0% above its long-term average (D18), so the trend is well known and a pause is possible. Metals have already corrected heavily.",
+    "breaks_if": "The Fed turns softer, the ECB raises its rate beyond 2.75 (D09) faster than expected, or the Fed's independence comes into serious doubt.",
+    "evidence": [
+     "D18",
+     "D12",
+     "D22",
+     "D21",
+     "D05",
+     "D09"
+    ],
+    "title_en": "A strong dollar weighs on metals and emerging markets",
+    "title_nl": "De sterke dollar drukt op metalen en opkomende markten"
+   },
+   {
+    "type": "commodities",
+    "now": "WTI is at 78.49, down 15.5% in three months (D19). The US EIA expects global output back at its pre-war level by year's end (N42), and crude edged lower while the market weighed geopolitical uncertainty (N33).",
+    "priced": "The oil price is already 12.1% below its long-term average (D19). Energy shares have not followed: the sector fund gained 8.6% in three months, which leaves it exposed.",
+    "breaks_if": "New conflict disrupts supply again, or producers cut output to defend the price.",
+    "evidence": [
+     "D19",
+     "N42",
+     "N33"
+    ],
+    "title_en": "Recovering oil supply is taking the heat out of energy",
+    "title_nl": "Herstellend olieaanbod haalt de druk van de energieprijzen"
    }
   ],
   "regime": {
@@ -461,7 +699,7 @@
    ],
    "inputs": {
     "spy_trend": "up",
-    "breadth_pct": 69.4,
+    "breadth_pct": 67.3,
     "us_cpi": null,
     "us_cpi_3m_ago": null,
     "inflation_known": false
@@ -469,166 +707,121 @@
   },
   "sources": {
    "N02": {
-    "title": "US growth outlook brightens but risks are mounting - Deloitte",
-    "summary": "US growth outlook brightens but risks are mounting    Deloitte",
-    "source": "Deloitte",
-    "date": "2026-12-18",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenRYbVVidzhLTkVVbXN2VHd4VjY3ZGlZWjBFa0NCQ2xPcEhneHlWZVhud3p2cUVMcWNsdkEzLTlpcmVxREZBbDBkOGFEa0wySEx4YkdoMkdzT3N6NXRnQ19waFNqM3BCdkE1bmczY1pHNVNxQkxoRnpkMk15cERnSklGLTc0ZlZvMzFxeEEtalR1UWF3R0VWNjZCWXFqMUk0VERZWHdpaHplWTdFdmlldQ?oc=5",
-    "feed": "News - jobs and inflation",
+    "title": "Trump and Federal Reserve set for confrontation in 2027 - The Hill",
+    "summary": "Trump and Federal Reserve set for confrontation in 2027    The Hill",
+    "source": "The Hill",
+    "date": "2026-12-26",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uRTN0c0hYRlczdE5HM3JvVVhEYmtHc0dLbUtvcDJHMVJiVGZrZ2JMcC1zLWMzU0thMEpSZEROdGRMYS1fcUtFQm9YU1YxVGFNc2NmQ0xyTGhiY0pXRnQ1NWNYRVliYWM0NHZuRHJYYlFRNUd2Qmh5NGhUY9IBgAFBVV95cUxOdmVRUWVESHdIUlV6MGxicEFFdXFBN1IyMlM4d3JPVU95ZnFEdGFYaElHOUdCSlNESVNReklfbXdObWV",
+    "feed": "News - Fed and rates",
     "nid": "N02"
    },
    "N03": {
-    "title": "US PCE inflation slows in November but core pressures remain elevated - ColoradoBiz",
+    "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News - Breaking News, Latest News and Videos",
     "summary": "",
-    "source": "ColoradoBiz",
-    "date": "2026-12-23",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON1c1ZWtaTVpBcWprUmxHRjRtcklxSDNTSXFtMXgzMVE1RU13bDA2ME1CVmZ5NlZMQkRWdEFlUlFlWXg3V2R5cEwzcUFlclZDbGlUMmNMOGVtc01KS0I3ZkkwRF9CWFJyMEh0TGN6M2hwMkwxaXBib0R0OWdNOXVLaENBdEEyLW9NNHp4eFg1TVFnN25ybW02M2xB?oc=5",
-    "feed": "News - consumer and housing",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "date": "2026-12-28",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGh",
+    "feed": "News - jobs and inflation",
     "nid": "N03"
    },
-   "N04": {
-    "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report? - Nasdaq",
-    "summary": "",
-    "source": "Nasdaq",
-    "date": "2026-12-18",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUmZZN041SEJEeVlZcU1Oc3d5U2FYdzVuaDA5bVpjTk1VVlAwLXQ3SjM2ZURJOEZZWjI0RkZEcm9NUXpQcU5KNl8zSTlxRXpoRllQbHc2bUprVVJqV2lCdmxYR2RHOWRtaks1b3hGc0VmaFR1NGZ2cVVHUEplWmp0aGtnVnBhdm14VVItZ3FsWEVjNjhsUmhfbmJob2tOQQ?oc=5",
-    "feed": "News - earnings",
-    "nid": "N04"
-   },
-   "N08": {
-    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance - CNBC",
-    "summary": "",
-    "source": "CNBC",
-    "date": "2026-12-17",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX3EtdlpOSGlJRFNkekdIWEFtN3NQUlRpYTJxR1h0a2E4QTZaZ1ZFWWpTbzVZMm9xU0VBMUhLY1JzallSZC1RbGx4RkpKWmtBM2lxYUQwWjh1eXpGcVEtU3Y4ZjhYRVkyX2xaQ0Rfd1E2YlRKd2J3aDVWcWvSAYIBQVVfeXFMT3BMQ0hBQ0RvUTktc19YZGF4TlJUNUV1cjFrd0dOalYyYllQTS1ENWJSeGdpT0lwQktTRFZTeFRsdXl",
-    "feed": "News - AI investment and power",
-    "nid": "N08"
-   },
-   "N09": {
-    "title": "Iran war impact on global oil markets - Oil & Gas Journal",
-    "summary": "Iran war impact on global oil markets    Oil & Gas Journal",
-    "source": "Oil & Gas Journal",
-    "date": "2026-12-17",
-    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1UVDNzMnV4NzBqQXJ4NUM4OTBKQlJSdnlOQjdGbXlSZkJSMDBvQkJITkgydndPR1ZPZTZPeEpmTjI?oc=5",
-    "feed": "News - energy",
-    "nid": "N09"
-   },
-   "N10": {
-    "title": "Gold, Silver, Copper, Uranium in 2027 — 12 Execs on Why They're Bullish - Nasdaq",
-    "summary": "",
-    "source": "Nasdaq",
-    "date": "2026-12-17",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVZCYzdIbHlIYlBPeDVrYUNZT0RqcThKQmFJNjJCdm4wRkFTeC1LR2RhLThwMUJYMFdpSFAwMmJzblo4Z0twSzQ5UVF6dEthdWxJZ3B0YnN5MlFkenFqTnBlcVBudzlFNUFNb3g2LUNkaW9LYzZrQjY2aWFZaWt2WklTajlWZ1dOZ1R6N2xUcVRxbF9EclE?oc=5",
-    "feed": "News - metals and mining",
-    "nid": "N10"
-   },
-   "N17": {
-    "title": "FOMC recap Hawkish statement and projections hesitant Powell - Forex.com",
-    "summary": "",
+   "N05": {
+    "title": "Earnings Guidance will be Watched Closely - Forex.com",
+    "summary": "Earnings Guidance will be Watched Closely    Forex.com",
     "source": "Forex.com",
-    "date": "2026-12-17",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbS1peWVHTkM0X1NkWUJ5UU9pSVJ2Q3NPRldkX1lUb2NVNGE5N2h5YzRMRmNmekxLN2xmWXc3ejA3N0p1b0NEMXlOc1JfZnVPcVFsVXAwdVFES0VMOTRsUTNYbU9TTWcwWVA4S2NxRjVJNEdDLTlWSUNnTGdPZFRxSEdWWTFTUWhBQUtmbTV2NjBwODJnX0ROOXh5SE9FaGhCSWRyOGlFWQ?oc=5",
-    "feed": "News - Fed and rates",
-    "nid": "N17"
+    "date": "2026-12-27",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDZtb0lyX3pyUUlZVm1ma21SMDVZTDVDQjZGeWdqVFFVNmx2bDc0Y0kweFZZY1psYlhOZjBCbXdLZXRwNFhMT2c4bHlqTnBDX1JOR2pVcnRja2N3dVNnR0Ytc19fOGpIVXMxc0pkamM4WFo5Um9RblRycGlXWkZRXzYwejNLRWxscWp2UUF3?oc=5",
+    "feed": "News - earnings",
+    "nid": "N05"
    },
-   "N24": {
-    "title": "3 AI Infrastructure Stocks Retail Investors Are Watching Beyond Nvidia - Webull",
+   "N18": {
+    "title": "Don't Expect Cheaper Credit Soon: Fed Projects Higher Rates Through 2027 Pushing Relief to 2028 - Latin Times",
     "summary": "",
-    "source": "Webull",
-    "date": "2026-12-18",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNQTBtSkQtRllMMjRsRExvNkxLel9JaWswVW5NS0pqN0FQWURVeEU3SUtMLWxySV9qdlVaVkxoT2pscTZYenptSHF4NnJ3UXdYWFZ6T1pfbTg?oc=5",
-    "feed": "News - AI investment and power",
-    "nid": "N24"
+    "source": "Latin Times",
+    "date": "2026-12-26",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51QzhPUUQ4cW1xcTBOb1doLWFOQkZkbVRtSmppM0pBNkV2SXFRdzJGSXVLdFd5WEgtczdHdG9sejJLZThSa0VLVUFHRUVTeWplSS1nZ3JvWDlwQ29JLWVWaVkwd0tEQ2Y1OW8yRnR6aEx2SFI2Z0IzLXk0WQ?oc=5",
+    "feed": "News - Fed and rates",
+    "nid": "N18"
    },
    "N25": {
-    "title": "US Pain at the Pump Worsens After More US-Iran Fighting Lifts Oil Prices - EnergyNow.com",
-    "summary": "",
-    "source": "EnergyNow.com",
-    "date": "2026-12-22",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY0lMbnZ0dUdpSkN1VTNPZm5TMlNLVVBsTkVrRUE3TUhPdE9McXlEWGp0Tkpsc3d2S1I3dF95QkFhTHFKMldlRXNSWmJqR2hpYjNOOXlGcHBZS09qdy0zSHg3bGM2bWpXSXNGdUNOWnpLT0hpRVRCajRBR0NQRlhDTU53MzlYZk5hcS14QnM3YzJXazhTLVlTQkc4eTBKcVhFSUZzUy1n?oc=5",
-    "feed": "News - energy",
+    "title": "AI Debt: A Focus of Interest for Investors in 2027 - Funds Society",
+    "summary": "AI Debt: A Focus of Interest for Investors in 2027    Funds Society",
+    "source": "Funds Society",
+    "date": "2026-12-29",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORHo3UjVUUFVyTmdBM0VWQ0lHeGhYR01yUWh6TTl2ZVFqTjV0RExVT01NcGt5aS1icVp6M3hZTlU0ZEVsWWtPVUNuZzBWbTZpZ1NyRWk2enJCd1EwTUl4aHVVd01DZy1NVHZjMzc5TkFHLTEycWVaMHNnZzNhaFpnb1NSZjF2R21hU05VNFNYaldJVnlQRmRvd1U5MA?oc=5",
+    "feed": "News - AI investment and power",
     "nid": "N25"
    },
-   "N26": {
-    "title": "Market experts tip gold, copper and uranium stocks for 2027 - NT News",
+   "N33": {
+    "title": "Oil futures: Crude edges lower as market assesses geopolitical uncertainty - Quantum Commodity Intelligence",
     "summary": "",
-    "source": "NT News",
-    "date": "2026-12-21",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOb0hrbE8xclJlZ0wzZVctdkZDeV9iQVV4bmFTbXJMSnB0R1dGaVJSSkRqZ1dSSlZoWnlCbS1ZTUtlNzc5RERiSDBWMXlrLW9uMXZvM1QxOU9TNEhhZ3BKYUdibDVCUzBrN2ZtVzJEV1dkSEJ5RkNfZnY5eXA3VTYtUjhwNkhubTlUeXJhTmVTRHhsckJxdzlhZmF0bVZrR1JNazN2X2RmU3JPSWhoYS14eDNvX3BwdGw4TEhfV05Ub2F",
-    "feed": "News - metals and mining",
-    "nid": "N26"
+    "source": "Quantum Commodity Intelligence",
+    "date": "2026-12-29",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2tZTnUxM05ab0hiTHR0R25HeDI3SVBuLXhxZDRlYkxaQVlQTVNLV01JM1UwZGQ4SzN2bHpLU3FmUHRHOHpqbHI1Y1dZd1lKdnRuVVNxWFR2ZTJhanY0ZDh4ZnYwbU1Cam43M2pLY1I4YUZHSEpKQ08ya2QwVmNaVUJHdTBYcFlCeUQtbVdaenVrNTg5aVh4bnNsWXZucjNnWEZKcmwweHlQOXBxOW1DajU1UkJ3Wms?oc=5",
+    "feed": "News - geopolitics",
+    "nid": "N33"
    },
-   "N35": {
-    "title": "Wealth Effect: The Top 10% Is Carrying the Economy. Hope They Stay Happy - Housing Notes by Jonathan Miller",
+   "N34": {
+    "title": "Trump-Fed Feud Poised to Intensify in 2027 - Yahoo Finance",
+    "summary": "Trump-Fed Feud Poised to Intensify in 2027    Yahoo Finance",
+    "source": "Yahoo Finance",
+    "date": "2026-12-26",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPanFOUU9YVzJCNWlTN0NVdEpkYWhrZG8tcm40WEpoc2l1SUFCdmU1aVNfV0lxNWZ4Znl1eXFnN2RFQ1JhZUVFVmdVcXZ2SFhmRnZCUlVBWkpqZ0RmOGZIa0VPSGpYTjRiYVlvWDRmTjVkQ0FZY2huVGx2NzU1Z1RCY1F1QWFTNmk5cUJFcDU0TENITTBnR3E1dmpraDc?oc=5",
+    "feed": "News - Fed and rates",
+    "nid": "N34"
+   },
+   "N36": {
+    "title": "Housing construction is flashing a warning sign. The AI data center construction boom is drowning it out - ResiClub",
     "summary": "",
-    "source": "Housing Notes by Jonathan Miller",
-    "date": "2026-12-17",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01OGYzM1NBZ1MyaUNOZER4enMxdFpxNFRiZ01iZHZyaUNLU2lKeTU1ZGpkSU03ZFlHMG1zcGhUd2Jhc0UtY000WldTWUlVOHZaSVVtc3hrSVprM0xYVDhUbFNqRFhrdnFGWW9peXJ0OXA?oc=5",
+    "source": "ResiClub",
+    "date": "2026-12-29",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVVlCRG5iSms4RTVvM1VlQmNnZmtDWENWVnAycXlJLUtwcTlHenByREJTekF2UHd3RGFwQzFVYU5BR0xOTktqQ2xIZGNaM2VMN2RDQm0wNURvUHJORkIwbGhydlhsLXpRZVZoYVhWQm9XSWZvMjIwRzRBVUFnUWpIUDMyTGhJMWRuZVFQOVBpMlQ4WkdoSHpsT21RYklhYzVQNDQwd0lsMjhQbEJyOE8wVnV5ZXFyMjBaZ1lnYmJmTWx",
     "feed": "News - consumer and housing",
-    "nid": "N35"
+    "nid": "N36"
    },
-   "N43": {
-    "title": "US bank stocks endure worst rout in decades as pitfalls multiply - Reuters",
+   "N38": {
+    "title": "US says China trade truce extended by six months as chip dispute grows - PRESS Insider",
     "summary": "",
-    "source": "Reuters",
-    "date": "2026-12-17",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVBUTTBmaGh2VWFjSzZMa0VXSzBuRU95YVVkVlJkY0FvbmNDSjl0OTZrYy1LenBFNk0zbGg5cW9OdzJjNTRUWFpqaFZFY253THNxek5GSHcwUFZya2lzeFB6VU5DZDc5cXNlU1pualZ3bzI5UU9IS3BoVmE3bHhXdllfdzBSSGl3M0FkNXYzTXVWSHluR2hHR3c4Rkp3Vk1WV25yR09CODBxS3NCR2hIWA?oc=5",
-    "feed": "News - banks",
-    "nid": "N43"
+    "source": "PRESS Insider",
+    "date": "2026-12-24",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOSm5GeDN1cVRJbGFIR2Vtb3QtSEp2MmV4YTA5RVhaU3RsM0VGS0hZbDM5OXZabldrLTNJRllfLVpkSUdPb2gxeG4yNHJWNWJpdllwWjJEUlhOZHZmbjdiZDNFVXBaT0M2aVJ6T0ctd0dUbW50QjBmRElvWWs?oc=5",
+    "feed": "News - fiscal and tariffs",
+    "nid": "N38"
    },
-   "N46": {
-    "title": "Tech stock sentiment hits lowest levels since dot-com crash - Yahoo Finance",
+   "N42": {
+    "title": "Global Oil Output to Return to Pre-Iran War Level by Year’s End, US EIA Says - EnergyNow.com",
+    "summary": "",
+    "source": "EnergyNow.com",
+    "date": "2026-12-28",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFA1a0JOZkNidjVKMUdMeFhSZ2dCTFpYbzlER0pmZGRWZUtjMkEtLVVTOUZHSkFwbFQ3cUV5WDNsSldBVVdBdlVqYXpzWllJSTJqNmNVTlpsRVZsU3lOdlNFaE9ZcDVDUHdvdkpjSTl1OFZhTEpmT2hZUGg5cVZ3blpSUFRsODROR3p0TmlnM0habkI3dHZsRm82VVoxY2NOQ20xYjNLTDY?oc=5",
+    "feed": "News - energy",
+    "nid": "N42"
+   },
+   "N47": {
+    "title": "We May Be Witnessing a Historic Rotation Into Healthcare Stocks (and I'm Not Talking About Eli Lilly) - Yahoo Finance",
     "summary": "",
     "source": "Yahoo Finance",
-    "date": "2026-12-17",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUDFtYkhaQ0JPX2thVE1EYUl4ZDItb0RXZzNJYWZDNkpNMEJGYzBMS1ZYTGRNSkNObTlPeU9sb3FVdHdWcEhiQXRYNmdyY1N2amlWTFA3SkZnel9BVFJsVU1yejZMUElidHFHdXZPeE5zczc4N0N2VlpjTHdFcFFhYVhlLUtUb1J5aFhkVDEwSHBNcTM2T19mblU1UGtQUQ?oc=5",
+    "date": "2026-12-30",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1RhT1NmWUtYRkZaZDNJdEx4LWpXX29zdFJpUGVCMVUzYXV6NUFITGx0ODFNRTQzVkx1ZFJkR3RhLUpYVVd4N0t0QlRZay1WTk02Z0g1RURrQXRvTUEzVEdTYXNOelM3X1RRaVczT2lJQTJfcE5DaXRyRnBwc292SkVaTUNTRnN1SEc1UFdEU3B0STdKRGxKVnNSQnh2amNhaWJfbnJKaw?oc=5",
     "feed": "News - sector rotation",
-    "nid": "N46"
+    "nid": "N47"
    },
-   "N49": {
-    "title": "Federal Reserve may hike 75 bps or hold steady in H1 2027 as conditions evolve while doves replace hawks on FOMC - Kitco",
+   "N56": {
+    "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm - Yahoo Finance",
     "summary": "",
-    "source": "Kitco",
-    "date": "2026-12-22",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMlI0TjB4N21Zb2ZETDRTQmYtSmhnVmFGREZHUjNzamM5aDBmWkNHMGVzVVJxbXlIR21aTDJSZFVnM3NIT0ZFZjBMSEVEZ2p6U1o3emJvOVliVl9mWWw2R0N0UjlLa3BFaTQwWTNzYjkzeFFMNTNXVVVpcjlkT09jRmNkb09xOG9Fd1d2Yk5wekNBS2JsMXFXNndTNzJKV2c0aDZxekR4bjI0anUyUG55UGFsSXBRSEdvZlE?oc=5",
-    "feed": "News - Fed and rates",
-    "nid": "N49"
-   },
-   "N51": {
-    "title": "The housing slump is even worse than it looks - Curzio Research",
-    "summary": "The housing slump is even worse than it looks    Curzio Research",
-    "source": "Curzio Research",
-    "date": "2026-12-18",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRlBmcC1mc0NsM1l5WU02WnluMHJHdFdpRi1yWlVSSzllODhMazl6TmtkVFVyVHczQUxQSHIzaVFSNTJtTXlJdG9UNjltMmFzTFh6QWM2T0xHRU0zc09pc012Rzlmc0V0T2ljQVduYUY0RHRDRlhyTVgzV3IweV93eHU4WQ?oc=5",
-    "feed": "News - consumer and housing",
-    "nid": "N51"
-   },
-   "N53": {
-    "title": "U.S. Congressional Budget Office Raises Growth and Inflation Forecasts, Expects Federal Reserve to Hike to 4.5% in Q2 2027 - BigGo Finance",
-    "summary": "",
-    "source": "BigGo Finance",
-    "date": "2026-12-18",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SNlZZZzUzWm9id3M2ZGZiaVFoTktZOVZoS2Q1ZzdXd0trbHE0SEFpZXF6SXZUSjdNZm9uTHFSaHVJNGJYUG1wYXcxNUN4MnNxUk1QSG8zOXF2bkJVTDF4Zlk1eC1CMFppcDM0V1VXSmJTVmN6OGc?oc=5",
-    "feed": "News - fiscal and tariffs",
-    "nid": "N53"
-   },
-   "N55": {
-    "title": "Daily: Relief rally - UBS",
-    "summary": "Daily: Relief rally    UBS",
-    "source": "UBS",
-    "date": "2026-12-18",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTUxFSVptN09EaGM2UTJDUUhpUUZMYTkyT01TYUZwRVEydWlEVjZWMkstRG5kX0pfelFlcEZnMFFYRlBKZ0VDZXRQaV9CX0ROM2dmXzJDWF91MEdmNFRJb2E4SmtEUnRfeGtPbzdIRGZ2VTl2QnJHSzVaejBsdVFfNVJVSUVmWlVjUjlNWi1wSTRCcTV5NElzYkpQQ0Z6ZHVGV2xMZ1M3R2c2bndDRjZWWUF3SmVvWXZ6eGlDTmFjTQ?",
+    "source": "Yahoo Finance",
+    "date": "2026-12-25",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVpPaU5CZmd5Q0NqOFZIZUgtZjJEWHZQVlY0VDUyb01nelpDOUhrYXI5MUFXSGpxdkNveUs5OTR2TlZLS1RsS1UwblR6Wk5zLXRISUdiV1BaWUNDQ25Ua0hxQ1BheDFwckc5S1E1cjFnbzZ2WlFlekhnWGE3ekJoVVMtTWNLYVFRbk5GQzJFb2tseHc0TnhoQUZUOTBfX2NVd2c?oc=5",
     "feed": "News - Treasury yields and credit",
-    "nid": "N55"
+    "nid": "N56"
    },
-   "N59": {
-    "title": "Bad Loans, Hacking Pressures Batter US Regional Banks as Seven Fail This Year - bloomingbit",
+   "N57": {
+    "title": "Oracle (ORCL) Gulf AI Data Center Plans Run Into New Export Curbs - Webull",
     "summary": "",
-    "source": "bloomingbit",
-    "date": "2026-12-23",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CeUwtV0t6NjJuWWU4alB0WXdDYXRNMktnTEJVUDFNTGtBS2FFSV9nN05waGJYb3I1azk3X1E0dWxsZnNoLTFvN3htVWx2UEN2Mncycw?oc=5",
-    "feed": "News - banks",
-    "nid": "N59"
+    "source": "Webull",
+    "date": "2026-12-28",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2MHJ6RmdIU210NXMtTHRTbzVZX2YxdnRabmZ5YUMwQmJGYktJQkJudjFySTQ1SjYtZmVTbTNRaURpbkZEUWczeWVIb0t0NXRVdHU1bWpTUW8?oc=5",
+    "feed": "News - AI investment and power",
+    "nid": "N57"
    }
   }
  }

@@ -1,0 +1,285 @@
+{
+ "analyst": {
+  "worldview": [
+   {
+    "type": "monetary",
+    "title_en": "The Fed is raising rates again while inflation stays sticky",
+    "title_nl": "De Fed verhoogt de rente weer terwijl de inflatie hardnekkig blijft",
+    "now": "The effective federal funds rate is 4.14, up from 3.88 a month ago (D10). The Fed's preferred inflation gauge is climbing (N03) and the Fed is reported to project higher rates through 2027 (N18). The 10-year yield is 5.06, above the 4.93 of a month ago but below the 5.28 of three months ago (D11).",
+    "priced": "Rate-hike bets are holding firm (N56) and the 13-week bill yields 4.303 (D15), so further tightening is at least partly priced. The bond recovery of the past three months suggests that investors see the peak in long yields as close.",
+    "breaks_if": "Inflation cools or jobs weaken enough for the Fed to signal a pause, or political pressure on the Fed (N02, N34) pushes long yields sharply higher.",
+    "evidence": [
+     "D10",
+     "D11",
+     "D15",
+     "N03",
+     "N18",
+     "N56",
+     "N02",
+     "N34"
+    ]
+   },
+   {
+    "type": "style",
+    "title_en": "Leadership has moved from chips to defensive and cash-rich sectors",
+    "title_nl": "De leiding verschuift van chips naar defensieve en kasrijke sectoren",
+    "now": "The Nasdaq 100 fund lost 3.5% in three months while the S&P 500 fund gained 2.0% (D01, D02). In the instrument list semiconductors fell 23.5%, while minimum volatility gained 12.4% and staples 16.5%. Commentators now write about a rotation into healthcare (N47).",
+    "priced": "Much of the move in healthcare and staples is visible in prices. Breadth of 67.3% (D13) shows that the rotation is broad, which leaves less room for surprise.",
+    "breaks_if": "Strong guidance from chip makers and cloud companies in the coming earnings season brings investors back to technology.",
+    "evidence": [
+     "D01",
+     "D02",
+     "D13",
+     "N47",
+     "N05"
+    ]
+   },
+   {
+    "type": "technology",
+    "title_en": "AI building continues, but funding and export rules now matter more",
+    "title_nl": "De AI-bouw gaat door, maar financiering en exportregels wegen zwaarder",
+    "now": "The data centre boom is masking weak housing construction (N36). At the same time AI debt is a focus for investors (N25), new export curbs hit Gulf data centre plans (N57) and the chip dispute with China is growing despite a longer trade truce (N38).",
+    "priced": "The fall in chip shares shows that part of the doubt is priced. Grid and infrastructure funds have fallen much less than chips, so they are not clearly cheap relative to the risk.",
+    "breaks_if": "Large cloud companies raise their investment plans again and finance them easily, or export rules are relaxed.",
+    "evidence": [
+     "N36",
+     "N25",
+     "N57",
+     "N38"
+    ]
+   },
+   {
+    "type": "currency",
+    "title_en": "A strong dollar weighs on metals and emerging markets",
+    "title_nl": "De sterke dollar drukt op metalen en opkomende markten",
+    "now": "The dollar index rose 4.8% in three months (D18) and EUR/USD fell from 1.1225 to 1.0597 (D12). Gold in dollars lost 15.7% (D22), copper 14.7% (D21) and the emerging markets fund 10.1% in euro (D05).",
+    "priced": "The dollar is 6.0% above its long-term average (D18), so the trend is well known and a pause is possible. Metals have already corrected heavily.",
+    "breaks_if": "The Fed turns softer, the ECB raises its rate beyond 2.75 (D09) faster than expected, or the Fed's independence comes into serious doubt.",
+    "evidence": [
+     "D18",
+     "D12",
+     "D22",
+     "D21",
+     "D05",
+     "D09"
+    ]
+   },
+   {
+    "type": "commodities",
+    "title_en": "Recovering oil supply is taking the heat out of energy",
+    "title_nl": "Herstellend olieaanbod haalt de druk van de energieprijzen",
+    "now": "WTI is at 78.49, down 15.5% in three months (D19). The US EIA expects global output back at its pre-war level by year's end (N42), and crude edged lower while the market weighed geopolitical uncertainty (N33).",
+    "priced": "The oil price is already 12.1% below its long-term average (D19). Energy shares have not followed: the sector fund gained 8.6% in three months, which leaves it exposed.",
+    "breaks_if": "New conflict disrupts supply again, or producers cut output to defend the price.",
+    "evidence": [
+     "D19",
+     "N42",
+     "N33"
+    ]
+   }
+  ],
+  "scores": {
+   "QQQ": 0.46,
+   "IWM": 0.42,
+   "MTUM": 0.44,
+   "QUAL": 0.55,
+   "VLUE": 0.5,
+   "USMV": 0.56,
+   "XLK": 0.45,
+   "XLF": 0.56,
+   "XLE": 0.46,
+   "XLV": 0.57,
+   "XLI": 0.51,
+   "XLY": 0.47,
+   "XLP": 0.53,
+   "XLU": 0.48,
+   "XLB": 0.47,
+   "XLC": 0.52,
+   "XLRE": 0.46,
+   "SMH": 0.43,
+   "AIQ": 0.45,
+   "CIBR": 0.56,
+   "ITA": 0.55,
+   "BOTZ": 0.42,
+   "URNM": 0.42,
+   "ICLN": 0.4,
+   "GRID": 0.46,
+   "PAVE": 0.5,
+   "PHO": 0.51,
+   "XBI": 0.51,
+   "KRE": 0.39,
+   "REMX": 0.4,
+   "COPX": 0.41,
+   "GDX": 0.42,
+   "IEFA": 0.48,
+   "VGK": 0.48,
+   "EWJ": 0.49,
+   "EEM": 0.42,
+   "INDA": 0.5,
+   "MCHI": 0.42,
+   "EWZ": 0.42,
+   "TLT": 0.42,
+   "IEF": 0.46,
+   "TIP": 0.53,
+   "LQD": 0.48,
+   "HYG": 0.56,
+   "EMB": 0.48,
+   "GLD": 0.41,
+   "SLV": 0.38,
+   "GSG": 0.44,
+   "USO": 0.43
+  },
+  "theses": [
+   {
+    "title": "Low-volatility stocks beat the S&P 500 as the Fed tightens",
+    "title_nl": "Rustige aandelen verslaan de S&P 500 nu de Fed de rente verhoogt",
+    "instrument": "USMV",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.57,
+    "driver_type": "monetary",
+    "trigger": "The effective federal funds rate rose to 4.14 from 3.88 within a month (D10), and the Fed is reported to project higher rates through 2027 (N18).",
+    "evidence": [
+     "D10",
+     "N18",
+     "N03",
+     "N50",
+     "D02",
+     "D14",
+     "D23"
+    ],
+    "chain": [
+     {
+      "step": "The Fed raises rates while inflation is climbing.",
+      "mechanism": "Sticky inflation limits the Fed's room to rescue markets, so the discount rate on distant profits stays high.",
+      "precedent": "In 2022 rate rises hurt expensive growth stocks more than stable companies."
+     },
+     {
+      "step": "Investors pay less for distant growth and speculation.",
+      "mechanism": "The Nasdaq 100 fund already lags the S&P 500 fund, and Bitcoin fell 42.5% in three months, which points to lower risk appetite.",
+      "precedent": "The tightening of 2018 ended with a sharp fall in shares, in which low-volatility stocks held up better."
+     },
+     {
+      "step": "Money moves to companies with steady earnings.",
+      "mechanism": "A minimum volatility fund spreads across calm companies in several sectors and typically holds less in chips than the S&P 500, so it gains relatively when chips stay weak.",
+      "precedent": "In 2022 low-volatility funds fell less than the broad market."
+     }
+    ],
+    "priced_in": "A good part is priced: the fund gained 12.4% in three months against 2.0% for the S&P 500 fund, and it is 11.9% above its long-term average. The VIX at 16.82, down from 21.96 a month ago, shows that investors are not paying much for protection against a new setback.",
+    "falsified_if": [
+     "The fund lags SPY in euro over the three months.",
+     "The Fed signals that its rate increases are finished and technology takes the lead again.",
+     "The semiconductor fund recovers its loss of 23.5% while the VIX stays below 16.82."
+    ],
+    "counter": "The fund has already run far ahead of the market. In a calm market with strong AI guidance, low-volatility stocks usually lag."
+   },
+   {
+    "title": "Broad financials beat the S&P 500 while regional banks struggle",
+    "title_nl": "Brede financiële waarden verslaan de S&P 500, regionale banken blijven achter",
+    "instrument": "XLF",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.56,
+    "driver_type": "monetary",
+    "trigger": "The 10-year yield rose to 5.06 from 4.93 in a month (D11), while higher rates put pressure on funding costs at regional banks (N28).",
+    "evidence": [
+     "D11",
+     "D15",
+     "D10",
+     "N28",
+     "N12",
+     "D01"
+    ],
+    "chain": [
+     {
+      "step": "Both short and long rates stay high.",
+      "mechanism": "The 10-year yield of 5.056 is above the bill yield of 4.303, so the curve is still positive and lending against cheap deposits stays profitable.",
+      "precedent": "Large banks saw interest income rise during the rate increases of 2022."
+     },
+     {
+      "step": "Funding stress stays concentrated in smaller banks.",
+      "mechanism": "Large banks have broader deposit bases and fee income, while regional banks compete harder for savings and report more repayment problems.",
+      "precedent": "In the regional bank stress of 2023 deposits moved to the largest banks."
+     },
+     {
+      "step": "Investors choose broad financials over regional banks and expensive technology.",
+      "mechanism": "The sector fund also holds insurers and payment companies. Insurers earn more on new bonds, and the sector depends little on AI spending.",
+      "precedent": "In 2022 insurers held up better than the broad market as yields rose."
+     }
+    ],
+    "priced_in": "Partly priced: the fund gained 10.6% in three months, but its gain of 11.0% over twelve months still trails the 17.6% of the S&P 500 fund. The regional bank fund lost 7.8% in three months, so the split within the sector is already visible.",
+    "falsified_if": [
+     "The fund lags SPY in euro over the three months.",
+     "The 10-year yield falls below the 13-week bill yield, so the curve inverts.",
+     "Large banks report sharply higher loan losses or cut their guidance in the coming earnings season."
+    ],
+    "counter": "Repayment problems at regional banks (N12) can be an early sign of wider credit losses. In that case the whole sector would fall, including the large banks."
+   }
+  ]
+ },
+ "reviews": {
+  "new:USMV": {
+   "key": "new:USMV",
+   "verdict": "keep",
+   "probability": 0.47,
+   "counter": "The rotation is largely behind us: the fund gained 12.4% in three months against 2.0% for SPY and stands 11.9% above its 200-day average. The Fed hike is not new information either: rate-hike bets were already firm (N56) and higher rates through 2027 are already reported (N18). The VIX fell to 16.82 from 21.96 and the S&P 500 is said to have reclaimed its 200-day average (N63), a backdrop in which low-volatility shares usually lag. If semiconductors, down 23.5% in three months, bounce, SPY gains more than this fund. The UCITS route is only an approximation: it tracks a world minimum volatility index, not a US one, so a Dutch investor also gets Japanese and European defensive shares and may miss the US effect.",
+   "evidence": [
+    "D01",
+    "D14",
+    "N18",
+    "N56",
+    "N63"
+   ],
+   "title_en": "Calm stocks beat the S&P 500 as the Fed raises rates",
+   "title_nl": "Rustige aandelen verslaan de S&P 500 nu de Fed de rente verhoogt"
+  },
+  "new:XLF": {
+   "key": "new:XLF",
+   "verdict": "keep",
+   "probability": 0.5,
+   "counter": "The fund already gained 10.6% in three months against 2.0% for SPY, so much of the catch-up has happened. The rate argument is weaker than it looks: the 10-year yield is 5.06, up over one month but down from 5.28 three months ago, while the bill yield rose to 4.303 from 4.03, so the curve has flattened and lending margins come under pressure. Rising repayment problems at regional banks (N12) and higher funding costs (N28) can be an early sign of broader credit losses, and the regional bank fund is already down 7.8% in three months. The sector fund also holds many payment and insurance companies, so it is not a clean bet on bank margins. The UCITS version is a close twin, so tracking is not the main problem.",
+   "evidence": [
+    "D01",
+    "D11",
+    "D15",
+    "N12",
+    "N28"
+   ],
+   "title_en": "Broad financials beat the S&P 500 while regional banks lag",
+   "title_nl": "Brede financiële waarden verslaan de S&P 500, regionale banken blijven achter"
+  },
+  "T001": {
+   "key": "T001",
+   "verdict": "keep",
+   "probability": 0.51,
+   "counter": "High yield has trailed the broad bond market lately: 5.0% in three months against 7.3% for AGG, and 4.5% against 5.3% over twelve months. The 10-year yield fell to 5.06 from 5.28 over three months, which helped longer bonds, and with rate-hike bets already firm (N56) a further rise in yields is not a given. Rising repayment problems at regional banks (N12) and a 42.5% fall in Bitcoin in three months point to weaker risk appetite, which can widen credit spreads and wipe out the extra coupon. No falsifier is visible yet: the 10-year yield is well above 4.54, the VIX at 16.82 is well below 26.62, and the lag predates most of the thesis period. The UCITS version is a close twin.",
+   "evidence": [
+    "D06",
+    "D11",
+    "D14",
+    "D23",
+    "N12",
+    "N56"
+   ],
+   "title_en": "US high-yield bonds beat the broad bond market as rates rise",
+   "title_nl": "Amerikaanse bedrijfsobligaties met hoge rente verslaan de brede obligatiemarkt"
+  },
+  "T002": {
+   "key": "T002",
+   "verdict": "keep",
+   "probability": 0.53,
+   "counter": "The edge is thin: the fund gained 3.5% in three months against 2.0% for SPY, and 19.2% against 17.6% over twelve months. It is a sector-balanced factor fund with many of the same large companies as the S&P 500, so expensive financing hardly separates the two. If investors turn defensive, calm shares and healthcare have benefited far more than quality; if risk appetite returns with the VIX at 16.82, small caps and beaten-down chip shares could lead instead, and small caps are already being promoted for 2027 (N15). Investor interest in AI debt for 2027 (N25) also suggests that funding for weaker borrowers may not dry up. No falsifier is visible: the Fed is not signalling cuts (N18) and small caps still trail. The UCITS version is a close twin.",
+   "evidence": [
+    "D01",
+    "D03",
+    "D14",
+    "N15",
+    "N18",
+    "N25"
+   ],
+   "title_en": "Quality companies beat the S&P 500 as financing gets more expensive",
+   "title_nl": "Kwaliteitsbedrijven verslaan de S&P 500 nu financiering duurder wordt"
+  }
+ },
+ "rejected": []
+}

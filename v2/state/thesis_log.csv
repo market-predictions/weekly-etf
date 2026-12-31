@@ -4,3 +4,6 @@ date,event,id,instrument,direction,horizon,probability,detail
 2026-12-23,rejected,T003,XLE,up,3m,0.49,"red team: The conflict is old news and largely priced: XLE is up 52.3% over 12 months against 17.4% for SPY (D01). Despite the renewed fighting (N25), WTI is up only 1.3% in a month, down 14.2% over three month"
 2026-12-23,active,T001,HYG,up,3m,0.57,
 2026-12-23,active,T002,QUAL,up,3m,0.535,
+2026-12-30,new,T004,XLF,up,3m,0.53,Broad financials beat the S&P 500 while regional banks lag
+2026-12-30,rejected,T005,USMV,up,3m,0.52,red team: The rotation is largely behind us: the fund gained 12.4% in three months against 2.0% for SPY and stands 11.9% above its 200-day average. The Fed hike is not new information either: rate-hike bets wer
+2026-12-30,active,T004,XLF,up,3m,0.53,

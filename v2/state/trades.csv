@@ -27,3 +27,4 @@ date,type,id,isin,shares,price_eur,amount_eur,reason
 2026-12-09,buy,PHO,,118,71.5901,8447.63,"selected: rank 4 of 49, score 88, uptrend"
 2026-12-16,sell,SPY,,12,647.0019,7764.02,resize: weight 47.0% vs target 39.9% (band 2%)
 2026-12-16,buy,XLP,,96,81.527,7826.59,"selected: rank 3 of 49, score 87, uptrend"
+2026-12-30,sell,CIBR,,21,116.9415,2455.77,resize: weight 10.3% vs target 8.0% (band 2%)
